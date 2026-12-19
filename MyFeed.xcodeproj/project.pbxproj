@@ -7,13 +7,19 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		01F733B78C09FA967552F39E /* MarketCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D58124B32DC82E26E0B67DC /* MarketCard.swift */; };
 		3AB2AA5A82AB8875454B235A /* MyFeedApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D685A5F8F567BB5DAE92860B /* MyFeedApp.swift */; };
+		7780C15DE6D8BB191FAC761D /* MarketsSection.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8A4AE65B8A3D7FB5CC0F60F /* MarketsSection.swift */; };
+		8106B65EFCF377BD7E2F194C /* MarketStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5D1BB999C523DBC3CE5BF12 /* MarketStore.swift */; };
 		A810CD80851439E9B22C8E46 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D792C2E2F45D9C9BC6CA2DD8 /* DashboardView.swift */; };
 		CCBAF00A9078825A8759EBE1 /* FeedKit in Frameworks */ = {isa = PBXBuildFile; productRef = 9B12615F2D120E574180E4B7 /* FeedKit */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		2D58124B32DC82E26E0B67DC /* MarketCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarketCard.swift; sourceTree = "<group>"; };
+		A8A4AE65B8A3D7FB5CC0F60F /* MarketsSection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarketsSection.swift; sourceTree = "<group>"; };
 		ABBB772BAC7753C71AC4ABF4 /* MyFeed.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = MyFeed.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D5D1BB999C523DBC3CE5BF12 /* MarketStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarketStore.swift; sourceTree = "<group>"; };
 		D685A5F8F567BB5DAE92860B /* MyFeedApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyFeedApp.swift; sourceTree = "<group>"; };
 		D792C2E2F45D9C9BC6CA2DD8 /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
 		DD281333D1C0191E6D63B4EC /* FeedKit */ = {isa = PBXFileReference; lastKnownFileType = folder; name = FeedKit; path = Packages/FeedKit; sourceTree = SOURCE_ROOT; };
@@ -48,11 +54,22 @@
 			);
 			sourceTree = "<group>";
 		};
+		6E19CFE667EA6C4721E56C5F /* Markets */ = {
+			isa = PBXGroup;
+			children = (
+				2D58124B32DC82E26E0B67DC /* MarketCard.swift */,
+				A8A4AE65B8A3D7FB5CC0F60F /* MarketsSection.swift */,
+				D5D1BB999C523DBC3CE5BF12 /* MarketStore.swift */,
+			);
+			path = Markets;
+			sourceTree = "<group>";
+		};
 		7C7F994883DBE52DE6AEEB51 /* Shared */ = {
 			isa = PBXGroup;
 			children = (
 				D792C2E2F45D9C9BC6CA2DD8 /* DashboardView.swift */,
 				D685A5F8F567BB5DAE92860B /* MyFeedApp.swift */,
+				6E19CFE667EA6C4721E56C5F /* Markets */,
 			);
 			path = Shared;
 			sourceTree = "<group>";
@@ -137,6 +154,9 @@
 			buildActionMask = 2147483647;
 			files = (
 				A810CD80851439E9B22C8E46 /* DashboardView.swift in Sources */,
+				01F733B78C09FA967552F39E /* MarketCard.swift in Sources */,
+				8106B65EFCF377BD7E2F194C /* MarketStore.swift in Sources */,
+				7780C15DE6D8BB191FAC761D /* MarketsSection.swift in Sources */,
 				3AB2AA5A82AB8875454B235A /* MyFeedApp.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;

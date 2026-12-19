@@ -71,10 +71,10 @@ MyFeed (Xcode project)
 - [x] First build runs on Mac (menu bar) and the iOS Simulator
 
 ### Stage 1: Markets
-- [ ] `MarketProvider` protocol + Yahoo implementation
-- [ ] Quote model: price, change, % change, intraday points
-- [ ] Market cards with a sparkline (Swift Charts); green/red coloring
-- [ ] Handle market-closed and weekend states
+- [x] `MarketProvider` protocol + Yahoo implementation (parallel fetch; one failing symbol doesn't blank the section)
+- [x] Quote model: price, change, % change, intraday points
+- [x] Market cards with a sparkline (Swift Charts); green/red coloring; dashed previous-close line
+- [x] Handle market-closed and weekend states, loading/error/retry, auto-refresh every 5 min, pull to refresh (iOS), ⌘R (Mac)
 
 ### Stage 2: News + dedupe
 - [ ] RSS/Atom parser (XMLParser, no third-party dependency)
