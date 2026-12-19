@@ -1,13 +1,24 @@
 import SwiftUI
 import FeedKit
 
+extension EnvironmentValues {
+    /// True when the dashboard is shown in the Mac's full window rather than the menu bar panel.
+    @Entry var dashboardInWindow = false
+}
+
 /// The main dashboard.
 struct DashboardView: View {
     @Environment(AppModel.self) private var model
 
+    /// The AI Briefing section stays hidden until Stage 5 adds it.
+    private var sections: [FeedSection] { FeedSection.allCases.filter { $0 != .briefing } }
+
     var body: some View {
         List {
-            ForEach(FeedSection.allCases) { section in
+            #if os(iOS)
+            Section { StatusHeader() }
+            #endif
+            ForEach(sections) { section in
                 Section {
                     content(for: section)
                 } header: {
@@ -17,37 +28,17 @@ struct DashboardView: View {
         }
         .refreshable { await model.refreshAll() }
         #if os(macOS)
-        .safeAreaInset(edge: .bottom) {
-            HStack {
-                Button {
-                    Task { await model.refreshAll() }
-                } label: {
-                    Label("Refresh", systemImage: "arrow.clockwise")
-                }
-                .keyboardShortcut("r")
-                .disabled(model.markets.isLoading || model.news.isLoading || model.alerts.isLoading)
-                if let updated = model.news.lastUpdated {
-                    Text("Updated \(updated.formatted(date: .omitted, time: .shortened))")
-                        .font(.caption2)
-                        .foregroundStyle(.secondary)
-                }
-                Spacer()
-                Button("Quit") { NSApplication.shared.terminate(nil) }
-                    .keyboardShortcut("q")
-            }
-            .padding(10)
-            .background(.bar)
-        }
+        .safeAreaInset(edge: .top, spacing: 0) { MacToolbar() }
         #endif
     }
 
     @ViewBuilder
     private func content(for section: FeedSection) -> some View {
         switch section {
-        case .markets:
-            MarketsSection(store: model.markets)
         case .alerts:
             AlertsSection()
+        case .markets:
+            MarketsSection(store: model.markets)
         case .techCyber:
             NewsSection(store: model.news, category: .techCyber)
         case .ai:
@@ -55,11 +46,57 @@ struct DashboardView: View {
         case .world:
             NewsSection(store: model.news, category: .world)
         case .briefing:
-            Text("Coming soon")
-                .foregroundStyle(.secondary)
+            EmptyView()
         }
     }
 }
+
+#if os(macOS)
+/// Top bar of the Mac panel/window: date + status, refresh, open in window, and a menu.
+private struct MacToolbar: View {
+    @Environment(AppModel.self) private var model
+    @Environment(\.dashboardInWindow) private var inWindow
+    @Environment(\.openWindow) private var openWindow
+
+    var body: some View {
+        HStack(alignment: .center, spacing: 10) {
+            StatusHeader()
+            Button {
+                Task { await model.refreshAll() }
+            } label: {
+                Image(systemName: "arrow.clockwise")
+            }
+            .keyboardShortcut("r")
+            .disabled(model.isRefreshing)
+            .help("Refresh (⌘R)")
+
+            if !inWindow {
+                Button {
+                    openWindow(id: MyFeedApp.windowID)
+                    NSApp.activate()
+                } label: {
+                    Image(systemName: "macwindow")
+                }
+                .help("Open in a window")
+            }
+
+            Menu {
+                Button("Quit My Feed") { NSApplication.shared.terminate(nil) }
+                    .keyboardShortcut("q")
+            } label: {
+                Image(systemName: "ellipsis.circle")
+            }
+            .menuIndicator(.hidden)
+            .fixedSize()
+        }
+        .buttonStyle(.borderless)
+        .padding(.horizontal, 14)
+        .padding(.vertical, 10)
+        .background(.bar)
+        .overlay(alignment: .bottom) { Divider() }
+    }
+}
+#endif
 
 #Preview {
     DashboardView()

@@ -9,6 +9,9 @@ struct MyFeedApp: App {
     @NSApplicationDelegateAdaptor(AppDelegate.self) private var appDelegate
     #endif
     @Environment(\.scenePhase) private var scenePhase
+    static let windowID = "dashboard"
+    /// Launch with `-OpenDashboardWindow YES` to show the window immediately (handy for development).
+    static var openWindowAtLaunch: Bool { UserDefaults.standard.bool(forKey: "OpenDashboardWindow") }
     private let model = AppModel.shared
 
     var body: some Scene {
@@ -17,11 +20,21 @@ struct MyFeedApp: App {
         MenuBarExtra {
             DashboardView()
                 .environment(model)
-                .frame(width: 380, height: 600)
+                .frame(width: 400, height: 640)
         } label: {
             Image(systemName: model.alerts.hasSeriousNearby ? "exclamationmark.triangle.fill" : "newspaper")
         }
         .menuBarExtraStyle(.window)
+
+        // A resizable window with the same dashboard, for reading at length.
+        Window("My Feed", id: Self.windowID) {
+            DashboardView()
+                .environment(model)
+                .environment(\.dashboardInWindow, true)
+                .frame(minWidth: 420, idealWidth: 520, minHeight: 500, idealHeight: 800)
+        }
+        .defaultLaunchBehavior(Self.openWindowAtLaunch ? .presented : .suppressed)
+        .windowResizability(.contentMinSize)
         #else
         WindowGroup {
             NavigationStack {

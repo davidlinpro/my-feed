@@ -3,8 +3,8 @@ import Foundation
 /// The top-level sections of the dashboard, in display order.
 public enum FeedSection: String, CaseIterable, Identifiable, Sendable {
     case briefing
-    case markets
     case alerts
+    case markets
     case techCyber
     case ai
     case world

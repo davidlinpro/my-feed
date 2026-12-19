@@ -13,6 +13,16 @@ final class AppModel {
     let news = NewsStore()
     let alerts = AlertStore()
     let location = LocationService()
+    let connectivity = ConnectivityMonitor()
+    let notifications = NotificationRouter()
+
+    /// True while any section is fetching.
+    var isRefreshing: Bool { markets.isLoading || news.isLoading || alerts.isLoading }
+
+    /// The most recent successful update of any section (shown in the header).
+    var lastUpdated: Date? {
+        [markets.lastUpdated, news.lastUpdated, alerts.lastUpdated].compactMap { $0 }.max()
+    }
 
     private var started = false
 
@@ -27,6 +37,7 @@ final class AppModel {
     func start() {
         guard !started else { return }
         started = true
+        notifications.activate()
         Task { await markets.refreshPeriodically() }
         Task { await news.refreshPeriodically() }
         Task { await alertsLoop() }

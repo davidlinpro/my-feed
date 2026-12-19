@@ -98,9 +98,12 @@ Tuning tool: `DEDUPE_DEBUG=1 swift test --filter Debug` prints every merge and n
 - [x] Alerts UI section (nearby first, then global)
 
 ### Stage 4: Main app UI
-- [ ] macOS: `MenuBarExtra` panel with Briefing, Markets, Alerts and News sections
-- [ ] iOS: tabbed or scrolling dashboard with pull to refresh
-- [ ] Loading, offline and error states; last-updated timestamp
+- [x] macOS: `MenuBarExtra` panel with toolbar (date, status, refresh ⌘R, open in window, quit) + resizable "My Feed" window
+- [x] iOS: scrolling dashboard with date/status header and pull to refresh; checked in light and dark mode
+- [x] Loading, offline (NWPathMonitor banner) and error states; last-updated timestamp
+- [x] Section order: Alerts → Markets → Tech & Cyber → AI → World (Briefing hidden until Stage 5)
+- [x] Notifications show while the app is open; tapping one opens the USGS/NWS/GDACS page
+- [ ] Mac panel and window not yet visually checked (needs Screen Recording permission for Claude, or your eyes)
 
 ### Stage 5: AI briefing
 - [ ] Settings field for the Claude API key, stored in the Keychain
@@ -109,6 +112,7 @@ Tuning tool: `DEDUPE_DEBUG=1 swift test --filter Debug` prints every merge and n
 - [ ] Hide the section entirely when there is no key
 
 ### Stage 6: Widgets
+- [ ] Save the latest snapshot to disk and show it instantly at launch (alerts currently take ~8 s)
 - [ ] App Group + signing with your Team ID
 - [ ] Small: markets. Medium: markets + top alert. Large: + top headlines
 - [ ] iOS Lock Screen widget (e.g. S&P % change or an alert badge)

@@ -10,4 +10,9 @@ import Testing
     @Test func briefingComesFirst() {
         #expect(FeedSection.allCases.first == .briefing)
     }
+
+    @Test func alertsComeBeforeMarkets() {
+        let all = FeedSection.allCases
+        #expect(all.firstIndex(of: .alerts)! < all.firstIndex(of: .markets)!)
+    }
 }

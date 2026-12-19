@@ -15,12 +15,15 @@
 		744EB05EC87C0D20A3D57CF5 /* NewsStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 468D46A1AE56F0B2F32A9D74 /* NewsStore.swift */; };
 		7780C15DE6D8BB191FAC761D /* MarketsSection.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8A4AE65B8A3D7FB5CC0F60F /* MarketsSection.swift */; };
 		8106B65EFCF377BD7E2F194C /* MarketStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5D1BB999C523DBC3CE5BF12 /* MarketStore.swift */; };
+		8C3447E5674356917FD6BFC2 /* StatusHeader.swift in Sources */ = {isa = PBXBuildFile; fileRef = CDE988C62B55683866CF462A /* StatusHeader.swift */; };
 		8FC9A43B205BC19E7D8898FE /* AlertNotifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = 498EA800E761B72845CFE144 /* AlertNotifier.swift */; };
 		909550B3B7F346F470C697AF /* NewsSection.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15A6E8CBF0C4E19446F84EE1 /* NewsSection.swift */; };
 		A616B53FBB653E2B032A4F56 /* LocationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3E8FC1D9C8AF3822389DBE0 /* LocationService.swift */; };
 		A810CD80851439E9B22C8E46 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D792C2E2F45D9C9BC6CA2DD8 /* DashboardView.swift */; };
 		CCBAF00A9078825A8759EBE1 /* FeedKit in Frameworks */ = {isa = PBXBuildFile; productRef = 9B12615F2D120E574180E4B7 /* FeedKit */; };
 		CF1FDDE9A8D23E1A4B43B5DC /* StoryRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF3196B47842A04B014B45EC /* StoryRow.swift */; };
+		E46AAE121D6C8410477D4C3A /* NotificationRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 79CF7DDDBA1D3F6AB6F73268 /* NotificationRouter.swift */; };
+		EFD7056FE14A1153AD4CB2EC /* ConnectivityMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = C372FEDEDCA4D94A2B19DCB6 /* ConnectivityMonitor.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -29,11 +32,14 @@
 		2D58124B32DC82E26E0B67DC /* MarketCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarketCard.swift; sourceTree = "<group>"; };
 		468D46A1AE56F0B2F32A9D74 /* NewsStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewsStore.swift; sourceTree = "<group>"; };
 		498EA800E761B72845CFE144 /* AlertNotifier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlertNotifier.swift; sourceTree = "<group>"; };
+		79CF7DDDBA1D3F6AB6F73268 /* NotificationRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationRouter.swift; sourceTree = "<group>"; };
 		7AF64EB5D94AC373D34D9C67 /* AlertsSection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlertsSection.swift; sourceTree = "<group>"; };
 		9AF93A366ED5B4A0EB2E4A38 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
 		A8A4AE65B8A3D7FB5CC0F60F /* MarketsSection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarketsSection.swift; sourceTree = "<group>"; };
 		ABBB772BAC7753C71AC4ABF4 /* MyFeed.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = MyFeed.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		B3E8FC1D9C8AF3822389DBE0 /* LocationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationService.swift; sourceTree = "<group>"; };
+		C372FEDEDCA4D94A2B19DCB6 /* ConnectivityMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConnectivityMonitor.swift; sourceTree = "<group>"; };
+		CDE988C62B55683866CF462A /* StatusHeader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatusHeader.swift; sourceTree = "<group>"; };
 		D5D1BB999C523DBC3CE5BF12 /* MarketStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarketStore.swift; sourceTree = "<group>"; };
 		D685A5F8F567BB5DAE92860B /* MyFeedApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyFeedApp.swift; sourceTree = "<group>"; };
 		D792C2E2F45D9C9BC6CA2DD8 /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
@@ -95,6 +101,7 @@
 			children = (
 				D792C2E2F45D9C9BC6CA2DD8 /* DashboardView.swift */,
 				D685A5F8F567BB5DAE92860B /* MyFeedApp.swift */,
+				CDE988C62B55683866CF462A /* StatusHeader.swift */,
 				F9238ED2BF859A1657806319 /* Alerts */,
 				B28694E8B7681A5A94A8F771 /* App */,
 				6E19CFE667EA6C4721E56C5F /* Markets */,
@@ -107,6 +114,8 @@
 			isa = PBXGroup;
 			children = (
 				9AF93A366ED5B4A0EB2E4A38 /* AppModel.swift */,
+				C372FEDEDCA4D94A2B19DCB6 /* ConnectivityMonitor.swift */,
+				79CF7DDDBA1D3F6AB6F73268 /* NotificationRouter.swift */,
 			);
 			path = App;
 			sourceTree = "<group>";
@@ -205,6 +214,7 @@
 				406336B4B1164C520C392576 /* AlertStore.swift in Sources */,
 				07DE52B8292061004957C2EB /* AlertsSection.swift in Sources */,
 				72521ED374ABC27A41CD7D3A /* AppModel.swift in Sources */,
+				EFD7056FE14A1153AD4CB2EC /* ConnectivityMonitor.swift in Sources */,
 				A810CD80851439E9B22C8E46 /* DashboardView.swift in Sources */,
 				A616B53FBB653E2B032A4F56 /* LocationService.swift in Sources */,
 				01F733B78C09FA967552F39E /* MarketCard.swift in Sources */,
@@ -213,6 +223,8 @@
 				3AB2AA5A82AB8875454B235A /* MyFeedApp.swift in Sources */,
 				909550B3B7F346F470C697AF /* NewsSection.swift in Sources */,
 				744EB05EC87C0D20A3D57CF5 /* NewsStore.swift in Sources */,
+				E46AAE121D6C8410477D4C3A /* NotificationRouter.swift in Sources */,
+				8C3447E5674356917FD6BFC2 /* StatusHeader.swift in Sources */,
 				CF1FDDE9A8D23E1A4B43B5DC /* StoryRow.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
