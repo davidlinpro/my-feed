@@ -75,7 +75,8 @@ public enum USGSEarthquakes {
 public enum NWSAlerts {
     public static func fetch(at point: GeoPoint, session: URLSession = .shared) async throws -> [HazardAlert] {
         var c = URLComponents(string: "https://api.weather.gov/alerts/active")!
-        c.queryItems = [URLQueryItem(name: "point", value: String(format: "%.4f,%.4f", point.latitude, point.longitude))]
+        // Two decimals (about 1 km) is enough to find the alert zone without sharing an exact position.
+        c.queryItems = [URLQueryItem(name: "point", value: String(format: "%.2f,%.2f", point.latitude, point.longitude))]
         let (data, status) = try await get(c.url!, session: session, accept: "application/geo+json")
         if status == 400 || status == 404 { return [] } // Not a US location.
         guard (200..<300).contains(status) else { throw FeedError.badResponse(status: status) }

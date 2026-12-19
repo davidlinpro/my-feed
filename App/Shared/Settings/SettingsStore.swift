@@ -29,6 +29,6 @@ final class SettingsStore {
     /// Outlet names in the order the app lists them (one entry per outlet, e.g. one "BBC").
     static var outletNames: [(name: String, category: NewsCategory)] {
         var seen = Set<String>()
-        return NewsSource.defaults.compactMap { seen.insert($0.name).inserted ? ($0.name, $0.category) : nil }
+        return AppEdition.sources.compactMap { seen.insert($0.name).inserted ? ($0.name, $0.category) : nil }
     }
 }

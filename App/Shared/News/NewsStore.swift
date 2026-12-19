@@ -18,7 +18,7 @@ final class NewsStore {
 
     private var service: NewsService
 
-    init(service: NewsService = NewsService()) {
+    init(service: NewsService = NewsService(sources: AppEdition.sources)) {
         self.service = service
     }
 

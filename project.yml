@@ -14,7 +14,7 @@ settings:
     DEAD_CODE_STRIPPING: YES
     ENABLE_USER_SCRIPT_SANDBOXING: YES
     STRING_CATALOG_GENERATE_SYMBOLS: YES
-    MARKETING_VERSION: "0.1.0"
+    MARKETING_VERSION: "1.0"
     CURRENT_PROJECT_VERSION: "1"
 packages:
   FeedKit:
@@ -66,6 +66,11 @@ targets:
         "CODE_SIGN_ENTITLEMENTS[sdk=macosx*]": App/MyFeed-macOS.entitlements
         DEVELOPMENT_TEAM: 6D4Z65GR98
         ENABLE_PREVIEWS: YES
+        INFOPLIST_KEY_ITSAppUsesNonExemptEncryption: NO
+      configs:
+        # Your own builds keep Reuters, AP and Cybernews (via Google News); App Store builds don't.
+        Debug:
+          SWIFT_ACTIVE_COMPILATION_CONDITIONS: $(inherited) PERSONAL_FEEDS
   MyFeedWidgets:
     type: app-extension
     platform: macOS

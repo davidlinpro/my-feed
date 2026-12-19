@@ -180,7 +180,7 @@ final class AppModel {
 
     private func apply(_ s: FeedSettings) {
         news.settings = s
-        news.setSources(s.enabledSources())
+        news.setSources(s.enabledSources(from: AppEdition.sources))
         alerts.thresholds = s.thresholds
     }
 

@@ -39,7 +39,11 @@ Run the logic tests with `swift test` inside `Packages/FeedKit`.
 
 ## Status
 
-In development. See [Plan.md](Plan.md) for the roadmap.
+Version 1.0 is ready for App Store submission. See [Release/AppStore.md](Release/AppStore.md) for the listing and release steps, and [Plan.md](Plan.md) for the roadmap.
+
+Debug builds (run from Xcode) also read Reuters, AP and Cybernews through Google News. Release builds for the App Store use only outlets with their own public feeds.
+
+[Privacy policy](https://davidlinpro.github.io/my-feed/privacy.html) · [Support](https://davidlinpro.github.io/my-feed/)
 
 ## License
 

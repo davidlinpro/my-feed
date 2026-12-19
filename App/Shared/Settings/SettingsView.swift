@@ -9,7 +9,7 @@ struct SettingsView: View {
     var body: some View {
         #if os(macOS)
         TabView {
-            Tab("General", systemImage: "gearshape") { Form { GeneralSettings() }.formStyle(.grouped) }
+            Tab("General", systemImage: "gearshape") { Form { GeneralSettings(); AboutSettings() }.formStyle(.grouped) }
             Tab("Alerts", systemImage: "exclamationmark.triangle") {
                 Form { LocationSettings(); AlertSettings() }.formStyle(.grouped)
             }
@@ -24,9 +24,29 @@ struct SettingsView: View {
             AlertSettings()
             NewsSettings()
             GeneralSettings()
+            AboutSettings()
         }
         .navigationTitle("Settings")
         #endif
+    }
+}
+
+// MARK: - About
+
+private struct AboutSettings: View {
+    private var version: String {
+        let info = Bundle.main.infoDictionary
+        let short = info?["CFBundleShortVersionString"] as? String ?? "?"
+        let build = info?["CFBundleVersion"] as? String ?? "?"
+        return "\(short) (\(build))"
+    }
+
+    var body: some View {
+        Section("About") {
+            LabeledContent("Version", value: version)
+            Link("Privacy Policy", destination: URL(string: "https://davidlinpro.github.io/my-feed/privacy.html")!)
+            Link("Help & Support", destination: URL(string: "https://davidlinpro.github.io/my-feed/")!)
+        }
     }
 }
 

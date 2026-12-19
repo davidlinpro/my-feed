@@ -92,4 +92,14 @@ import Testing
         #expect(RefreshInterval.hourly.alerts == .seconds(600))
         #expect(RefreshInterval.frequent.alerts == .seconds(300))
     }
+
+    @Test func appStoreEditionHasNoGoogleNews() {
+        let store = NewsSource.catalog(.appStore)
+        #expect(!store.contains { $0.viaGoogleNews })
+        #expect(store.contains { $0.name == "The Guardian" })
+        #expect(store.contains { $0.name == "Al Jazeera" })
+        #expect(store.contains { $0.name == "BBC" })
+        #expect(NewsSource.catalog(.personal).contains { $0.name == "Reuters" })
+        #expect(Set(store.map(\.id)).count == store.count)
+    }
 }

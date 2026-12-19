@@ -50,7 +50,7 @@ MyFeed (Xcode project)
 | AI | TechCrunch AI, The Verge AI, MIT Technology Review AI | RSS / Atom | No |
 | Tech products | The Verge, Ars Technica | RSS | No |
 | World | BBC World | RSS | No |
-| World | Reuters, AP (via Google News RSS search; neither has a public RSS) | RSS | No |
+| World | Reuters, AP (via Google News RSS search; neither has a public RSS) — your own builds only. App Store builds use The Guardian and Al Jazeera | RSS | No |
 | World | NPR | RSS | No |
 | Briefing | Claude Messages API, `claude-opus-5-5` by default; structured JSON output, effort `medium`, server-side refusal fallback | HTTPS | User's key |
 
@@ -148,16 +148,23 @@ Tuning tool: `DEDUPE_DEBUG=1 swift test --filter Debug` prints every merge and n
 - [x] Performance: all sources fetch in parallel with 15–20 s timeouts; one polite User-Agent with a project link
 
 ### Stage 9: App Store release
-- [ ] Apple Developer Program membership ($99/yr)
-- [ ] Replace or license any data source whose terms don't allow commercial or app redistribution (see Risks)
-- [ ] Privacy manifest (`PrivacyInfo.xcprivacy`), App Privacy labels, location usage strings
-- [ ] Privacy policy page (GitHub Pages is fine); must mention that headlines, market moves, alerts and city name go to Anthropic when a key is set
-- [ ] TestFlight beta → screenshots → submission
+Decisions (Dec 19, 2026): free app; keep Yahoo for markets and accept the risk; App Store builds swap the Google News sources (Reuters, AP, Cybernews) for The Guardian and Al Jazeera; privacy page on GitHub Pages.
+
+- [x] Apple Developer Program membership (team 6D4Z65GR98)
+- [x] App Store builds use only outlets with their own feeds; Debug builds (`PERSONAL_FEEDS`) keep Reuters, AP and Cybernews
+- [x] Privacy manifests (app + widget), no tracking, no collected data; US weather lookups send a position rounded to ~1 km
+- [x] Privacy policy and support pages in `docs/`; Settings → About links to them
+- [x] Version 1.0 (build 1), export-compliance key, market "may be delayed, not financial advice" note
+- [x] Listing text, review notes, privacy label and age rating answers: `Release/AppStore.md`
+- [x] Screenshots: iPhone 6.9" ×3 and iPad 13" ×1 in `Design/AppStore/`
+- [ ] Turn on GitHub Pages (`main` → `/docs`) — you
+- [ ] Mac screenshots — you (steps in `Release/AppStore.md`)
+- [ ] Create the App Store Connect record, archive and upload, TestFlight, submit — you (steps in `Release/AppStore.md`)
 
 ## Risks / open questions
 
-- **Yahoo Finance** is an unofficial API. Its terms likely forbid use in a distributed app, and it can break without notice. Before release, switch `MarketProvider` to a licensed source (e.g. Finnhub, Twelve Data, Alpha Vantage, or Polygon). Some free tiers don't cover index values like `^GSPC`, so ETF proxies (SPY, QQQ, GLD, SLV) may be needed.
-- **Google News RSS** (used for Reuters and Cybernews) is meant for personal use. Review its terms before release, or drop it in the App Store build.
+- **Yahoo Finance** (kept for 1.0 by decision) is an unofficial API. Its terms likely forbid use in a distributed app, and it can break without notice. If Yahoo or Apple objects, switch `MarketProvider` to a licensed source (e.g. Finnhub, Twelve Data, Alpha Vantage, or Polygon). Some free tiers don't cover index values like `^GSPC`, so ETF proxies (SPY, QQQ, GLD, SLV) may be needed.
+- **Google News RSS** (Reuters, AP, Cybernews) is meant for personal use, so App Store builds don't use it (resolved).
 - **BBC and other RSS feeds** generally allow headline and link display, but not full-text republishing. We show headlines plus links only.
 - **Realtime alerts on iOS:** background refresh is opportunistic, and iOS decides when it runs. Truly instant earthquake pushes would need a small push server. That's out of scope for v1; we can revisit later.
 - **NWS covers the US only.** International users get USGS + GDACS alerts only.

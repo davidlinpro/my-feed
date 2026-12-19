@@ -1,5 +1,13 @@
 import Foundation
 
+/// Which source list a build uses.
+public enum SourceEdition: Sendable {
+    /// Includes Reuters, AP and Cybernews, read through Google News (meant for personal use).
+    case personal
+    /// Only outlets with their own public feeds, for the App Store.
+    case appStore
+}
+
 extension NewsSource {
     private static func googleNews(site: String) -> URL {
         var c = URLComponents(string: "https://news.google.com/rss/search")!
@@ -12,8 +20,30 @@ extension NewsSource {
         return c.url!
     }
 
-    /// The built-in source list. Priority: lower number wins the headline when stories merge.
-    public static let defaults: [NewsSource] = [
+    /// The source list for a build.
+    public static func catalog(_ edition: SourceEdition) -> [NewsSource] {
+        switch edition {
+        case .personal: personal
+        case .appStore: personal.filter { !$0.viaGoogleNews } + appStoreWorld
+        }
+    }
+
+    /// The personal list, used when no edition is given.
+    public static let defaults = catalog(.personal)
+
+    /// True for sources read through a Google News search rather than the outlet's own feed.
+    public var viaGoogleNews: Bool { url.host == "news.google.com" }
+
+    /// World outlets that replace Reuters and AP in the App Store build.
+    private static let appStoreWorld: [NewsSource] = [
+        NewsSource(id: "guardian-world", name: "The Guardian",
+                   url: URL(string: "https://www.theguardian.com/world/rss")!, category: .world, priority: 1),
+        NewsSource(id: "aljazeera", name: "Al Jazeera",
+                   url: URL(string: "https://www.aljazeera.com/xml/rss/all.xml")!, category: .world, priority: 2),
+    ]
+
+    /// The full list. Priority: lower number wins the headline when stories merge.
+    private static let personal: [NewsSource] = [
         // Tech & Cyber
         NewsSource(id: "bleepingcomputer", name: "BleepingComputer",
                    url: URL(string: "https://www.bleepingcomputer.com/feed/")!, category: .techCyber, priority: 10),

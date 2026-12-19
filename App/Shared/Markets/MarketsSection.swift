@@ -34,7 +34,7 @@ struct MarketsSection: View {
                         .foregroundStyle(.orange)
                 }
                 if let updated = store.lastUpdated {
-                    Text("Updated \(updated.formatted(date: .omitted, time: .shortened))")
+                    Text("Updated \(updated.formatted(date: .omitted, time: .shortened)) · Prices may be delayed. Not financial advice.")
                         .font(.caption2)
                         .foregroundStyle(.secondary)
                 }
