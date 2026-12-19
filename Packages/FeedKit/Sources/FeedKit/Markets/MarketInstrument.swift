@@ -1,7 +1,7 @@
 import Foundation
 
 /// Something the dashboard tracks a price for (an index, a commodity, a stock).
-public struct MarketInstrument: Hashable, Identifiable, Sendable {
+public struct MarketInstrument: Hashable, Identifiable, Sendable, Codable {
     /// Provider symbol, e.g. `^GSPC`.
     public let symbol: String
     /// Short display name, e.g. "S&P 500".

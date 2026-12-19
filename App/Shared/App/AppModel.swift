@@ -1,6 +1,7 @@
 import Foundation
 import Observation
 import FeedKit
+import WidgetKit
 
 /// Owns every store and runs the refresh loops for the whole app lifetime
 /// (so the Mac menu bar app keeps checking for alerts even when the panel is closed).
@@ -27,7 +28,12 @@ final class AppModel {
 
     private var started = false
 
+    @ObservationIgnored private let snapshotFile = SnapshotFile.shared(appGroup: SharedIDs.appGroup)
+    @ObservationIgnored private var savedSnapshot: FeedSnapshot?
+    @ObservationIgnored private var lastWidgetReload = Date.distantPast
+
     private init() {
+        restoreSnapshot()
         location.onChange = { [weak self] place in
             guard let self else { return }
             Task { await self.alerts.refresh(place: place) }
@@ -44,6 +50,65 @@ final class AppModel {
         Task { await alertsLoop() }
         Task { await location.refreshIfAutomatic() }
         Task { await briefingLoop() }
+        Task { await snapshotLoop() }
+    }
+
+    // MARK: Snapshot (instant launch + widgets)
+
+    /// What's on screen right now, in the shared on-disk format.
+    var currentSnapshot: FeedSnapshot {
+        var s = FeedSnapshot()
+        s.quotes = markets.quotes
+        s.marketsUpdated = markets.lastUpdated
+        s.stories = news.stories
+        s.newsUpdated = news.lastUpdated
+        s.alertPlace = alerts.resultPlace
+        s.nearbyAlerts = alerts.nearby
+        s.globalAlerts = alerts.global
+        s.alertsUpdated = alerts.lastUpdated
+        s.briefingHeadline = briefing.hasKey ? briefing.briefing?.headline : nil
+        return s
+    }
+
+    /// Fills the stores from the last saved snapshot so the dashboard isn't empty at launch.
+    private func restoreSnapshot() {
+        guard let s = snapshotFile.load() else { return }
+        savedSnapshot = s
+        markets.restore(quotes: s.quotes, updated: s.marketsUpdated)
+        news.restore(stories: s.stories, updated: s.newsUpdated)
+        // Saved alerts are only valid for the place they were computed for.
+        if s.alertPlace == location.place {
+            alerts.restore(.init(place: s.alertPlace, nearby: s.nearbyAlerts, global: s.globalAlerts),
+                           updated: s.alertsUpdated)
+        }
+    }
+
+    /// Saves the snapshot if anything changed, and tells the widgets.
+    func saveSnapshot() {
+        let s = currentSnapshot
+        guard s != savedSnapshot, s.updated != nil else { return }
+        do {
+            try snapshotFile.save(s)
+            let alertsChanged = s.nearbyAlerts != savedSnapshot?.nearbyAlerts || s.globalAlerts != savedSnapshot?.globalAlerts
+            savedSnapshot = s
+            #if DEBUG
+            print("SNAPSHOT saved \(snapshotFile.url.path)"); fflush(stdout)
+            #endif
+            // Widget reloads are budgeted by the system: markets at most every 5 minutes, alerts right away.
+            if alertsChanged || Date.now.timeIntervalSince(lastWidgetReload) >= 300 {
+                WidgetCenter.shared.reloadAllTimelines()
+                lastWidgetReload = .now
+            }
+        } catch {
+            print("Couldn't save snapshot: \(error)")
+        }
+    }
+
+    private func snapshotLoop() async {
+        while !Task.isCancelled {
+            try? await Task.sleep(for: .seconds(20))
+            saveSnapshot()
+        }
     }
 
     /// The briefing's inputs, from what the other stores already fetched.
@@ -78,11 +143,15 @@ final class AppModel {
         async let a: Void = alerts.refresh(place: location.place)
         _ = await (m, n, a)
         await briefing.refreshIfNeeded(briefingInput)
+        saveSnapshot()
     }
 
     /// Used by iOS background refresh: alerts matter most when the app isn't open.
     func backgroundRefresh() async {
-        await alerts.refresh(place: location.place)
+        async let m: Void = markets.refresh()
+        async let a: Void = alerts.refresh(place: location.place)
+        _ = await (m, a)
+        saveSnapshot()
     }
 
     private func alertsLoop(every interval: Duration = .seconds(600)) async {

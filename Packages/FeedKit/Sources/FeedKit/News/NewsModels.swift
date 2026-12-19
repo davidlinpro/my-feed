@@ -1,6 +1,6 @@
 import Foundation
 
-public enum NewsCategory: String, CaseIterable, Identifiable, Sendable {
+public enum NewsCategory: String, CaseIterable, Identifiable, Sendable, Codable, CodingKeyRepresentable {
     case techCyber
     case ai
     case world
@@ -31,7 +31,7 @@ public struct NewsSource: Hashable, Identifiable, Sendable {
 }
 
 /// A single article from one source.
-public struct Article: Hashable, Identifiable, Sendable {
+public struct Article: Hashable, Identifiable, Sendable, Codable {
     public let title: String
     public let link: URL
     public let sourceName: String
@@ -55,7 +55,7 @@ public struct Article: Hashable, Identifiable, Sendable {
 }
 
 /// One news event, possibly reported by several outlets.
-public struct Story: Identifiable, Sendable, Equatable {
+public struct Story: Identifiable, Sendable, Equatable, Codable {
     /// The article whose headline is shown (from the highest-priority source).
     public let primary: Article
     /// The same story from other outlets.

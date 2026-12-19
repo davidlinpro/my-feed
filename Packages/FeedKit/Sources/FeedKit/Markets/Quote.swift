@@ -1,8 +1,8 @@
 import Foundation
 
 /// A price snapshot for one instrument, with today's intraday history.
-public struct Quote: Identifiable, Sendable, Equatable {
-    public struct Point: Sendable, Equatable {
+public struct Quote: Identifiable, Sendable, Equatable, Codable {
+    public struct Point: Sendable, Equatable, Codable {
         public let date: Date
         public let price: Double
         public init(date: Date, price: Double) {
@@ -11,7 +11,7 @@ public struct Quote: Identifiable, Sendable, Equatable {
         }
     }
 
-    public enum MarketState: Sendable, Equatable {
+    public enum MarketState: String, Sendable, Equatable, Codable {
         case open
         case closed
     }

@@ -10,6 +10,9 @@ extension EnvironmentValues {
 struct DashboardView: View {
     @Environment(AppModel.self) private var model
     @State private var showSettings = false
+    #if os(iOS)
+    @Environment(\.openURL) private var openURL
+    #endif
 
     /// The AI Briefing appears only when the user has added a Claude API key.
     private var sections: [FeedSection] {
@@ -36,6 +39,10 @@ struct DashboardView: View {
                 Button { showSettings = true } label: { Image(systemName: "gearshape") }
                     .accessibilityLabel("Settings")
             }
+        }
+        .onOpenURL { url in
+            // Widget taps: myfeed://article?url=… opens the story; myfeed://dashboard just opens the app.
+            if case .article(let target) = DeepLink(url) { openURL(target) }
         }
         .sheet(isPresented: $showSettings) {
             NavigationStack {

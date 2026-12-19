@@ -9,6 +9,13 @@ public struct AlertService: Sendable {
         public var nearby: [HazardAlert]
         public var global: [HazardAlert]
         public var failedSources: [String]
+
+        public init(place: UserPlace?, nearby: [HazardAlert], global: [HazardAlert], failedSources: [String] = []) {
+            self.place = place
+            self.nearby = nearby
+            self.global = global
+            self.failedSources = failedSources
+        }
     }
 
     private let session: URLSession

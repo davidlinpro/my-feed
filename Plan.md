@@ -115,13 +115,17 @@ Tuning tool: `DEDUPE_DEBUG=1 swift test --filter Debug` prints every merge and n
 - [ ] First real briefing with your key (request body verified by unit tests only)
 
 ### Stage 6: Widgets
-- [ ] Save the latest snapshot to disk and show it instantly at launch (alerts currently take ~8 s)
+- [x] Save the latest snapshot to disk (`FeedSnapshot`, App Group `snapshot.json`) and show it instantly at launch
 - [x] Signing with Team ID 6D4Z65GR98 (stops macOS re-asking for location/Keychain after every rebuild)
-- [ ] Register this Mac in the developer account (Xcode → Signing & Capabilities → Register Device), needed for a provisioning profile
-- [ ] App Group + modern data-protection Keychain (needs the profile above)
-- [ ] Small: markets. Medium: markets + top alert. Large: + top headlines
-- [ ] iOS Lock Screen widget (e.g. S&P % change or an alert badge)
-- [ ] Widgets read the App Group cache; timeline reloads after app refresh
+- [x] Register this Mac in the developer account; provisioning profiles created automatically
+- [x] App Group: `group.com.davidlinpro.MyFeed` on iOS, team-prefixed `6D4Z65GR98.com.davidlinpro.MyFeed` on macOS (the Mac team profile doesn't authorize `group.` IDs)
+- [x] Modern data-protection Keychain (old key moves over automatically on first read)
+- [x] Small: markets + top alert. Medium: markets + alert + headlines. Large: AI headline + alert + markets with prices + top 5 headlines
+- [x] iOS Lock Screen widgets: rectangular (S&P, Nasdaq, alert), inline, circular (S&P %)
+- [x] Widgets read the App Group snapshot; app reloads them after saving (markets at most every 5 min, alerts immediately); widget fetches its own quotes if the app's are >20 min old
+- [x] Widget taps: headline → article (iOS via `myfeed://article`, macOS opens the browser directly); elsewhere → open the app / dashboard window
+- [x] Checked: large widget added on the iPhone simulator Home Screen shows live data; all sizes rendered light/dark; Mac widget registered with the system
+- [ ] Not yet checked by hand: Mac widget on your desktop, Lock Screen widgets on a device, tapping a headline in a real widget (link handling itself was verified)
 
 ### Stage 7: Settings
 - [ ] Location mode (auto / manual)

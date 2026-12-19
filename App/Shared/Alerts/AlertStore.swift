@@ -31,6 +31,13 @@ final class AlertStore {
     @ObservationIgnored private var requestedPlace: UserPlace?
     @ObservationIgnored private var needsRefresh = false
 
+    /// Shows saved data from the last run until the first refresh finishes. Never notifies.
+    func restore(_ saved: AlertService.Result, updated: Date?) {
+        guard result == nil else { return }
+        result = saved
+        lastUpdated = updated
+    }
+
     /// Fetches alerts for `place`. If a refresh is already running, the newest request
     /// runs right after it, so a location change is never lost.
     func refresh(place: UserPlace?) async {

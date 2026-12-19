@@ -21,6 +21,13 @@ final class NewsStore {
 
     func stories(for category: NewsCategory) -> [Story] { stories[category] ?? [] }
 
+    /// Shows saved data from the last run until the first refresh finishes.
+    func restore(stories: [NewsCategory: [Story]], updated: Date?) {
+        guard self.stories.isEmpty else { return }
+        self.stories = stories
+        lastUpdated = updated
+    }
+
     func refresh() async {
         guard !isLoading else { return }
         isLoading = true

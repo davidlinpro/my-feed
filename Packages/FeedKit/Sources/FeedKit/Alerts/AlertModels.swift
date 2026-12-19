@@ -61,7 +61,7 @@ public enum HazardSeverity: Int, Sendable, Codable, Comparable {
 }
 
 /// One disaster or hazard alert from any source.
-public struct HazardAlert: Identifiable, Hashable, Sendable {
+public struct HazardAlert: Identifiable, Hashable, Sendable, Codable {
     public let id: String
     public let kind: HazardKind
     public let severity: HazardSeverity

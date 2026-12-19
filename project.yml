@@ -27,6 +27,10 @@ targets:
       - path: App
         excludes:
           - Info.plist
+          - MyFeed.entitlements
+          - MyFeed-macOS.entitlements
+      # Widget views are also compiled into the app so it can render them for checks.
+      - path: Widgets/WidgetViews.swift
     info:
       path: App/Info.plist
       properties:
@@ -36,8 +40,17 @@ targets:
           - com.davidlinpro.MyFeed.refresh
         UIBackgroundModes:
           - fetch
+        CFBundleURLTypes:
+          - CFBundleURLName: com.davidlinpro.MyFeed
+            CFBundleURLSchemes: [myfeed]
+    entitlements:
+      path: App/MyFeed.entitlements
+      properties:
+        com.apple.security.application-groups: [group.com.davidlinpro.MyFeed]
+        keychain-access-groups: [$(AppIdentifierPrefix)com.davidlinpro.MyFeed]
     dependencies:
       - package: FeedKit
+      - target: MyFeedWidgets
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.davidlinpro.MyFeed
@@ -54,8 +67,42 @@ targets:
         INFOPLIST_KEY_NSLocationWhenInUseUsageDescription: My Feed uses your location to show earthquakes, severe weather and disasters near you.
         INFOPLIST_KEY_NSLocationUsageDescription: My Feed uses your location to show earthquakes, severe weather and disasters near you.
         CODE_SIGN_STYLE: Automatic
+        "CODE_SIGN_ENTITLEMENTS[sdk=macosx*]": App/MyFeed-macOS.entitlements
         DEVELOPMENT_TEAM: 6D4Z65GR98
         ENABLE_PREVIEWS: YES
+  MyFeedWidgets:
+    type: app-extension
+    supportedDestinations: [iOS, macOS]
+    sources:
+      - path: Widgets
+        excludes:
+          - "*.entitlements"
+          - Info.plist
+    info:
+      path: Widgets/Info.plist
+      properties:
+        CFBundleDisplayName: My Feed
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension
+    entitlements:
+      path: Widgets/MyFeedWidgets.entitlements
+      properties:
+        com.apple.security.application-groups: [group.com.davidlinpro.MyFeed]
+    dependencies:
+      - package: FeedKit
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.davidlinpro.MyFeed.Widgets
+        # macOS uses a team-prefixed App Group (no provisioning needed); iOS uses group.com.davidlinpro.MyFeed.
+        "CODE_SIGN_ENTITLEMENTS[sdk=macosx*]": Widgets/MyFeedWidgets-macOS.entitlements
+        PRODUCT_NAME: MyFeedWidgets
+        CODE_SIGN_STYLE: Automatic
+        ENABLE_APP_SANDBOX: YES
+        ENABLE_OUTGOING_NETWORK_CONNECTIONS: YES
+        SKIP_INSTALL: YES
+        LD_RUNPATH_SEARCH_PATHS: "$(inherited) @executable_path/../Frameworks @executable_path/../../Frameworks @executable_path/../../../../Frameworks"
 schemes:
   MyFeed:
     build:

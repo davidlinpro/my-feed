@@ -22,6 +22,13 @@ final class MarketStore {
         self.instruments = instruments
     }
 
+    /// Shows saved data from the last run until the first refresh finishes.
+    func restore(quotes: [Quote], updated: Date?) {
+        guard self.quotes.isEmpty else { return }
+        self.quotes = quotes
+        lastUpdated = updated
+    }
+
     func refresh() async {
         guard !isLoading else { return }
         isLoading = true
