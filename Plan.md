@@ -89,11 +89,13 @@ Tuning tool: `DEDUPE_DEBUG=1 swift test --filter Debug` prints every merge and n
 - [x] News list UI; tap opens the article in the browser; "Source +N" for merged stories; show more/less
 
 ### Stage 3: Location + alerts + notifications
-- [ ] CoreLocation permission flow, with a manual city/ZIP fallback (geocoding)
-- [ ] USGS earthquakes filtered by distance and magnitude
-- [ ] NWS alerts for US locations; GDACS for global events
-- [ ] Local notifications with thresholds; never notify twice for the same event
-- [ ] Alerts UI section (nearby first, then global)
+- [x] CoreLocation permission flow, with a manual city/ZIP fallback (geocoding); place saved between launches
+- [x] USGS earthquakes filtered by distance and magnitude (nearby M3.0+ within 300 mi shown; M6.0+ worldwide)
+- [x] NWS alerts for US locations; GDACS for global events (Orange/Red worldwide, any level nearby, no distant droughts)
+- [x] Local notifications with thresholds; never notify twice for the same event; only events < 6 h old
+- [x] App-wide refresh loops (Mac keeps checking with the panel closed); menu bar icon turns into ⚠️ for severe nearby alerts
+- [x] iOS background refresh (`BGAppRefreshTask`, ~15 min, iOS decides timing)
+- [x] Alerts UI section (nearby first, then global)
 
 ### Stage 4: Main app UI
 - [ ] macOS: `MenuBarExtra` panel with Briefing, Markets, Alerts and News sections
@@ -118,6 +120,8 @@ Tuning tool: `DEDUPE_DEBUG=1 swift test --filter Debug` prints every merge and n
 - [ ] Toggle sections and individual sources on and off
 - [ ] Optional sports/entertainment filter for World (AP and BBC Top include sports)
 - [ ] Refresh interval; launch at login (macOS)
+- [ ] "Send test notification" button (notifications are unit-tested but not yet seen end-to-end)
+- [ ] Speed up alerts: GDACS feed is ~850 KB and slow; consider caching or a lighter endpoint
 
 ### Stage 8: Polish
 - [ ] App icon and accent color

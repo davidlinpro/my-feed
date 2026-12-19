@@ -19,7 +19,18 @@ targets:
     type: application
     supportedDestinations: [iOS, macOS]
     sources:
-      - App
+      - path: App
+        excludes:
+          - Info.plist
+    info:
+      path: App/Info.plist
+      properties:
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        BGTaskSchedulerPermittedIdentifiers:
+          - com.davidlinpro.MyFeed.refresh
+        UIBackgroundModes:
+          - fetch
     dependencies:
       - package: FeedKit
     settings:
@@ -34,6 +45,9 @@ targets:
         INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight
         ENABLE_APP_SANDBOX: YES
         ENABLE_OUTGOING_NETWORK_CONNECTIONS: YES
+        ENABLE_RESOURCE_ACCESS_LOCATION: YES
+        INFOPLIST_KEY_NSLocationWhenInUseUsageDescription: My Feed uses your location to show earthquakes, severe weather and disasters near you.
+        INFOPLIST_KEY_NSLocationUsageDescription: My Feed uses your location to show earthquakes, severe weather and disasters near you.
         CODE_SIGN_STYLE: Automatic
         CODE_SIGN_IDENTITY: "-"
         ENABLE_PREVIEWS: YES

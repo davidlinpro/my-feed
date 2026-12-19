@@ -3,8 +3,7 @@ import FeedKit
 
 /// The main dashboard.
 struct DashboardView: View {
-    @State private var markets = MarketStore()
-    @State private var news = NewsStore()
+    @Environment(AppModel.self) private var model
 
     var body: some View {
         List {
@@ -16,21 +15,19 @@ struct DashboardView: View {
                 }
             }
         }
-        .task { await markets.refreshPeriodically() }
-        .task { await news.refreshPeriodically() }
-        .refreshable { await refreshAll() }
+        .refreshable { await model.refreshAll() }
         #if os(macOS)
         .safeAreaInset(edge: .bottom) {
             HStack {
                 Button {
-                    Task { await refreshAll() }
+                    Task { await model.refreshAll() }
                 } label: {
                     Label("Refresh", systemImage: "arrow.clockwise")
                 }
                 .keyboardShortcut("r")
-                .disabled(markets.isLoading || news.isLoading)
-                if let updated = news.lastUpdated {
-                    Text("News \(updated.formatted(date: .omitted, time: .shortened))")
+                .disabled(model.markets.isLoading || model.news.isLoading || model.alerts.isLoading)
+                if let updated = model.news.lastUpdated {
+                    Text("Updated \(updated.formatted(date: .omitted, time: .shortened))")
                         .font(.caption2)
                         .foregroundStyle(.secondary)
                 }
@@ -44,24 +41,20 @@ struct DashboardView: View {
         #endif
     }
 
-    private func refreshAll() async {
-        async let m: Void = markets.refresh()
-        async let n: Void = news.refresh()
-        _ = await (m, n)
-    }
-
     @ViewBuilder
     private func content(for section: FeedSection) -> some View {
         switch section {
         case .markets:
-            MarketsSection(store: markets)
+            MarketsSection(store: model.markets)
+        case .alerts:
+            AlertsSection()
         case .techCyber:
-            NewsSection(store: news, category: .techCyber)
+            NewsSection(store: model.news, category: .techCyber)
         case .ai:
-            NewsSection(store: news, category: .ai)
+            NewsSection(store: model.news, category: .ai)
         case .world:
-            NewsSection(store: news, category: .world)
-        default:
+            NewsSection(store: model.news, category: .world)
+        case .briefing:
             Text("Coming soon")
                 .foregroundStyle(.secondary)
         }
@@ -70,4 +63,5 @@ struct DashboardView: View {
 
 #Preview {
     DashboardView()
+        .environment(AppModel.shared)
 }
