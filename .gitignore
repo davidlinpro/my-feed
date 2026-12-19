@@ -8,6 +8,26 @@ build/
 xcuserdata/
 *.xcscmblueprint
 *.xccheckout
+*.xcresult
+# Xcode Cloud setup Xcode creates on its own (not used here)
+MyFeed.xcodeproj/xcshareddata/xcodecloud/
+
+# Build products and exports (archives, uploads, debug symbols)
+*.xcarchive
+*.ipa
+*.pkg
+*.dSYM
+*.dSYM.zip
+ExportOptions.plist
+
+# Apple signing files: certificates, private keys, profiles, App Store Connect API keys
+*.p12
+*.p8
+*.cer
+*.certSigningRequest
+*.mobileprovision
+*.provisionprofile
+AuthKey_*.p8
 
 # Swift Package Manager
 .build/
@@ -15,5 +35,12 @@ xcuserdata/
 Packages/*/Package.resolved
 
 # Secrets (never commit API keys)
+.env
 *.env
+.env.*
 Secrets.xcconfig
+*.secret
+*.key
+
+# Claude Code: your personal settings
+.claude/settings.local.json
