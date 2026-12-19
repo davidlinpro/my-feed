@@ -23,6 +23,20 @@
 
 SwiftUI, WidgetKit, Swift Concurrency, CoreLocation, UserNotifications. It needs no backend server: the app reads public feeds directly. Requires macOS 15+ / iOS 18+ and Xcode 16 or later.
 
+## Build and run
+
+1. Open `MyFeed.xcodeproj` in Xcode.
+2. Pick a run destination at the top: **My Mac** or an **iPhone simulator**.
+3. Press **⌘R**. On the Mac, the app appears as a newspaper icon in the menu bar.
+
+The Xcode project is generated from `project.yml`. If you change `project.yml`, regenerate the project with:
+
+```bash
+xcodegen generate
+```
+
+Run the logic tests with `swift test` inside `Packages/FeedKit`.
+
 ## Status
 
 In development. See [Plan.md](Plan.md) for the roadmap.

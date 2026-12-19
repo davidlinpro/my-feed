@@ -64,10 +64,11 @@ MyFeed (Xcode project)
 
 ### Stage 0: Project setup
 - [x] README.md and Plan.md
-- [ ] `.gitignore` for Xcode/Swift
-- [ ] Xcode multiplatform project (macOS + iOS targets), bundle ID, App Group
-- [ ] `FeedKit` local package with a test target
-- [ ] First build runs on Mac and the iOS Simulator
+- [x] `.gitignore` for Xcode/Swift
+- [x] Xcode multiplatform project generated from `project.yml` (XcodeGen), one target for macOS + iOS, bundle ID `com.davidlinpro.MyFeed`
+- [ ] App Group: moved to Stage 6 (needs your Apple Developer Team ID)
+- [x] `FeedKit` local package with a test target (Swift Testing)
+- [x] First build runs on Mac (menu bar) and the iOS Simulator
 
 ### Stage 1: Markets
 - [ ] `MarketProvider` protocol + Yahoo implementation
@@ -100,6 +101,7 @@ MyFeed (Xcode project)
 - [ ] Hide the section entirely when there is no key
 
 ### Stage 6: Widgets
+- [ ] App Group + signing with your Team ID
 - [ ] Small: markets. Medium: markets + top alert. Large: + top headlines
 - [ ] iOS Lock Screen widget (e.g. S&P % change or an alert badge)
 - [ ] Widgets read the App Group cache; timeline reloads after app refresh

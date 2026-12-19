@@ -1,0 +1,47 @@
+# Source of truth for the Xcode project. After editing, run: xcodegen generate
+name: MyFeed
+options:
+  bundleIdPrefix: com.davidlinpro
+  deploymentTarget:
+    iOS: "18.0"
+    macOS: "15.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    MARKETING_VERSION: "0.1.0"
+    CURRENT_PROJECT_VERSION: "1"
+packages:
+  FeedKit:
+    path: Packages/FeedKit
+targets:
+  MyFeed:
+    type: application
+    supportedDestinations: [iOS, macOS]
+    sources:
+      - App
+    dependencies:
+      - package: FeedKit
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.davidlinpro.MyFeed
+        PRODUCT_NAME: My Feed
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: My Feed
+        INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.news
+        INFOPLIST_KEY_LSUIElement: YES
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight
+        ENABLE_APP_SANDBOX: YES
+        ENABLE_OUTGOING_NETWORK_CONNECTIONS: YES
+        CODE_SIGN_STYLE: Automatic
+        CODE_SIGN_IDENTITY: "-"
+        ENABLE_PREVIEWS: YES
+schemes:
+  MyFeed:
+    build:
+      targets:
+        MyFeed: all
+    test:
+      targets:
+        - package: FeedKit/FeedKitTests
