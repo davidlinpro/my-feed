@@ -27,10 +27,7 @@ targets:
       - path: App
         excludes:
           - Info.plist
-          - MyFeed.entitlements
           - MyFeed-macOS.entitlements
-      # Widget views are also compiled into the app so it can render them for checks.
-      - path: Widgets/WidgetViews.swift
     info:
       path: App/Info.plist
       properties:
@@ -43,17 +40,15 @@ targets:
         CFBundleURLTypes:
           - CFBundleURLName: com.davidlinpro.MyFeed
             CFBundleURLSchemes: [myfeed]
-    entitlements:
-      path: App/MyFeed.entitlements
-      properties:
-        com.apple.security.application-groups: [group.com.davidlinpro.MyFeed]
-        keychain-access-groups: [$(AppIdentifierPrefix)com.davidlinpro.MyFeed]
     dependencies:
       - package: FeedKit
+      # Widgets are Mac-only.
       - target: MyFeedWidgets
+        destinationFilters: [macOS]
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.davidlinpro.MyFeed
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         PRODUCT_NAME: My Feed
         GENERATE_INFOPLIST_FILE: YES
         INFOPLIST_KEY_CFBundleDisplayName: My Feed
@@ -72,7 +67,7 @@ targets:
         ENABLE_PREVIEWS: YES
   MyFeedWidgets:
     type: app-extension
-    supportedDestinations: [iOS, macOS]
+    platform: macOS
     sources:
       - path: Widgets
         excludes:
@@ -86,17 +81,13 @@ targets:
         CFBundleVersion: $(CURRENT_PROJECT_VERSION)
         NSExtension:
           NSExtensionPointIdentifier: com.apple.widgetkit-extension
-    entitlements:
-      path: Widgets/MyFeedWidgets.entitlements
-      properties:
-        com.apple.security.application-groups: [group.com.davidlinpro.MyFeed]
     dependencies:
       - package: FeedKit
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.davidlinpro.MyFeed.Widgets
-        # macOS uses a team-prefixed App Group (no provisioning needed); iOS uses group.com.davidlinpro.MyFeed.
-        "CODE_SIGN_ENTITLEMENTS[sdk=macosx*]": Widgets/MyFeedWidgets-macOS.entitlements
+        # Team-prefixed App Group shared with the Mac app (no provisioning-profile entry needed).
+        CODE_SIGN_ENTITLEMENTS: Widgets/MyFeedWidgets-macOS.entitlements
         PRODUCT_NAME: MyFeedWidgets
         CODE_SIGN_STYLE: Automatic
         ENABLE_APP_SANDBOX: YES

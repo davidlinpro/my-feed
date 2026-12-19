@@ -1,7 +1,9 @@
 import Foundation
 import Observation
 import FeedKit
+#if os(macOS)
 import WidgetKit
+#endif
 
 /// Owns every store and runs the refresh loops for the whole app lifetime
 /// (so the Mac menu bar app keeps checking for alerts even when the panel is closed).
@@ -94,11 +96,15 @@ final class AppModel {
             #if DEBUG
             print("SNAPSHOT saved \(snapshotFile.url.path)"); fflush(stdout)
             #endif
-            // Widget reloads are budgeted by the system: markets at most every 5 minutes, alerts right away.
+            #if os(macOS)
+            // Desktop widgets (Mac only): markets at most every 5 minutes, alerts right away.
             if alertsChanged || Date.now.timeIntervalSince(lastWidgetReload) >= 300 {
                 WidgetCenter.shared.reloadAllTimelines()
                 lastWidgetReload = .now
             }
+            #else
+            _ = alertsChanged
+            #endif
         } catch {
             print("Couldn't save snapshot: \(error)")
         }

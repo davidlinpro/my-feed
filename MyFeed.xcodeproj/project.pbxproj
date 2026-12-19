@@ -9,7 +9,7 @@
 /* Begin PBXBuildFile section */
 		01F733B78C09FA967552F39E /* MarketCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D58124B32DC82E26E0B67DC /* MarketCard.swift */; };
 		07DE52B8292061004957C2EB /* AlertsSection.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7AF64EB5D94AC373D34D9C67 /* AlertsSection.swift */; };
-		2D5911337FCC19051F1CA8A4 /* WidgetViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24428DE466140613EC165197 /* WidgetViews.swift */; };
+		29FC6D31DB35C028AE09F1F0 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 8B66D78D1B6B23B897912B47 /* Assets.xcassets */; };
 		3181037FF53FE6D94A87F1D3 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05F64EC77077DEF426355503 /* SettingsView.swift */; };
 		3AB2AA5A82AB8875454B235A /* MyFeedApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D685A5F8F567BB5DAE92860B /* MyFeedApp.swift */; };
 		406336B4B1164C520C392576 /* AlertStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C3B61841995C21EB7209391 /* AlertStore.swift */; };
@@ -22,7 +22,7 @@
 		8106B65EFCF377BD7E2F194C /* MarketStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5D1BB999C523DBC3CE5BF12 /* MarketStore.swift */; };
 		8C3447E5674356917FD6BFC2 /* StatusHeader.swift in Sources */ = {isa = PBXBuildFile; fileRef = CDE988C62B55683866CF462A /* StatusHeader.swift */; };
 		8CE4C19628E079859236A319 /* BriefingStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2CFD734D7FF4DA5E4B700763 /* BriefingStore.swift */; };
-		8D44B1B47E5F12D1D4D1FBD1 /* MyFeedWidgets.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = B3C789C019BE62601E179564 /* MyFeedWidgets.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		8D44B1B47E5F12D1D4D1FBD1 /* MyFeedWidgets.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = B3C789C019BE62601E179564 /* MyFeedWidgets.appex */; platformFilters = (macos, ); settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		8FC9A43B205BC19E7D8898FE /* AlertNotifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = 498EA800E761B72845CFE144 /* AlertNotifier.swift */; };
 		909550B3B7F346F470C697AF /* NewsSection.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15A6E8CBF0C4E19446F84EE1 /* NewsSection.swift */; };
 		A616B53FBB653E2B032A4F56 /* LocationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3E8FC1D9C8AF3822389DBE0 /* LocationService.swift */; };
@@ -33,7 +33,6 @@
 		E46AAE121D6C8410477D4C3A /* NotificationRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 79CF7DDDBA1D3F6AB6F73268 /* NotificationRouter.swift */; };
 		EFD7056FE14A1153AD4CB2EC /* ConnectivityMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = C372FEDEDCA4D94A2B19DCB6 /* ConnectivityMonitor.swift */; };
 		EFED4D293F33CC1AAD9761B6 /* KeychainStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2495A7A51AE560749A82AA5C /* KeychainStore.swift */; };
-		F42B927E7DEC681E80792F7E /* WidgetRenderCheck.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88C97E03357D7B8E7FB8BF02 /* WidgetRenderCheck.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -73,11 +72,11 @@
 		498EA800E761B72845CFE144 /* AlertNotifier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlertNotifier.swift; sourceTree = "<group>"; };
 		79CF7DDDBA1D3F6AB6F73268 /* NotificationRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationRouter.swift; sourceTree = "<group>"; };
 		7AF64EB5D94AC373D34D9C67 /* AlertsSection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlertsSection.swift; sourceTree = "<group>"; };
-		88C97E03357D7B8E7FB8BF02 /* WidgetRenderCheck.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetRenderCheck.swift; sourceTree = "<group>"; };
+		8B66D78D1B6B23B897912B47 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		9AF93A366ED5B4A0EB2E4A38 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
 		A8A4AE65B8A3D7FB5CC0F60F /* MarketsSection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarketsSection.swift; sourceTree = "<group>"; };
 		ABBB772BAC7753C71AC4ABF4 /* MyFeed.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = MyFeed.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		B3C789C019BE62601E179564 /* MyFeedWidgets.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = MyFeedWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		B3C789C019BE62601E179564 /* MyFeedWidgets.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = MyFeedWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		B3E8FC1D9C8AF3822389DBE0 /* LocationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationService.swift; sourceTree = "<group>"; };
 		B5D0FB6E08993673DA140B1C /* MyFeedWidgets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyFeedWidgets.swift; sourceTree = "<group>"; };
 		C372FEDEDCA4D94A2B19DCB6 /* ConnectivityMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConnectivityMonitor.swift; sourceTree = "<group>"; };
@@ -138,6 +137,14 @@
 			);
 			sourceTree = "<group>";
 		};
+		5169CCDCA38270BFC46B8178 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				8B66D78D1B6B23B897912B47 /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
 		682DB1E62AFF564659060565 /* Widgets */ = {
 			isa = PBXGroup;
 			children = (
@@ -189,7 +196,6 @@
 				C372FEDEDCA4D94A2B19DCB6 /* ConnectivityMonitor.swift */,
 				2495A7A51AE560749A82AA5C /* KeychainStore.swift */,
 				79CF7DDDBA1D3F6AB6F73268 /* NotificationRouter.swift */,
-				88C97E03357D7B8E7FB8BF02 /* WidgetRenderCheck.swift */,
 			);
 			path = App;
 			sourceTree = "<group>";
@@ -197,6 +203,7 @@
 		D6033F184A12BC3A71045E6A /* App */ = {
 			isa = PBXGroup;
 			children = (
+				5169CCDCA38270BFC46B8178 /* Resources */,
 				7C7F994883DBE52DE6AEEB51 /* Shared */,
 			);
 			path = App;
@@ -237,6 +244,7 @@
 			buildConfigurationList = 5E2D95304C4ED6A40D39DB1C /* Build configuration list for PBXNativeTarget "MyFeed" */;
 			buildPhases = (
 				9985B0590A18D738FA76EDBF /* Sources */,
+				8837AAD7539F48150949ACA9 /* Resources */,
 				9D877D53511CB031D5F5A24A /* Frameworks */,
 				A46E7CC933867F3FD72BBC53 /* Embed Foundation Extensions */,
 			);
@@ -314,6 +322,17 @@
 		};
 /* End PBXProject section */
 
+/* Begin PBXResourcesBuildPhase section */
+		8837AAD7539F48150949ACA9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				29FC6D31DB35C028AE09F1F0 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
 /* Begin PBXSourcesBuildPhase section */
 		3C5F01A190FD4681201A7F37 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
@@ -348,8 +367,6 @@
 				3181037FF53FE6D94A87F1D3 /* SettingsView.swift in Sources */,
 				8C3447E5674356917FD6BFC2 /* StatusHeader.swift in Sources */,
 				CF1FDDE9A8D23E1A4B43B5DC /* StoryRow.swift in Sources */,
-				F42B927E7DEC681E80792F7E /* WidgetRenderCheck.swift in Sources */,
-				2D5911337FCC19051F1CA8A4 /* WidgetViews.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -358,6 +375,9 @@
 /* Begin PBXTargetDependency section */
 		0355C41372A753B5D87559FC /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
+			platformFilters = (
+				macos,
+			);
 			target = EBB650DCCD3AF9565E661CDC /* MyFeedWidgets */;
 			targetProxy = 7713277F3557B8507D0A864B /* PBXContainerItemProxy */;
 		};
@@ -426,7 +446,6 @@
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				SDKROOT = auto;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
@@ -438,7 +457,6 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				CODE_SIGN_ENTITLEMENTS = App/MyFeed.entitlements;
 				"CODE_SIGN_ENTITLEMENTS[sdk=macosx*]" = "App/MyFeed-macOS.entitlements";
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CODE_SIGN_STYLE = Automatic;
@@ -475,7 +493,6 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				CODE_SIGN_ENTITLEMENTS = App/MyFeed.entitlements;
 				"CODE_SIGN_ENTITLEMENTS[sdk=macosx*]" = "App/MyFeed-macOS.entitlements";
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CODE_SIGN_STYLE = Automatic;
@@ -563,7 +580,6 @@
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				SDKROOT = auto;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_COMPILATION_MODE = wholemodule;
 				SWIFT_OPTIMIZATION_LEVEL = "-O";
@@ -574,44 +590,34 @@
 		9DE029456D54060CF57D4ACE /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				CODE_SIGN_ENTITLEMENTS = Widgets/MyFeedWidgets.entitlements;
-				"CODE_SIGN_ENTITLEMENTS[sdk=macosx*]" = "Widgets/MyFeedWidgets-macOS.entitlements";
+				CODE_SIGN_ENTITLEMENTS = "Widgets/MyFeedWidgets-macOS.entitlements";
 				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
 				INFOPLIST_FILE = Widgets/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks @executable_path/../../Frameworks @executable_path/../../../../Frameworks";
 				PRODUCT_BUNDLE_IDENTIFIER = com.davidlinpro.MyFeed.Widgets;
 				PRODUCT_NAME = MyFeedWidgets;
-				SDKROOT = auto;
+				SDKROOT = macosx;
 				SKIP_INSTALL = YES;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
-				SUPPORTS_MACCATALYST = NO;
-				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
-				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = YES;
-				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Release;
 		};
 		C86F3839A539A00FB94BC5C4 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				CODE_SIGN_ENTITLEMENTS = Widgets/MyFeedWidgets.entitlements;
-				"CODE_SIGN_ENTITLEMENTS[sdk=macosx*]" = "Widgets/MyFeedWidgets-macOS.entitlements";
+				CODE_SIGN_ENTITLEMENTS = "Widgets/MyFeedWidgets-macOS.entitlements";
 				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
 				INFOPLIST_FILE = Widgets/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks @executable_path/../../Frameworks @executable_path/../../../../Frameworks";
 				PRODUCT_BUNDLE_IDENTIFIER = com.davidlinpro.MyFeed.Widgets;
 				PRODUCT_NAME = MyFeedWidgets;
-				SDKROOT = auto;
+				SDKROOT = macosx;
 				SKIP_INSTALL = YES;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
-				SUPPORTS_MACCATALYST = NO;
-				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
-				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = YES;
-				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Debug;
 		};

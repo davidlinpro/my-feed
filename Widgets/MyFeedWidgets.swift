@@ -25,13 +25,7 @@ struct OverviewWidget: Widget {
         .supportedFamilies(Self.families)
     }
 
-    static var families: [WidgetFamily] {
-        #if os(iOS)
-        [.systemSmall, .systemMedium, .systemLarge, .accessoryRectangular, .accessoryInline, .accessoryCircular]
-        #else
-        [.systemSmall, .systemMedium, .systemLarge]
-        #endif
-    }
+    static let families: [WidgetFamily] = [.systemSmall, .systemMedium, .systemLarge]
 }
 
 private struct FamilyReader: View {

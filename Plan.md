@@ -5,14 +5,14 @@ This file is the working roadmap. Check items off as they land.
 ## Goals
 
 1. Show the day's most important information at a glance: markets, nearby disasters, cyber/tech, AI and world news.
-2. Run natively on **macOS** (menu bar app + desktop widget) and **iOS** (app + widgets) from one codebase.
+2. Run natively on **macOS** (menu bar app + desktop widget) and **iOS** (app only, no widgets) from one codebase.
 3. Be ready for the **App Store**, so anyone can use it with their own location and, optionally, their own Claude API key.
 
 ## Decisions so far
 
 | Topic | Decision |
 |---|---|
-| Platform | Native SwiftUI multiplatform app (macOS + iOS), with WidgetKit widgets |
+| Platform | Native SwiftUI multiplatform app (macOS + iOS), with a WidgetKit desktop widget on macOS only |
 | Backend | None. The app fetches public feeds directly |
 | Location | CoreLocation ("When In Use"), with a manual city/ZIP fallback if the user declines |
 | Notifications | Local notifications. Defaults: M4.5+ within ~300 mi, M6.5+ anywhere, NWS Severe/Extreme warnings |
@@ -27,13 +27,14 @@ MyFeed (Xcode project)
 ├── Shared/              ← SwiftUI views used on both platforms
 ├── macOS/               ← MenuBarExtra app, settings window
 ├── iOS/                 ← Tab-based app
-├── Widgets/             ← WidgetKit extension (macOS + iOS)
+├── Widgets/             ← WidgetKit desktop widget (macOS only)
+├── Design/              ← app icon source (make-icon.swift) and exported PNGs
 └── Packages/FeedKit/    ← Local Swift package: models, fetchers, dedupe, AI, cache (unit-tested)
 ```
 
 - **FeedKit** holds all non-UI logic so the app, widgets and tests share it.
 - **Providers** sit behind protocols (`MarketProvider`, `NewsSource`, `AlertSource`), so a data source can be swapped without touching the UI. This matters for App Store licensing; see Risks.
-- **Shared cache:** the app writes the latest snapshot to an App Group container, and widgets read from it.
+- **Shared cache:** the app writes the latest snapshot to disk (on the Mac, an App Group container the widget reads from).
 - **Refresh:** the app refreshes every 5–15 minutes while open. In the background it uses `BGAppRefreshTask` on iOS and a timer on macOS, since the menu bar app keeps running.
 
 ## Data sources (verified reachable 2026-12-18)
@@ -121,11 +122,10 @@ Tuning tool: `DEDUPE_DEBUG=1 swift test --filter Debug` prints every merge and n
 - [x] App Group: `group.com.davidlinpro.MyFeed` on iOS, team-prefixed `6D4Z65GR98.com.davidlinpro.MyFeed` on macOS (the Mac team profile doesn't authorize `group.` IDs)
 - [x] Modern data-protection Keychain (old key moves over automatically on first read)
 - [x] Small: markets + top alert. Medium: markets + alert + headlines. Large: AI headline + alert + markets with prices + top 5 headlines
-- [x] iOS Lock Screen widgets: rectangular (S&P, Nasdaq, alert), inline, circular (S&P %)
+- [x] Widgets are Mac-only by decision (no iPhone Home/Lock Screen widgets)
 - [x] Widgets read the App Group snapshot; app reloads them after saving (markets at most every 5 min, alerts immediately); widget fetches its own quotes if the app's are >20 min old
-- [x] Widget taps: headline → article (iOS via `myfeed://article`, macOS opens the browser directly); elsewhere → open the app / dashboard window
-- [x] Checked: large widget added on the iPhone simulator Home Screen shows live data; all sizes rendered light/dark; Mac widget registered with the system
-- [ ] Not yet checked by hand: Mac widget on your desktop, Lock Screen widgets on a device, tapping a headline in a real widget (link handling itself was verified)
+- [x] Widget taps: headline → article in the browser; elsewhere → dashboard window
+- [x] Checked: all sizes rendered light/dark; Mac widget on your desktop confirmed good
 
 ### Stage 7: Settings
 - [ ] Location mode (auto / manual)
@@ -137,7 +137,8 @@ Tuning tool: `DEDUPE_DEBUG=1 swift test --filter Debug` prints every merge and n
 - [ ] Speed up alerts: GDACS feed is ~850 KB and slow; consider caching or a lighter endpoint
 
 ### Stage 8: Polish
-- [ ] App icon and accent color
+- [x] App icon (drawn by `Design/make-icon.swift`: iPhone 1024 full-bleed, Mac sizes 16–1024 on the macOS grid)
+- [ ] Accent color
 - [ ] Dark mode, Dynamic Type, VoiceOver labels
 - [ ] Offline: show the last cached snapshot
 - [ ] Performance: parallel fetches, timeouts, polite User-Agent

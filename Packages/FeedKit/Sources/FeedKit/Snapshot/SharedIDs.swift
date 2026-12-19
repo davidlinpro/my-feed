@@ -3,12 +3,9 @@ import Foundation
 /// Identifiers shared by the app and its widgets.
 public enum SharedIDs {
     /// The App Group both the app and the widget extension can read and write.
-    /// macOS uses a team-prefixed group (works without a provisioning-profile entry); iOS needs `group.`.
-    #if os(macOS)
+    /// Shared by the Mac app and its desktop widget (team-prefixed, so no provisioning-profile entry
+    /// is needed). The iPhone app has no widget, so it saves its snapshot in its own container instead.
     public static let appGroup = "6D4Z65GR98.com.davidlinpro.MyFeed"
-    #else
-    public static let appGroup = "group.com.davidlinpro.MyFeed"
-    #endif
     /// Widget kind for the main dashboard widget.
     public static let overviewWidget = "Overview"
 }

@@ -17,7 +17,7 @@
 | Platform | How you see it |
 |---|---|
 | macOS | Menu bar app, desktop widget, notifications |
-| iPhone / iPad | App, Home Screen and Lock Screen widgets, notifications |
+| iPhone / iPad | App and notifications |
 
 ## Tech
 

@@ -50,12 +50,7 @@ struct MyFeedApp: App {
                     .navigationTitle("My Feed")
             }
             .environment(model)
-            .task {
-                model.start()
-                #if DEBUG
-                WidgetRenderCheck.runIfRequested(model)
-                #endif
-            }
+            .task { model.start() }
         }
         .onChange(of: scenePhase) { _, phase in
             if phase == .background { BackgroundRefresh.schedule() }

@@ -2,7 +2,7 @@ import SwiftUI
 import WidgetKit
 import FeedKit
 
-/// Draws the My Feed widget for any size. Also compiled into the app (for rendering checks).
+/// Draws the My Feed desktop widget (macOS) for any size.
 struct FeedWidgetView: View {
     let snapshot: FeedSnapshot?
     let family: WidgetFamily
@@ -25,11 +25,6 @@ struct FeedWidgetView: View {
         case .systemSmall: SmallView(s: s, now: now)
         case .systemMedium: MediumView(s: s, now: now)
         case .systemLarge, .systemExtraLarge: LargeView(s: s, now: now)
-        #if os(iOS)
-        case .accessoryInline: InlineView(s: s)
-        case .accessoryCircular: CircularView(s: s)
-        case .accessoryRectangular: RectangularView(s: s)
-        #endif
         default: SmallView(s: s, now: now)
         }
     }
@@ -116,14 +111,8 @@ private struct StoryLine: View {
         return story.primary.sourceName + (extra > 0 ? " +\(extra)" : "")
     }
 
-    /// iOS hands widget links to the app; macOS opens web links directly in the browser.
-    private var link: URL {
-        #if os(iOS)
-        DeepLink.article(story.primary.link).url
-        #else
-        story.primary.link
-        #endif
-    }
+    /// macOS opens web links from widgets directly in the browser.
+    private var link: URL { story.primary.link }
 }
 
 private struct Header: View {
@@ -212,49 +201,3 @@ private struct LargeView: View {
         }
     }
 }
-
-#if os(iOS)
-private struct InlineView: View {
-    let s: FeedSnapshot
-    var body: some View {
-        let parts = [MarketInstrument.sp500, .nasdaq].compactMap { s.quote($0) }.map {
-            "\($0.instrument == .sp500 ? "S&P" : "Nasdaq") \($0.changePercent.formatted(.number.precision(.fractionLength(1)).sign(strategy: .always())))%"
-        }
-        Text(parts.joined(separator: " · "))
-    }
-}
-
-private struct CircularView: View {
-    let s: FeedSnapshot
-    var body: some View {
-        if let q = s.quote(.sp500) {
-            VStack(spacing: 0) {
-                Image(systemName: q.isUp ? "arrow.up" : "arrow.down").font(.caption2.weight(.bold))
-                Text(abs(q.changePercent).formatted(.number.precision(.fractionLength(1))) + "%")
-                    .font(.caption.weight(.semibold)).minimumScaleFactor(0.6)
-                Text("S&P").font(.system(size: 9))
-            }
-        }
-    }
-}
-
-private struct RectangularView: View {
-    let s: FeedSnapshot
-    var body: some View {
-        VStack(alignment: .leading, spacing: 1) {
-            ForEach([MarketInstrument.sp500, .nasdaq].compactMap { s.quote($0) }) { q in
-                HStack {
-                    Text(q.instrument.name)
-                    Spacer()
-                    Text("\(q.isUp ? "▲" : "▼") \(abs(q.changePercent).formatted(.number.precision(.fractionLength(2))))%")
-                        .monospacedDigit()
-                }
-                .font(.caption)
-            }
-            if let alert = s.headlineAlert {
-                Label(alert.title, systemImage: alert.kind.symbol).font(.caption2.weight(.semibold)).lineLimit(1)
-            }
-        }
-    }
-}
-#endif
