@@ -1,0 +1,826 @@
+<?xml version="1.0" encoding="UTF-8"?><feed
+	xmlns="http://www.w3.org/2005/Atom"
+	xmlns:thr="http://purl.org/syndication/thread/1.0"
+	xml:lang="en-US"
+	>
+	<title type="text">AI | The Verge</title>
+	<subtitle type="text">The Verge is about technology and how it makes us feel. Founded in 2011, we offer our audience everything from breaking news to reviews to award-winning features and investigations, on our site, in video, and in podcasts.</subtitle>
+
+	<updated>2026-12-18T23:04:08+00:00</updated>
+
+	<link rel="alternate" type="text/html" href="https://www.theverge.com/ai-artificial-intelligence" />
+	<id>https://www.theverge.com/rss/ai-artificial-intelligence/index.xml</id>
+	<link rel="self" type="application/atom+xml" href="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml" />
+
+	<icon>https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/verge-rss-large_80b47e.png?w=150&amp;h=150&amp;crop=1</icon>
+		<entry>
+			
+			<author>
+				<name>Jay Peters</name>
+			</author>
+			
+			<title type="html"><![CDATA[ChatGPT’s Skydive voice control is now on Windows]]></title>
+			<link rel="alternate" type="text/html" href="https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control" />
+			<id>https://www.theverge.com/?p=1059712</id>
+			<updated>2026-12-18T18:04:08-05:00</updated>
+			<published>2026-12-18T18:04:08-05:00</published>
+			<category scheme="https://www.theverge.com" term="AI" /><category scheme="https://www.theverge.com" term="News" /><category scheme="https://www.theverge.com" term="OpenAI" /><category scheme="https://www.theverge.com" term="Tech" />
+							<summary type="html"><![CDATA[OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at [&#8230;]]]></summary>
+			
+							<content type="html">
+											<![CDATA[
+
+						
+<figure>
+
+<img alt="ChatGPT Skydive showing listening icon at top of screen" data-caption="" data-portal-copyright="Photo: Allison Johnson / The Verge" data-has-syndication-rights="1" src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04475_processed.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100" />
+	<figcaption>
+		</figcaption>
+</figure>
+<p class="wp-block-paragraph">OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, <a href="https://x.com/ChatGPT/status/2134029835479499198">OpenAI announced today</a>. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at $100 per month) and Business Premium users, but until January 2nd, subscribers to the ChatGPT Plus ($20 per month) and Business Standard plans can try Skydive for free for one hour per week.</p>
+<p class="wp-block-paragraph">Skydive lets you use your voice to control what you're doing on your computer, and OpenAI has <a href="https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use">touted its speed</a>. …</p>
+<p><a href="https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control">Read the full story at The Verge.</a></p>
+						]]>
+									</content>
+			
+					</entry>
+			<entry>
+			
+			<author>
+				<name>Jay Peters</name>
+			</author>
+			
+			<title type="html"><![CDATA[FTC and DOJ say that reverse acquihires need to go through antitrust review]]></title>
+			<link rel="alternate" type="text/html" href="https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust" />
+			<id>https://www.theverge.com/?p=1059671</id>
+			<updated>2026-12-18T17:37:33-05:00</updated>
+			<published>2026-12-18T17:37:33-05:00</published>
+			<category scheme="https://www.theverge.com" term="AI" /><category scheme="https://www.theverge.com" term="News" /><category scheme="https://www.theverge.com" term="Policy" />
+							<summary type="html"><![CDATA[Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these "reverse acquihires" saying that the deals still need to be reported [&#8230;]]]></summary>
+			
+							<content type="html">
+											<![CDATA[
+
+						
+<figure>
+
+<img alt="Illustration of the FTC seal." data-caption="" data-portal-copyright="Image: Cath Virginia / The Verge" data-has-syndication-rights="1" src="https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS500_FTC_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100" />
+	<figcaption>
+		</figcaption>
+</figure>
+<p class="wp-block-paragraph">Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a <a href="https://www.ftc.gov/system/files/ftc_gov/pdf/joint-ftc-doj-reverse-acquihire-statement.pdf">policy statement</a> about these "reverse acquihires" saying that the deals still need to be reported as required by antitrust law, <a href="https://www.bloomberg.com/news/articles/2026-12-17/-acquihire-deals-must-face-antitrust-scrutiny-us-agencies-say">according to <em>Bloomberg</em></a>, and that failing to do so could result in legal action against them.</p>
+<p class="wp-block-paragraph">That could apply to arrangements like <a href="https://www.theverge.com/2024/3/22/24109260/microsoft-openai-playbook-inflection-ai">Microsoft's 2024 deal for Inflection AI</a> that included bringing on co-founder Mustafa Suleyman, who is now the CEO of Microsoft AI, most of its …</p>
+<p><a href="https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust">Read the full story at The Verge.</a></p>
+						]]>
+									</content>
+			
+					</entry>
+			<entry>
+			
+			<author>
+				<name>Robert Hart</name>
+			</author>
+			
+			<title type="html"><![CDATA[Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’]]></title>
+			<link rel="alternate" type="text/html" href="https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses" />
+			<id>https://www.theverge.com/?p=1059029</id>
+			<updated>2026-12-18T08:00:03-05:00</updated>
+			<published>2026-12-18T08:00:03-05:00</published>
+			<category scheme="https://www.theverge.com" term="AI" /><category scheme="https://www.theverge.com" term="Anthropic" /><category scheme="https://www.theverge.com" term="News" /><category scheme="https://www.theverge.com" term="Science" />
+							<summary type="html"><![CDATA[Anthropic says its Claude AI agents have generated "tens of thousands" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's "conjectures" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI [&#8230;]]]></summary>
+			
+							<content type="html">
+											<![CDATA[
+
+						
+<figure>
+
+<img alt="" data-caption="" data-portal-copyright="Image: The Verge" data-has-syndication-rights="1" src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100" />
+	<figcaption>
+		</figcaption>
+</figure>
+<p class="wp-block-paragraph">Anthropic says its Claude AI agents have generated "tens of thousands" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's "conjectures" out in the real world, and is offering up to $100 million in grants to encourage them to do so.</p>
+<p class="wp-block-paragraph">In a <a href="https://www.anthropic.com/conjectures">blog post</a> published Thursday, the AI company said its in-house scientists used teams of "thousands of Claude agents" to analyze publicly available genomics data and suggest new hypotheses. The agents were usually only given "high-level guidance" to search for "anything that looks novel, unusual, or unprecedented that would, if true, change our understanding of  …</p>
+<p><a href="https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses">Read the full story at The Verge.</a></p>
+						]]>
+									</content>
+			
+					</entry>
+			<entry>
+			
+			<author>
+				<name>Justine Calma</name>
+			</author>
+			
+			<title type="html"><![CDATA[Meta’s massive AI data center is putting Congress’ new permitting law to the test]]></title>
+			<link rel="alternate" type="text/html" href="https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law" />
+			<id>https://www.theverge.com/?p=1058774</id>
+			<updated>2026-12-17T21:01:55-05:00</updated>
+			<published>2026-12-17T21:01:55-05:00</published>
+			<category scheme="https://www.theverge.com" term="AI" /><category scheme="https://www.theverge.com" term="Energy" /><category scheme="https://www.theverge.com" term="Environment" /><category scheme="https://www.theverge.com" term="Meta" /><category scheme="https://www.theverge.com" term="Science" /><category scheme="https://www.theverge.com" term="Tech" />
+							<summary type="html"><![CDATA[To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's [&#8230;]]]></summary>
+			
+							<content type="html">
+											<![CDATA[
+
+						
+<figure>
+
+<img alt="Photo collage of a server room with data visualizations." data-caption="" data-portal-copyright="Image: Cath Virginia / The Verge, Getty Images" data-has-syndication-rights="1" src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100" />
+	<figcaption>
+		</figcaption>
+</figure>
+<p class="wp-block-paragraph">To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure.</p>
+<p class="wp-block-paragraph">The Louisiana Public Service Commission (LPSC) approved Entergy's proposal on Wednesday after heated debate over whether the companies are in compliance with rules <a href="https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers">Congress just passed</a> to prevent data centers from raising residents' utility bills.</p>
+<p class="wp-block-paragraph">Donald Trump signed a sweeping permitting bill into law earlier this month, called the <a href="https://www.congress.gov/bill/119th-congress/house-bill/2347">Bipa …</a></p>
+<p><a href="https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law">Read the full story at The Verge.</a></p>
+						]]>
+									</content>
+			
+					</entry>
+			<entry>
+			
+			<author>
+				<name>Lauren Feiner</name>
+			</author>
+			
+			<title type="html"><![CDATA[Congress found a guy they’re madder at than Jensen Huang]]></title>
+			<link rel="alternate" type="text/html" href="https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing" />
+			<id>https://www.theverge.com/?p=1058656</id>
+			<updated>2026-12-17T16:56:23-05:00</updated>
+			<published>2026-12-17T16:56:23-05:00</published>
+			<category scheme="https://www.theverge.com" term="AI" /><category scheme="https://www.theverge.com" term="Nvidia" /><category scheme="https://www.theverge.com" term="Policy" /><category scheme="https://www.theverge.com" term="Politics" /><category scheme="https://www.theverge.com" term="Report" /><category scheme="https://www.theverge.com" term="Tech" />
+							<summary type="html"><![CDATA[Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with "LFG" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of the aisle questioned his fitness for the job, [&#8230;]]]></summary>
+			
+							<content type="html">
+											<![CDATA[
+
+						
+<figure>
+
+<img alt="Commerce Secretary Howard Lutnick" data-caption="" data-portal-copyright="Image: Bloomberg via Getty Images" data-has-syndication-rights="1" src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309648226.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100" />
+	<figcaption>
+		</figcaption>
+</figure>
+<p class="wp-block-paragraph">Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with <a href="https://x.com/howardlutnick/status/2128254757085057301">"LFG" energy</a>. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of the aisle questioned his fitness for the job, told him he was hurting the country, and asked if he was sitting at the "kiddie table" in President Donald Trump's cabinet.</p>
+<p class="wp-block-paragraph">Lutnick is a key source of information in the massive security scandal involving <a href="https://www.theverge.com/policy/1049918/jensen-huang-nvidia-senate-banking-hearing">Nvidia CEO Jensen Huang</a>, who admitted to an affair with Alice Huang (no relation), a woman suspect …</p>
+<p><a href="https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing">Read the full story at The Verge.</a></p>
+						]]>
+									</content>
+			
+					</entry>
+			<entry>
+			
+			<author>
+				<name>Robert Hart</name>
+			</author>
+			
+			<title type="html"><![CDATA[People are going viral turning GPT-6.3 Astra into a surveillance machine]]></title>
+			<link rel="alternate" type="text/html" href="https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine" />
+			<id>https://www.theverge.com/?p=1058449</id>
+			<updated>2026-12-17T19:37:57-05:00</updated>
+			<published>2026-12-17T13:53:08-05:00</published>
+			<category scheme="https://www.theverge.com" term="AI" /><category scheme="https://www.theverge.com" term="OpenAI" /><category scheme="https://www.theverge.com" term="Privacy" /><category scheme="https://www.theverge.com" term="Tech" />
+							<summary type="html"><![CDATA[From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips would have you believe. Just days after the release [&#8230;]]]></summary>
+			
+							<content type="html">
+											<![CDATA[
+
+						
+<figure>
+
+<img alt="Screenshot of viral clip of AI allegedly reading lips" data-caption="" data-portal-copyright="Image: &lt;a href=“https://x.com/Haylesdefi/status/2133069192731791568”&gt;X&lt;/a&gt;" data-has-syndication-rights="1" src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-17-at-1.45.23-PM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100" />
+	<figcaption>
+		</figcaption>
+</figure>
+<p class="wp-block-paragraph">From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips would have you believe.</p>
+<p class="wp-block-paragraph">Just days after the <a href="https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra">release</a> of GPT-6.3 Astra, people have claimed to ask the model to <a href="https://x.com/Haylesdefi/status/2133069192731791568">decipher</a> viral mid-game <a href="https://x.com/Its_lakshya_ai/status/2132681247487074457">arguments</a> between couples at <a href="https://www.nytimes.com/athletic/7192244/2026/04/13/inside-the-nba-pacers-fan-viral-couple-shaq/">Indiana Pacers</a> and <a href="https://www.theguardian.com/us-news/2026/nov/24/georgia-tech-football-couple-arguing-espn">Georgia Tech</a> games, <a href="https://x.com/SaraDiscovers/status/2133480363389534293">eavesdrop</a> on a conversation between Donald Trump and Jeffrey Epstein, <a href="https://x.com/Intelligence_ai/status/2132995321836052915?s=20">guess passwords</a> from obscured video footage, and work out what people are <a href="https://www.reddit.com/r/OpenAI/comments/1yj4jm9/astra_63_can_figure_out_what_i_am_typing_from/">ty …</a></p>
+<p><a href="https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine">Read the full story at The Verge.</a></p>
+						]]>
+									</content>
+			
+					</entry>
+			<entry>
+			
+			<author>
+				<name>Stevie Bonifield</name>
+			</author>
+			
+			<title type="html"><![CDATA[You can use Claude to dictate text in other apps and websites now]]></title>
+			<link rel="alternate" type="text/html" href="https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation" />
+			<id>https://www.theverge.com/?p=1058421</id>
+			<updated>2026-12-17T13:38:15-05:00</updated>
+			<published>2026-12-17T13:12:25-05:00</published>
+			<category scheme="https://www.theverge.com" term="AI" /><category scheme="https://www.theverge.com" term="Anthropic" /><category scheme="https://www.theverge.com" term="News" />
+							<summary type="html"><![CDATA[A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a text field in [&#8230;]]]></summary>
+			
+							<content type="html">
+											<![CDATA[
+
+						
+<figure>
+
+<img alt="A promotional screenshot for Claude’s quick write feature" data-caption="" data-portal-copyright="Image: Anthropic" data-has-syndication-rights="1" src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/claude-quick-write-beta.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100" />
+	<figcaption>
+		</figcaption>
+</figure>
+<p class="wp-block-paragraph">A new <a href="https://support.claude.com/en/articles/18981055-use-quick-write-in-claude-desktop" data-type="link" data-id="https://support.claude.com/en/articles/18981055-use-quick-write-in-claude-desktop">quick write beta feature</a> in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a text field in another app, like the box for an email draft, and hold a keyboard shortcut to start dictating what you want Claude to type in. You can also use a second shortcut to tell Claude to generate a draft for you instead of dictating each word yourself. Anthropic says quick write works in "almost any" other app or website, except for terminals or password fields …</p>
+<p><a href="https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation">Read the full story at The Verge.</a></p>
+						]]>
+									</content>
+			
+					</entry>
+			<entry>
+			
+			<author>
+				<name>Nilay Patel</name>
+			</author>
+			
+			<title type="html"><![CDATA[Signal’s Meredith Whittaker warns AI could end private messaging within two years]]></title>
+			<link rel="alternate" type="text/html" href="https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption" />
+			<id>https://www.theverge.com/?p=1057751</id>
+			<updated>2026-12-17T14:13:08-05:00</updated>
+			<published>2026-12-17T10:00:00-05:00</published>
+			<category scheme="https://www.theverge.com" term="AI" /><category scheme="https://www.theverge.com" term="Apps" /><category scheme="https://www.theverge.com" term="Decoder" /><category scheme="https://www.theverge.com" term="Podcasts" /><category scheme="https://www.theverge.com" term="Privacy" /><category scheme="https://www.theverge.com" term="Security" /><category scheme="https://www.theverge.com" term="Tech" />
+							<summary type="html"><![CDATA[Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her extensive work in both AI and secure messaging was relatively distinct. That’s all [&#8230;]]]></summary>
+			
+							<content type="html">
+											<![CDATA[
+
+						
+<figure>
+
+<img alt="A photo illustration of Signal president Meredith Whittaker." data-caption="" data-portal-copyright="Image: The Verge / Photo: Signal" data-has-syndication-rights="1" src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Meredith-Whittaker.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100" />
+	<figcaption>
+		</figcaption>
+</figure>
+<p class="has-drop-cap wp-block-paragraph">Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her extensive work in both AI and secure messaging was relatively distinct. That’s all begun to change.</p>
+
+<p class="wp-block-paragraph">Four years ago, when <a href="https://www.theverge.com/23409716/signal-encryption-messaging-sms-meredith-whittaker-imessage-whatsapp-china">Meredith was on the show</a>, the biggest threat to encryption was governments and politicians with terrible ideas about privacy wanting to build back doors into popular products and platforms. Now, it’s frontier AI models, which are accessible to anyone with an internet connection and are powering new agents that want ever more personal data to perform actions on our behalf. That data includes your credit card info, emails, calendar, and, yes, your Signal messages.</p>
+
+<p class="wp-block-paragraph">You’ll hear Meredith call this breaking the blood-brain barrier between the operating system and the app. She says if nothing changes, Signal might not be able to provide meaningful privacy to its users within a year or two.</p>
+
+<div class="wp-block-vox-media-highlight vox-media-highlight"><img src="https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24792604/The_Verge_Decoder_Tileart.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" alt="" title="" data-has-syndication-rights="1" data-caption="" data-portal-copyright="" />
+
+
+<p class="wp-block-paragraph"><em>Verge</em> subscribers, don&#8217;t forget you get exclusive access to ad-free <em>Decoder</em> wherever you get your podcasts. Head <a href="https://www.theverge.com/account/podcasts">here</a>. Not a subscriber? You can <a href="https://www.theverge.com/subscribe">sign up here</a>. </p>
+</div>
+
+<p class="wp-block-paragraph">Signal has already <a href="https://www.theverge.com/ai-artificial-intelligence/1038390/signal-blocking-ai-agent-screenshots-mobile-app">moved</a> to block screenshots on iOS and Android to keep Siri, Gemini, and other agents out. But as Meredith puts it, Signal is just a small fish in an ocean — one that’s being actively polluted by much larger forces that now threaten the very idea of privacy and encryption itself.</p>
+
+<p class="wp-block-paragraph">Meredith is not shy, and this got spicy. You’ll hear her really dig into the AI industry, Big Tech leaders, and why she feels like the current wave of AI backlash is unlike anything she’s ever seen.</p>
+
+<p class="wp-block-paragraph">Real quick: If you’re going to be at CES next month, come hang out with us. On January 7th, <em>Decoder</em> is going live at the Brooklyn Bowl in Las Vegas with <em>Billboard</em>’s Kristin Robinson, talking about what happens when the tech industry and the entertainment industry keep crashing into each other.</p>
+
+<p class="wp-block-paragraph">Google’s Rick Osterloh, who runs the company’s platforms and devices business, will join me onstage, too, and I have a long list of questions for him. <em>The Vergecast</em> is up right after us, so you get two shows for the price of zero. Just RSVP at <a href="https://pmx.swoogo.com/decoder-live-ces-2027">theverge.com/decoderlive</a>. Yes, there’s bowling. Yes, there’s an open bar. Yes, you should come.</p>
+
+<p class="wp-block-paragraph">Before we get going, do me a favor and <a href="https://www.youtube.com/@decoderpod">subscribe to <em>Decoder</em> on YouTube</a>, where we put out new episodes every Monday and Thursday.</p>
+
+<p class="wp-block-paragraph">Okay: Signal president Meredith Whittaker. Here we go.</p>
+<p>Open <a href="https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption">this post</a> in the browser to view the embed.</p>
+<p class="wp-block-paragraph"><em>This interview has been lightly edited for length and clarity.</em></p>
+
+<p class="wp-block-paragraph"><strong>Meredith Whittaker, you’re the president of the Signal Foundation. You are the co-founder of the AI Now Institute. Welcome back to</strong> <strong><em>Decoder</em></strong><strong>.</strong></p>
+
+<p class="wp-block-paragraph">Great to be here now.</p>
+
+<p class="wp-block-paragraph"><strong>It’s been too long since we talked to each other. The last time you were on the show was four years ago. It’s a lifetime.</strong></p>
+
+<p class="wp-block-paragraph">Yeah, like 20,000 years ago in tech, it feels like.</p>
+
+<p class="wp-block-paragraph"><strong>Since then, Claude has become alive. Literally one lifetime. I’m just baiting you.</strong></p>
+
+<p class="wp-block-paragraph">Do not come at me with that. It is a long year, and I’m crawling over the finish line.</p>
+
+<p class="wp-block-paragraph"><strong>[Laughs] I have a million things to talk to you about, and it feels like Signal in particular is at the center of a million things. I was looking at our conversation from four years ago, when we talked all about encryption and governments wanting to break it.</strong></p>
+
+<p class="wp-block-paragraph"><strong>It felt at that moment, to me, that the biggest threat to encryption was politicians with bad ideas about how encryption worked. Like, fanciful ideas about building backdoors. Now, it seems like the biggest threat to encryption is AI systems being able to do complex math and governments having bad ideas about how encryption might work right next to it.</strong></p>
+
+<p class="wp-block-paragraph">Those are both threats, I think. Governments with bad ideas about encryption — wanting privacy for me, but not for thee — that is the classic threat. We’ve seen that since the ’90s, and it’s packaged in different ways. Generally it raises the specter of the worst people, the worst scenario you could imagine, and then posits that you address that — whether it’s terrorists, child predators, or whatever the menace is — by breaking encryption. It’s so the good dad, the powerful god, and the good men in power can finally see into the vaults of evil and solve the problem.</p>
+
+<p class="wp-block-paragraph">It’s a very infantile framing. Not to mention that it ultimately flies in the face of the mathematical reality, which is that if you undermine encryption, even for the good dad, you’ve undermined it for everyone in the world. Nation-states and hackers, or anyone else, can exploit that vulnerability. So that’s been established since the ’90s. We continue to rehash this fucking zombie argument.</p>
+
+<p class="wp-block-paragraph">Now we have capable AI systems that, if you throw a bunch of compute at them, are looking to break encryption, and seem to be finding weaknesses in some of our trusted encryption algorithms. I am deeply critical of the way that the communication around the AI-enabled cryptographic findings recently has happened, but there is no denying that AI is accelerating our need to shore up our encrypted systems and particularly to switch to post-quantum encryption protocols.</p>
+
+<p class="wp-block-paragraph">The flip side of this, and I’m sort of echoing Ian Miers, who’s a very good cryptographer… Anyone who wants to talk about these issues, talk to Ian Miers, Matt Green, or Deirdre Connolly. Talk to people who actually understand the cryptography. This is just my plea for the media. But Ian was sort of making the case, which I think is very good, that AI is also almost an acid test to show us what is working as well.</p>
+
+<p class="wp-block-paragraph">So those two things, the threats, we need to take seriously. There’s a third threat that I think is more pernicious, but it is less sexy. And this is the integration of AI agents directly into operating systems that Signal and all other applications run on, so like iOS, Android-</p>
+
+<p class="wp-block-paragraph"><strong>Yeah, this is the thing I really wanted to talk to you about as well.</strong></p>
+
+<p class="wp-block-paragraph">That is where we’re looking at a future, in the very near term, where it is likely that if we don’t change trajectory, Signal will not be able to provide meaningful privacy, full stop, and no one else at the application layer will either. And yes, that is as alarming and perilous as it sounds. But it’s not being elevated to the same level of importance as these cryptanalytic findings, or as some of the pernicious bills coming from governments.</p>
+
+<p class="wp-block-paragraph">It’s in part because these agents are wrapped in a smiley Muse face and marketing. “Don’t you want to offload the task of planning your birthday party so you can, I don’t know, spend your life cleaning the toilet?” or whatever that marketing is. So we’re not actually getting the full picture about just how dangerous this shift to agentic capabilities baked into the ecosystems that Signal and all the rest of us rely on is.</p>
+
+<p class="wp-block-paragraph"><strong>Let’s start there. One of the things that’s really interesting to me about Signal is that every piece of it has been architected to protect your privacy in some way. Whether that’s the corporate structure, the technical structure, the work you do to figure out what the agents are capable of, or now — I just read your blog post — the work you’re doing to figure out what the operating systems are capable of and how they might protect you. Walk me through the danger of agents just to make it plain for people.</strong></p>
+
+<p class="wp-block-paragraph">I’ve done this elsewhere, but to effectively realize the promise of an agent. So whether this is Siri AI with full capabilities, Muse, Dot, Duet, or any of these agents — the promise is that it can do things on your behalf. It’s a helpful servant. It’s a guardian angel. It’s your little genie that follows you around, and instead of you having to do things, it can do things.</p>
+
+<p class="wp-block-paragraph">Well, of course, in order to do things for you, it has to have information about you. Let’s go through that birthday party planning example. Super mundane. It’s exactly the kind of use case that’s on billboards in Times Square, like, “Let Muse plan your birthday party.”</p>
+
+<p class="wp-block-paragraph"><strong>That is how Muse talks, just to be clear.</strong></p>
+
+<p class="wp-block-paragraph">Yeah, shut the fuck up. Anyway, happy birthday. So, to let it plan your birthday party, how does it do that? What does it need to be able to do that? Well, it needs to be able to drive your browser to search for a restaurant. It needs to be able to have access to your credit card to make that Resy reservation. Muse needs to be able to have access to your calendar to be like: what days would work for this party? It needs to know where you’re located, and it needs, in this scenario, access to your Signal contacts and your Signal messages to text back and forth with your group chats in order to figure out what day might work for your friends, and everything else around planning.</p>
+
+<p class="wp-block-paragraph">That access to your Signal is what we’ve called breaking the blood-brain barrier of the operating system and application. Suddenly, the protection for Signal data is not our robust encryption, which is post-quantum protected and safe; it is whatever that agent decides to do with the data that they are pulling out of Signal. Maybe it’s storing it in a database on your phone, sending it offsite to a server for LLM processing and inference, or possibly falling prey to a prompt injection that transfers that data into malicious hands.</p>
+
+<p class="wp-block-paragraph">Ultimately, what we’re talking about with these agents is a very dangerous technical architecture. It has extremely pervasive permissions, so root-level permissions for the Unix people, and it has the ability to reach into multiple data sources across the file system, use that data for whatever it wants, send it offsite, and do that without explicitly asking your permission.</p>
+
+<p class="wp-block-paragraph"><strong>In fact, designed so that it shouldn’t be asking your permission, right?</strong></p>
+
+<p class="wp-block-paragraph">Yeah, because an agent that stops to ask permission is not really an agent. There’s a paradigmatic issue here, right? An agent that can’t access any of your data because it’s hyper-private is not a very useful agent.</p>
+
+<p class="wp-block-paragraph">So the promise of an agent at its core is a promise that is ultimately turning over the keys to a technical system that, when you look at it from a software architecture perspective, looks a lot like malware, right? It burrows right into the heart of everything, has access to everything, and can sort of exfiltrate or do whatever it wants with what it has access to.</p>
+
+<p class="wp-block-paragraph">Now, then you link that to a company like Meta, which has a stellar track record for responsible data practices&#8230; And for those of you who&#8230; That’s a joke, for those of you not humor-inclined. And we already know, from the reporting from Janus Rose and others, that Meta is using their agent as a sort of supercharged personal data collection engine. It has extremely intimate data, much more than Meta already has — which is already way too much — and they are mining your contact list.</p>
+
+<p class="wp-block-paragraph">The second you install Muse, it’s logging all your contacts. So you and I email, you and I text on Signal; it is tracking&#8230; It has a dossier for you. It has a dossier for me. How often do we communicate? This is ultimately Cambridge Analytica-style data collection, but under the veneer of AI superintelligence, the AI future, the agentic-enabled life, with a little smiley face drawn on it.</p>
+
+<p class="wp-block-paragraph"><strong>Yeah. One of the things that’s really interesting to me about that, and that description of malware, is resonant… I’ve talked to a bunch of other CEOs who run what you might describe as Web 2 companies, where we’re going to take the world, turn it into databases, and put really nice front ends on those databases. Then you can go book a car, a doctor, or something, and you have a two-sided market. A lot of people got rich doing this.</strong></p>
+
+<p class="wp-block-paragraph"><strong>We just had the CEO of Zocdoc on the show. We’re going to sign up all the doctors to our database, and then you can search that database, and you can book a doctor in our database.</strong></p>
+
+<p class="wp-block-paragraph">Centralized intermediation as a service.</p>
+
+<p class="wp-block-paragraph"><strong>We’re going to sign up all the drivers for Uber. We’re going to have all the riders. This is a very lucrative model for them. All of them seem thrilled that they no longer have to pay for the cost of front-end web development or web designers. The agents are literally going to go search their databases for you, and you’re going to book your doctor that way.</strong> <strong>I would describe Oliver [Kharraz] as thrilled about the idea that Zocdoc should be open to agents.</strong></p>
+
+<p class="wp-block-paragraph"><strong>They have an economic imperative to do that, right? It would be great if agents could hit their database more frequently or-</strong></p>
+
+<p class="wp-block-paragraph">Assuming agents do, but-</p>
+
+<p class="wp-block-paragraph"><strong>Assuming they can do it.</strong></p>
+
+<p class="wp-block-paragraph">…does Muse or Meta have a contract with a non-Zocdoc so it never has to use that database?</p>
+
+<p class="wp-block-paragraph"><strong>Sure, but I think the business of that will work itself out. You have very different incentives.</strong></p>
+
+<p class="wp-block-paragraph">Maybe. Maybe.</p>
+
+<p class="wp-block-paragraph"><strong>Your incentive is to protect people’s privacy, and the AI world tends to just look at everything as a series of databases. And in that framing, Signal is just another database. It’s just a database of your messages. If they can’t get it through the front door, through your encryption system — which I don’t think you will grant them — they’ll get it some other way, whether that’s taking screenshots of your phone or it’s the operating system itself reading what’s on the screen and feeding that into some other database. Can you stop that?</strong></p>
+
+<p class="wp-block-paragraph"><strong>All of the architecture of Signal, which I want to talk about, including the foundation, all the other stuff, is designed to stop it. And then here, I think the danger is the operating systems themselves will say, “You’re just another database on my phone. I will have access to it.”</strong></p>
+
+<p class="wp-block-paragraph">Yeah. So here’s an analogy. We are fish and the operating system is the ocean. The ocean is being polluted, which threatens our ability to survive. We as fish cannot stop the pollution of our environment. This is an ecosystem issue.</p>
+
+<p class="wp-block-paragraph">Now the operating system providers can stop it. They could easily put in controls for application developers like Signal that say: “This is too sensitive; no AI data access.” They can enforce those controls for third-party agents like Muse. All of this is possible. But we don’t have-</p>
+
+<p class="wp-block-paragraph"><strong>What do you make of something like Apple’s full disk access approach on macOS? They rolled this out very quickly in response to some agent platforms.</strong></p>
+
+<p class="wp-block-paragraph">I think it’s partial. And I think they are feeling the heat, but what we need is to retain control as Signal over the ability to&#8230; Ultimately, we need to be the guarantor of the promises we are making to people around the robustness of their privacy, because Signal is used by militaries, intelligence agencies, dissidents, human rights workers, journalists, you name it. It is the mass platform for private communication across the world. If that infrastructure goes away, it’s chilling to think about. This is a life-or-death issue for many people.</p>
+
+<p class="wp-block-paragraph">So we can’t just casually outsource this to a third party that says, “No, no, no, don’t worry. We’re using confidential compute,” whose architecture is impressive, but it’s already been weakened once following Apple signing the Gemini agreement with Google. And so ultimately we would be giving the keys to this to Apple, metaphorically. Not the encryption keys, but we would be handing over the role of guaranteeing our promises at Signal to-</p>
+
+<p class="wp-block-paragraph"><strong>The data would be stored on their servers in some way.</strong></p>
+
+<p class="wp-block-paragraph">Right. And they could decide to change their architectures at any point. Apple’s already removed us from the App Store in China under pressure from the Chinese government. We’re very serious about what we do. Everything has been structured there.</p>
+
+<p class="wp-block-paragraph">So Signal is a frog boiling in an ocean that is warming or a fish being poisoned in an ocean that is being filled with pollutants. If we don’t stop this trajectory of the ecosystem, Signal does not survive, I would say, another year or two.</p>
+
+<p class="wp-block-paragraph"><strong>Signal or privacy?</strong></p>
+
+<p class="wp-block-paragraph">Signal’s ability to provide robust privacy at the level that we exist to provide it. And that is for everyone at the application level. The issue here is not that anyone is disagreeing with me, right? This is very technically sound. Everyone who looks at this is like, “Yeah, you’re right.”</p>
+
+<p class="wp-block-paragraph">Five years ago, if you introduced an architecture like this into a big company, saying “We’re going to launch a product that crawls everything, uses everything, is very, very unsafe from a security and privacy perspective,” you’d probably get fired.</p>
+
+<p class="wp-block-paragraph">But right now you’re looking at a world — and I’m going to be really flat about this — where the tech companies, the big tech companies, have spent about $2.4 trillion on AI buildouts. So far, they’ve recouped about $1.5 trillion in revenue. They need 10X that to get to 30 percent profit. They would need to 4X that to break even. There are the jitters. The banks are getting a little nervous about these loans. The AI backlash is brewing. People are a bit tired of being shucked and jived.</p>
+
+<p class="wp-block-paragraph">I mention that not to go into a tangent on the market, but because that’s basically the train we need to stop: this deep need to show a return on this investment and to make AI happen across the board — which is not me saying AI is useless. What I’m saying is it’s being recklessly shoved into systems that we rely on as core infrastructure, and it is fucking things up in a way we are not accounting for because there are quarterly earnings to report. And there is a need to keep the hype train moving given how much CapEx has been expended.</p>
+
+<p class="wp-block-paragraph"><strong>Yeah. The reason I asked about whether Signal could last 24 months or whether privacy could last 24 months is that Signal feels like it’s built atop a cultural set of expectations about privacy. It has technical solutions-</strong></p>
+
+<p class="wp-block-paragraph">Signal is built to preserve the human right to private communication, which has been the norm for how we talk to each other for thousands of years.</p>
+
+<p class="wp-block-paragraph"><strong>Well, this is what I’m asking about. That is a cultural expectation that feels under pressure.</strong></p>
+
+<p class="wp-block-paragraph">The Clinton administration in the ’90s opened the door for a tech business model that relied on surveillance and then telling everyone it was innovation; that’s 30 years of history, right? This is not natural. So that is the part that I’m kind of spiky about. I’m like, this is not like, “Culturally we were all made to have all of our data mined and collected by Mark Zuckerberg. Have you ever heard of progress, baby?” No, this is an absurd situation to be in based on a set of contingent choices that were in no way inevitable and are in no way inevitable now.</p>
+
+<p class="wp-block-paragraph"><strong>So let me give you these examples, and then you can react to them. I will sit here and I will-</strong></p>
+
+<p class="wp-block-paragraph">Yeah, let’s get spicy. Let’s do it. Yeah.</p>
+
+<p class="wp-block-paragraph"><strong>…stan for the tech industry in the form of these examples-</strong></p>
+
+<p class="wp-block-paragraph">I’m so sorry.</p>
+
+<p class="wp-block-paragraph"><strong>…because even though I tend to agree with you, I think that human memory is not that long. We are in a moment where technical solutions to what would be cultural problems about privacy are attempting to redefine what we think of as privacy.</strong></p>
+
+<p class="wp-block-paragraph"><strong>I’m going to give you one example. I’m wearing this Apple Watch. This feature is off right now. The new Apple Watches have Siri Recap, where they just listen all the time, and they generate little recaps of your day.</strong></p>
+
+<p class="wp-block-paragraph">Yeah. And I believe at least one attorney general is investigating that because it’s bullshit.</p>
+
+<p class="wp-block-paragraph"><strong>It’s a lot. And if you talk to Apple about it and you’re like, “Well, how should I feel about that? How should the people around me feel about the fact that my watch is listening?” They will give you a very complicated and very rich technical answer for why it’s okay: It’s going through the Secure Enclave. It’s not generating speaker names. It’s not full transcripts. It’s actually just summaries, and on and on and on.</strong></p>
+
+<p class="wp-block-paragraph"><strong>And then you’re like, “But that doesn’t solve the problem. How am I, the person sitting next to someone else with an Apple Watch, meant to object to the fact that you’re recording me? When am I supposed to know this is happening?” And this is just a cultural problem.</strong></p>
+
+<p class="wp-block-paragraph"><strong>I see this technical solution to cultural problems of privacy all the time. My favorite example is Meta glasses where people don’t like them; they call them pervert glasses. And Meta’s answer — I’ve seen Mark Zuckerberg deliver this to end a conversation — is: “Phones don’t have a light. When the Meta glasses are recording, there’s a light. Phones don’t have a light, and you’re okay with phones. You must also be okay with these glasses because they have a light.”</strong></p>
+
+<p class="wp-block-paragraph"><strong>I think you could probably drive a truck through this reasoning. And they don’t put themselves in a position to face questions about that, but that is an attempt to redefine privacy as we understand it. Phones don’t have a light.</strong></p>
+
+<p class="wp-block-paragraph">Well, I think one of&#8230; I don’t even know where to start because this is like-</p>
+
+<p class="wp-block-paragraph"><strong>But this is the foundation. The cultural expectation of privacy is, to me, the first brick that lets Signal say, “We will have a structure that’s a foundation that insulates us from a profit motive. We will invest in encryption.” If you break that first expectation of privacy, then maybe you don’t have the political capital to force the tech companies to regulate controls into the iOS layer. So I’m just worried about that first thing, and I’m&#8230; Yeah.</strong></p>
+
+<p class="wp-block-paragraph">I’m worried that they will, because of the power they have over the ecosystem, and because we rely on three consumer operating systems: iOS and macOS from Apple, Android from Google and all the Android distros, and then Windows… And then there’s Linux, but Linux runs the backend, and let’s not get precious about it. When we’re talking about shit people use, these companies have extraordinary power to define and redefine the ecosystem in their interests.</p>
+
+<p class="wp-block-paragraph">And no one needs an Apple Watch recording everything you say. That is not a human need. That’s not even a use case. That is Apple instrumenting technology people already use to acquire more data because AI is a data-hungry technology in this deep-learning paradigm we’re in, where more data and more compute equal “better models.”</p>
+
+<p class="wp-block-paragraph">So every company that has that type of choke point control or that type of market already is trying to instrument their systems to collect as much data as possible in ways that don’t serve consumers at all. There was a toothbrush that came out recently that was like, “We have an AI-enabled flosser that’s filming your teeth.” And it’s-</p>
+
+<p class="wp-block-paragraph"><strong>It’s Dyson.</strong></p>
+
+<p class="wp-block-paragraph">Yeah, Dyson.</p>
+
+<p class="wp-block-paragraph"><strong>The pump broke, and it’s not on the market anymore.</strong></p>
+
+<p class="wp-block-paragraph">I’m sure, because it’s also&#8230; Even if the pump worked, that’s not for consumers. That is so the Dyson board can do a spinoff in two years and say, “We have the biggest collection of tooth data available, dentist-approved,” and sell this as a sort of commodity. This is an AI play.</p>
+
+<p class="wp-block-paragraph"><strong>I understand those incentives. I understand why the companies are doing it. I think what I’m pushing on is: I agree with you that there’s a long cultural history of what privacy should mean. There’s an instinct about what privacy should be. This is why there’s a Flock backlash, right?</strong></p>
+
+<p class="wp-block-paragraph">Yeah.</p>
+
+<p class="wp-block-paragraph"><strong>But every day I see the tech companies, the big tech companies, approach the cultural expectation of privacy with technical solutions. Phones don’t have a light is a technical solution to “you’re mad at us, we put a light here.”</strong></p>
+
+<p class="wp-block-paragraph">And you can’t put a piece of tape over that light if you’re a pervert. They’re trying to create a story that makes it okay that they’re undermining our shared social, cultural, economic, political expectation around our communications, and our ability to have a full, joyous private life. And they’re really fucking bad at it.</p>
+
+<p class="wp-block-paragraph">I’ve never seen hatred of tech in my career that is as strong as this backlash. It is at the gut level of “fuck you.”</p>
+
+<p class="wp-block-paragraph"><strong>Yeah, people are tearing down the Flock cameras.</strong></p>
+
+<p class="wp-block-paragraph">It’s partly because people are being treated like idiots. Those excuses are really, really insulting to anyone who is sort of aware and living. Like, “They don’t have a light, so it’s okay.” It’s like, “No, it’s not okay.” And what happened to popular democratic consensus?</p>
+
+<p class="wp-block-paragraph">You say you’re sort of building technology to make the world better, but then you ship this stuff that is already being used to harass women. It’s already being used by&#8230; It’s a net negative to our social contract. It’s a net negative to our safety. And then you’re sort of papering over it with the thinnest veneer of marketing language.</p>
+
+<p class="wp-block-paragraph">I want to elevate the human right to privacy beyond a cultural expectation that sort of changes. We’re talking about a business model that has accrued, in the hands of a handful of companies, staggering amounts of extraordinarily intimate data about billions of people around the world. And we know, through history, that’s exactly the kind of information that authoritarians, or anyone who has power over you and wants to coerce you, can leverage to execute social control.</p>
+
+<p class="wp-block-paragraph">This is not funny. This is not a game. There’s a woman who spent a couple of years in jail because Meta turned over DMs between her and her daughter that showed her helping her daughter access and deal with the aftermath of reproductive care in Nebraska post-Dobbs.</p>
+
+<p class="wp-block-paragraph">“Phones don’t have a light” — grow the fuck up. You’re going to take responsibility for this much of our shared world. You’re going to claim the ability to write our future, and that’s what you come up with? That’s the feeling that I’m sensing across the board.</p>
+
+<p class="wp-block-paragraph">And I don’t know how such a democratically aligned — and I don’t mean the political party, I mean sort of democracy — kind of pushback against this&#8230; What is going to happen given almost the uniformity of people’s distaste for this? And then there’s the business model, the need to make this happen, and this sort of impoverished imagination among the kind of tech oligarchs around what our path dependency to the future is. So that’s the moment we stand in, Nilay.</p>
+
+<p class="wp-block-paragraph"><strong>I appreciate that. I wanted to start there. I really do. If you don’t think that there’s a cultural or historical foundation for people to be angry about privacy, almost everything else falls apart in the context of this conversation. We might as well just let all the messages be transferred in plain text.</strong></p>
+
+<p class="wp-block-paragraph"><strong>But I actually agree with you. I think there is an instinctive desire to not be surveilled that extends beyond governments, regulations, or whatever. It’s just a pure desire to not have that happen, and you are seeing it play out now.</strong></p>
+
+<p class="wp-block-paragraph"><strong>So then I think the set of questions is: How is Signal built to take advantage of that political moment? How can you pressure the operating system vendors to not let agents run amok? How can you build encryption, which I know you already are, that can withstand the pressure from AI systems being able to crack the encryption we have? And then how do you withstand governments themselves, which are probably required to control everyone, to make the operating systems play nice?</strong></p>
+
+<p class="wp-block-paragraph">Well, there’s only one country whose government really matters here more or less in the context of tech and that coercive capacity, because these companies are domiciled in the US. And so we’re dealing also with a sort of geopolitical pull.</p>
+
+<p class="wp-block-paragraph">I think on the question of Signal, we’re doing everything we can, and we’re doing it very, very well. We moved — and our blog post you referred to documents this — to block screenshots on iOS and Android. Apple just launched iOS 27. Siri AI, which uses screenshots to basically give Siri information about what’s on your screen when you say, “Siri, summarize this,” or whatever, would include your Signal messages if we didn’t block screenshots. Android similarly.</p>
+
+<p class="wp-block-paragraph">Now there are even Android&#8230; There are sort of long-tail Android distributions that are happening on some Samsung devices that include agents that we can’t do that for. We’re also not able to do it on macOS because of some of the architecture, so macOS is less protected.</p>
+
+<p class="wp-block-paragraph">This is the issue: We’re using the impoverished tools we have to do this job as well as we can, but we’re not being given good documentation. We’re not being given good tools by these companies. My engineering team had to do a lot of work doing forensic analysis to figure out how these systems were working because the documentation did not come to us. And this is so that we can protect military communication. It’s absurd that we are in this position as a team of 50.</p>
+
+<p class="wp-block-paragraph">So Signal is doing what it can as a fish in this ocean, but we desperately need work to happen outside of it. Signal can do everything perfectly on the Titanic, but if we don’t actually figure out the ecosystem, the Titanic still goes down. And we are seeing financial institutions wake up to this threat. You have Chase blocking agents; you have a lot of concern about the recklessness here. You have the MPs in the UK who were just instructed not to install agents on their parliamentary phones because, “Oh shit, that actually kind of amounts to a breach of confidentiality.”</p>
+
+<p class="wp-block-paragraph">I think there are a lot of other institutions… We may be the canary, but almost everyone who has a duty of care around confidentiality, who needs to ensure the robustness of their cybersecurity in their systems, or is a highly regulated industry that needs to sort of track things, et cetera, et cetera… Every government has an interest in pushing back on this.</p>
+
+<p class="wp-block-paragraph">But again, what you’re pushing back on is that perilous CapEx versus revenue spread and the need to say you’re going to have to leave money on the table. You’re not going to recoup as fast as you want to. You may have to write some of this down because the way you’re trying to do this is too dangerous for our broader technical social contract.</p>
+
+<p class="wp-block-paragraph"><strong>Let me ask you the</strong> <strong><em>Decoder</em></strong> <strong>questions quickly. You kind of got there with how many people you have now. The last time I talked to you, you were just into the job four years ago. Signal was about 40 people.</strong></p>
+
+<p class="wp-block-paragraph">It was like ‘22.</p>
+
+<p class="wp-block-paragraph"><strong>Yeah, something like that. How is Signal structured now? You have the foundation. You were going to hire a CEO. Did you ever hire a CEO? How does Signal work?</strong></p>
+
+<p class="wp-block-paragraph">I mean, we have Brian there.</p>
+
+<p class="wp-block-paragraph"><strong>Brian Acton is the founder of WhatsApp, and he came to work at Signal.</strong></p>
+
+<p class="wp-block-paragraph">Yeah. And has really helped bring Signal to where it is.</p>
+
+<p class="wp-block-paragraph"><strong>It’s funny because Moxie’s at Meta now. Did they switch?</strong></p>
+
+<p class="wp-block-paragraph">I think Moxie&#8230; Is he at Meta? I think he’s helping Meta with some of the&#8230; I actually don’t know. I will not vamp on that.</p>
+
+<p class="wp-block-paragraph">So it’s pretty much the same. Signal has around 50 people. We have a research team that is working really hard on cryptography, engaging with the cryptography community. Really glad to have them there around these new cryptanalytic results that have come out of the AI industry. We have client teams — iOS, Android, desktop — that develop the clients, and that’s a sort of forever job that requires care and maintenance. We have a core team that just works on our server, backend, and core libraries, a server team, and a core team.</p>
+
+<p class="wp-block-paragraph">And then it’s about, I would say, 85 percent of people are core engineering, and then it’s a handful of people who do everything else. We don’t have marketing; we don’t have PR; we don’t have a comms shop. Everything else, we DIY or do it as scrappily as we can to keep our eye on the ball.</p>
+
+<p class="wp-block-paragraph"><strong>The foundation is a nonprofit. You’re the president of the foundation. Signal LLC is where everybody works. That’s what Brian runs?</strong></p>
+
+<p class="wp-block-paragraph">It’s a liability structure. The foundation is tasked with a duty of care, stewarding the Signal LLC, which produces the Signal Messenger and all the good stuff you see there. But ultimately the Venn diagram is a circle. It’s the same people talking to each other all day, getting into the weeds.</p>
+
+<p class="wp-block-paragraph"><strong>I appreciate that you’re direct about that because there are a lot of very complicated corporate structures to try to keep profit motives out of these companies. But here you’re like, “We trade a lot of messages; this is a liability structure.”</strong></p>
+
+<p class="wp-block-paragraph">I mean, I’m direct about everything. That’s my shtick. But yeah, that’s how we structured it. We are a nonprofit structure because then, as now, the way you make profit in tech is by collecting data. And then either you sell access to people, advertisers, data brokers, or are a data broker yourself, or you train your AI model, or use that data for inference on models you have, but that’s the business model. We’re seeing that supercharged by the AI moment we’re in, which is a surveillance business model that is antithetical to preserving the human right to privacy.</p>
+
+<p class="wp-block-paragraph"><strong>The nonprofit is really interesting in that construct because you must obviously&#8230; The incentive exists. Whether or not you personally would ever engage the incentive, the incentive exists. You have a lot of data that’s moving around your network. Even if you just opened up the metadata the way that Meta does with encrypted messaging in WhatsApp, there’s some value there.</strong></p>
+
+<p class="wp-block-paragraph">I mean, they make a lot of money on Meta for Business, which is not as&#8230; Or sorry, WhatsApp for Business, which is not fully encrypted.</p>
+
+<p class="wp-block-paragraph"><strong>Right, the messages are, but the metadata isn’t. I know you would probably not do that, but the structure is there to keep anybody from doing that, right?</strong></p>
+
+<p class="wp-block-paragraph">Yeah. I mean, we could decide to sell out, but we would not be able to keep the money. It would have to be donated to a commensurate charitable cause per the 501(c)(3) structure that we have. So yeah, it’s…And I think we should be expecting our leaders to engage more in what I would call humble structures that actually preserve the mission.</p>
+
+<p class="wp-block-paragraph">I don’t want you to trust Signal because you like my vibes. I don’t really want you to trust me as a person without verification. Our code is open source, so you don’t have to trust me. We’ve gone to the greatest lengths possible for transparency, with reproducible builds where we can build them. We have pushed these companies to be more transparent. The Signal Protocol, our encryption protocol, is open source. Our implementation is open. It is formally verified, which means mathematically you can prove that it is robust. All of that so that we are modeling technology, core infrastructure, where you can validate it, not just basing it on vibes, marketing and trust. And given the amount of weight that Signal carries as a global infrastructure for human rights, we think that’s the bar. We think it should be the bar for much, much more.</p>
+
+<p class="wp-block-paragraph">The fact that we’re just sort of trusting companies to do what they’re saying they’re doing without actually knowing, and our global financial systems, health systems, governments, and ability to socialize with friends are all dependent on that, is something we should step back and be more alarmed about.</p>
+
+<p class="wp-block-paragraph"><strong>Yeah. How does Signal make revenue? You run a globally available service. It’s all-</strong></p>
+
+<p class="wp-block-paragraph">Donations. Donate to Signal. Please donate to&#8230; It is the end of the year, which is a tax-</p>
+
+<p class="wp-block-paragraph"><strong>I don’t usually allow people to directly shill, but go ahead.</strong></p>
+
+<p class="wp-block-paragraph">I know, but I am so direct about everything else, so maybe I get&#8230; It’s a nonprofit. If you are in the giving mode in this giving season, you get a tax break for giving to Signal.</p>
+
+<p class="wp-block-paragraph"><strong>I’m remote, so when people look directly into the webcam, it’s not so obvious. But if you’re just listening, Meredith and I are together in the studio, and she turned directly to the camera away from me to make that [pitch].</strong></p>
+
+<p class="wp-block-paragraph">Yeah, I just QVC’d the [shit] out of this.</p>
+
+<p class="wp-block-paragraph"><strong>It was very good. It was very&#8230; I appreciate it. Subscribe to</strong> <strong><em>The Verge</em></strong><strong>, everybody. It’s also important.</strong></p>
+
+<p class="wp-block-paragraph">If you’re not in the US, QVC is a home shopping channel that the grandmothers love.</p>
+
+<p class="wp-block-paragraph"><strong>The other question I ask everybody — and it feels like, boy, is this under more and more pressure for you personally over time. You have a lot of decisions to make. How do you make decisions?</strong></p>
+
+<p class="wp-block-paragraph">Instinct, and I pace back. I’ll be like, yes, no, need more information, quickly. And then I have really good people around me where I’m like, “Push me on this. What do you think about that? Give me more info. I said no, but that’s based on this kind of feeling, and I don’t feel like I actually have insight into this or that.” And so I sort of&#8230; It’s the reflex and then the interrogation process, and I delegate.</p>
+
+<p class="wp-block-paragraph">There are a lot of people who know more about certain areas than I do. I’m blessed to have very smart people around me. So oftentimes I’ll be like, needs more information and that guy over there has it, and I would like him to work on that and come back to me with a proposal or an answer, and then we’ll talk about it.</p>
+
+<p class="wp-block-paragraph"><strong>All right, let me put this into practice with the events of the past few weeks here. Signal is built on encryption. It is the foundational technical infrastructure of Signal that makes it all go. The past few weeks have been just a crazy set of very vague posts and statements from companies and governments about the threat to encryption and the need to move to post-quantum cryptography, what’s broken, and what might have been broken.</strong></p>
+
+<p class="wp-block-paragraph"><strong>What do you make of that, and how did you react to it as the person running Signal with a dependency on encryption existing the way it needs to?</strong></p>
+
+<p class="wp-block-paragraph">Well, what do I make of that? I was very frustrated because we have decades of practice among the security community, among those who are managing critical infrastructures, of what we call responsible disclosure. It’s a recognition of the gravity of something like a breach in encryption, the need to make sure that those whom it affects have the right information, the need for some space between the time that we recognize there’s a vulnerability or a flaw, and the time for people who can patch it to respond to it.</p>
+
+<p class="wp-block-paragraph">We do that so we don’t create a huge panic, or have people rushing to patch systems in ways that could break them. You imagine, oh my god, the supporting beams of this house are going to fall down, and then people rush to replace the supporting beams, but they do that in a reckless way that actually collapses the house. That’s very similar to complex systems. If you just shove something in there, it can actually cause more harm.</p>
+
+<p class="wp-block-paragraph">There’s an entire paradigm built around this, and what I saw was that these results are meaningful. It is meaningful to pay attention to what AI can do around cryptography, but these labs don’t seem to have knowledge or even curiosity around what best practice is here in the security world. So you saw the same kind of hype-based messaging, this vague posting, this irresponsible disclosure that caused a huge amount of speculation.</p>
+
+<p class="wp-block-paragraph">And then you had the bots just lying. Why are you saying RSA is broken? You know how many hours that took from people who were called overnight to examine their systems? Nuclear plants, energy grids, our banking infrastructure. This is what we’re talking about when we’re talking about the hemorrhaging of trust in these companies. It’s not that what they’re producing doesn’t do shit. It does, and we need to take that seriously. But it’s the complete lack of curiosity and respect for established modes of building and maintaining complex technological systems that our world now relies on and just kind of vague posting. And then you had the NSA disclosure, which I kind of get.</p>
+
+<p class="wp-block-paragraph"><strong>The NSA disclosure came out; it said everyone should immediately accelerate the move to post-quantum cryptography based on disclosure from frontier SI companies.</strong></p>
+
+<p class="wp-block-paragraph">Yeah, which we didn’t know. And then that was mangled up in “Is RSA actually broken? What is actually“-</p>
+
+<p class="wp-block-paragraph"><strong>“Has the NSA had RSA broken for ages and now other people can do it?” This is a conspiracy theory that I’ve been hearing.</strong></p>
+
+<p class="wp-block-paragraph">I don’t know. I mean, it looks like the P-256 is the issue. It’s serious, but there have been warnings about P-256, which is one of our encryption algorithms, one of the ones that are used a lot. This is for the layperson, but when you put your email and your credit card into a website, it kind of secures that in a lot of cases, and it is a big deal that it appears to be vulnerable. Again, I wasn’t in these secret meetings. So I’m sort of-</p>
+
+<p class="wp-block-paragraph"><strong>Right. I actually wanted to ask you about this. So there’s the NSA disclosure, and then Apple, Google, Meta, OpenAI, and a few other companies put out a statement saying, “We support what the NSA said. We’re accelerating our roadmaps.” And it just occurred to me: Signal should probably be in that list. This is a critical company in this stack of companies that relies on encryption.</strong></p>
+
+<p class="wp-block-paragraph">Yeah. One would think.</p>
+
+<p class="wp-block-paragraph"><strong>Yeah.</strong></p>
+
+<p class="wp-block-paragraph">One would think.</p>
+
+<p class="wp-block-paragraph"><strong>Have you reached out to any of those companies? Have they reached out to you?</strong></p>
+
+<p class="wp-block-paragraph">We’re in touch with some of them, but what we actually want is clear technical documentation. We are in touch with a number of cryptographers who have seen some of these results.</p>
+
+<p class="wp-block-paragraph"><strong>Are they as scary as people are making them out to be?</strong></p>
+
+<p class="wp-block-paragraph">I think the Signal Protocol remains robust. We were post-quantum secure. We were the first messenger — encrypted messenger — to add post-quantum protection in 2024, and we’ve been updating that since. And based on the findings we’ve seen, we’re accelerating certain things just to increase our protection, but Signal remains secure.</p>
+
+<p class="wp-block-paragraph"><strong>Yeah. But you think the disclosures you’ve heard from other researchers, other things might be vulnerable?</strong></p>
+
+<p class="wp-block-paragraph">I can’t vamp on this. I don’t have full information, and I myself am not a cryptographer. This is serious enough that I would want to increase my understanding more. I’ve heard a lot of things, but a lot of people who are very smart are still sort of fumbling in the dark alongside everyone else.</p>
+
+<p class="wp-block-paragraph">On these issues in particular, I would again talk to Deirdre Connolly, Ian Miers, or Matt Green. Chris Soghoian is very good on this. He worked in Sen. Ron Wyden’s office for a long time and thinks a lot about how to do policy around security, privacy, and technology in a sane way. Great guests. They’d be great guests.</p>
+
+<p class="wp-block-paragraph"><strong>There’s been some reporting that the NSA has actually done a good job here, that it’s been embedded with the AI companies. It’s understood the capabilities the models will have, that they have been holding back models with some of these additional dangerous capabilities, not just in cryptography, but in cybersecurity more broadly.</strong></p>
+
+<p class="wp-block-paragraph"><strong>That, to me, has seemed like wishful thinking. It doesn’t seem like the NSA is the best actor to be in control of everything here for a variety of reasons, but the notion that someone is in charge is very important, and trust is being obliterated.</strong></p>
+
+<p class="wp-block-paragraph">Everyone wants&#8230; Somewhere there’s a good father that will solve everything, and we can just go to bed safely. Again, it’s a wish maybe we all kind of share in a world where the wind is so cold, and the threats are so real, but it’s a wish. It’s not reality. And sorry, the NSA is not a friend to tech. They may be very capable in their cryptographic and cryptanalytic skills. They may be doing interesting research, but if you care about privacy and the robustness of these systems, I don’t know how you can square that circle.</p>
+
+<p class="wp-block-paragraph">And look, this is a global issue. The NSA is the US’s intelligence agency, and that’s a really big question right now for me. I don’t want to dive too deeply into geopolitics. Insofar as there are a handful of AI companies, and they are based in China and the US, those with the resources, the cloud infrastructure, the platforms for distribution and data acquisition, the ability to finance and build these large-scale models, and the distribution again to move them-</p>
+
+<p class="wp-block-paragraph"><strong>Market’s big enough to support it.</strong></p>
+
+<p class="wp-block-paragraph">Market’s big enough, and the global market is already sort of entrenched, already reliant on the infrastructure. There’s no such thing&#8230; AI is not a model. AI is a model running on infrastructure, so those things have to be coupled. You see reliance on these frontier models across the globe, but these frontier models exist in the US. So that becomes a very serious question, and I don’t think any responsible technology leader who recognizes their duty of care to a global market should be very comfortable with one country’s intelligence agency dictating terms.</p>
+
+<p class="wp-block-paragraph">Again, looking at this CapEx versus revenue skew, I think there would be people who wouldn’t be too unhappy if the US government stepped in as a sort of force majeure and was like, “Oh, you know what? Soft nationalization. These things are too dangerous. We as the government are“-</p>
+
+<p class="wp-block-paragraph"><strong>This is where the AI labs at least talk a big game about this. You brought this up several times, the idea that you’re going to have to make less money to protect some values that we share. It’s been a theme of this conversation so far.</strong></p>
+
+<p class="wp-block-paragraph">You can have a good life, baby. Learn to dance.</p>
+
+<p class="wp-block-paragraph"><strong>Well, let me ask you about that. So far, the idea that we should regulate the AI companies has basically just hit the rocks over and over again, right?</strong></p>
+
+<p class="wp-block-paragraph">Yeah, except they’re like, “Stop me before we kill again.” But then any regulation gets stabbed in the neck in 13 seconds. Yeah.</p>
+
+<p class="wp-block-paragraph"><strong>Yeah. This might be the one that does it, right? There is broad political pressure to protect our privacy. People are tearing down the Flock cameras or voting them out at city council meetings. People are pushing back against data centers. The American people, at least, seem to see it; they voted that way most recently. The regulation here would be: you, at the operating system level, have to let some apps opt out of data collection in some way, right?</strong></p>
+
+<p class="wp-block-paragraph">Absolutely. Like, “Do not touch this“-</p>
+
+<p class="wp-block-paragraph"><strong>And that means you might have to make less money, that there’s another value in American society that trumps your profit motive. But that means, I don’t know, some venture capitalist is going to go on X and say, “Well, now we’re going to lose to China because Apple can’t look at Signal.”</strong></p>
+
+<p class="wp-block-paragraph">And it’s going to be 45 paragraphs, and no one will read it because you got ChatGPT to write it.</p>
+
+<p class="wp-block-paragraph"><strong>My agent will read it, and then it will send me a summary in the morning. It’s going to be great. This is part of my job: to be aware of what they’re saying.</strong></p>
+
+<p class="wp-block-paragraph">Agentic centipede.</p>
+
+<p class="wp-block-paragraph"><strong>There is an incoming Congress, right?</strong></p>
+
+<p class="wp-block-paragraph">There is, there is, yeah.</p>
+
+<p class="wp-block-paragraph"><strong>One that might be interested in this kind of regulation. There’s political will. Are you in these conversations? Are you saying, “Here’s what a rule that would apply to iOS, macOS, Windows, and Android to protect Signal would look like. Please pass this.”</strong></p>
+
+<p class="wp-block-paragraph">I mean, we have a very simple request, and it’s that we need a robust opt-out that Signal developers can flip to say no AI access.</p>
+
+<p class="wp-block-paragraph"><strong>Yeah.</strong></p>
+
+<p class="wp-block-paragraph">Full stop. And every other developer.</p>
+
+<p class="wp-block-paragraph"><strong>No screenshots, no data storage.</strong></p>
+
+<p class="wp-block-paragraph">No screenshots. Do not scrape the screen pixel buffer. You cannot reach into the file system and then&#8230;</p>
+
+<p class="wp-block-paragraph"><strong>Wasn’t there a breach where the NSA read Signal messages off notifications? Can you stop that?</strong></p>
+
+<p class="wp-block-paragraph">That was an Apple bug that they then patched.</p>
+
+<p class="wp-block-paragraph"><strong>Okay.</strong></p>
+
+<p class="wp-block-paragraph">Yeah. All of that, right?</p>
+
+<p class="wp-block-paragraph"><strong>Yeah.</strong></p>
+
+<p class="wp-block-paragraph">And it may require re-architecting the way operating systems work to actually sort of verifiably prevent that. So yes, we want that. We think that-</p>
+
+<p class="wp-block-paragraph"><strong>Do you think the operating system vendors will do that in the absence of some regulation?</strong></p>
+
+<p class="wp-block-paragraph">I think if the financial sector, or other sectors, begin to push hard enough, perhaps. But it’s going to be a fight again because that is their data collection platform. The reason-</p>
+
+<p class="wp-block-paragraph"><strong>By the way, there are a number of Apple executives who are screaming that that’s not their business, but we’ll just set that aside.</strong></p>
+
+<p class="wp-block-paragraph">I mean, there is no AI business without data. So riddle me that, brother, because you’re probably a man. I don’t know.</p>
+
+<p class="wp-block-paragraph"><strong>Well, this is why their AI is so bad.</strong></p>
+
+<p class="wp-block-paragraph">This is the tension at the core of this. Everyone can sort of profess a love for privacy, but there is a tension here, which, again, I’m not saying AI shouldn’t exist or that it doesn’t have significant capabilities that we should be leveraging for good things. But I’m saying we need to be adults about this and actually understand the cost of what we’re building. The trade-offs and where it does and does not belong if we want to preserve, I don’t know, something casual like fundamental human rights, and the ability for independent developers to continue to exist at all.</p>
+
+<p class="wp-block-paragraph">Because let’s turn the ratchet a little bit on what we’re seeing with these agents in the operating system. We’re looking at a world similar to media and publishing where, in the future, I foresee these apps almost no longer existing. You have an AI shim. You’re just talking to your AI; you’re not going to Signal, you’re not going to Spotify, and you’re not going to Gmail. The AI is treating these like data wells it reaches into, and you have made these operating systems into extremely centralized and powerful intermediaries of everything else, where there’s no real point in developing an app. You’re just hooking up an API to an agent.</p>
+
+<p class="wp-block-paragraph">And this is the play that I see from these operating system vendors. They’re like, “Okay, we have this control. Let’s become the super app for everyone and everything with the type of data collection capabilities, the type of triangulation capabilities that we’ve only been able to dream of in the past.” It’s really dangerous and economically dangerous as well. What the fuck is a startup in that environment?</p>
+
+<p class="wp-block-paragraph"><strong>It’s funny. The exact same story told from a different perspective is that a series of CEOs have come on the show and said, “Actually, our platform is just a database for agents to access.” Sundar Pichai looked at me and said, “Well, the web is just a series of databases.” To me, that is just an incredible flattening of the world. Also, I’m not sure what I would do with my computer in that world. Do I just take long walks?</strong></p>
+
+<p class="wp-block-paragraph">I mean, this is why they’re trying to make these little gadgets, like…</p>
+
+<p class="wp-block-paragraph"><strong>The Muse charm.</strong></p>
+
+<p class="wp-block-paragraph">…an unsexy pair of glasses or some fugly necklace that we’re all supposed to think is cute. Because they’re trying to move into this kind of&#8230; But again, I’m not going to&#8230; Signal is spending $50 million per year, which is our annual budget, give or take, to pay developers to develop across these platforms, so we’re a database for agents and can’t uphold our mission? No. I don’t know what-</p>
+
+<p class="wp-block-paragraph"><strong>You’ve mentioned the government several times. Signal’s bipartisan, right? The last time Signal was in the news was because members of the Trump administration-</strong></p>
+
+<p class="wp-block-paragraph">Look, everyone wants privacy.</p>
+
+<p class="wp-block-paragraph"><strong>So they must know, right? This can’t be a partisan issue. They must know that this is a threat to how their own messaging platform uses&#8230; JD Vance is on Signal.</strong></p>
+
+<p class="wp-block-paragraph">I would-</p>
+
+<p class="wp-block-paragraph"><strong>Is he pushing for this kind of regulation that you would do?</strong></p>
+
+<p class="wp-block-paragraph">Well, I don’t&#8230; If you didn’t know, now you know.</p>
+
+<p class="wp-block-paragraph">And I will say I have been, I guess, a little bit surprised that even when I’m talking to engineers or tech people, it’s not that they don’t realize that it’s true; it’s that they hadn’t thought of it that way because we’re focused on the shiny thing, but we’re not&#8230;</p>
+
+<p class="wp-block-paragraph">The AI narrative is really missing technical depth right now. And the AI euphoria — this kind of effervescent hype in these rooms full of investors and tech executives — it’s the least reality-based conversation I’ve had in tech over my 20 years. It’s almost as if AI were some sort of godhead down from the mountain, the way people talk about it. And then there are infrastructure costs. There are data centers, but those are almost&#8230; They’re kind of hand-waved as things in the far distance.</p>
+
+<p class="wp-block-paragraph">And when you begin to get down to brass tacks — this is how it runs on the hardware, this is the amount of memory it takes, this is the inference cost, these are the number of models that are running and orchestrated this way to run the agents — it’s almost like you’ve sort of taken air out of that. Then people are like, “Oh, shit, I hadn’t&#8230;” And some of these, frankly, are people who taught me technical fundamentals 10 years ago.</p>
+
+<p class="wp-block-paragraph">We’re in a strange moment right now for that. So when I do talk to regulators, a lot of them, I’ll be explaining what an operating system is and how it’s the ocean we all swim in. And they’re like, “Okay.” But I think the marketing, and the agent being an everything-and-nothing term, and just the way people have been pigeonholed to accept or go against the grain, in a kind of risky or uncomfortable way, and the idea that AI is inevitable.. That this is the path, and agents are going to be everywhere, and buckle up. And that the invariable is agents everywhere, and everything else needs to just shape itself around that. They’ve kind of lost sight of just even like, “Okay, what is an agent? Where does it run? What does it do? How does it get the fuel it needs?”</p>
+
+<p class="wp-block-paragraph"><strong>This is great because I started with the culture of privacy and I wanted to end with you on the culture of tech. You were at Google for a long time. You were an AI researcher at Google. You left Google over the things Google was doing.</strong></p>
+
+<p class="wp-block-paragraph"><strong>There was a culture of employee activism at Google for a long time, of saying, “We will and won’t do these things. We’ll have robust debates inside the company.” You can feel how you want to about that, but I could see, at least from the outside, disagreement inside of Google ebbed and flowed, and there was a time when it was quite high.</strong></p>
+
+<p class="wp-block-paragraph"><strong>I don’t see that inside of these companies anymore. There’s a culture of, like, how much of humanity will we transfer into the machine god? And that is a debate that happens. But are we doing the right things? Are the downstream effects on regular people acceptable? Are there risks of reading every piece of data on a machine so that the agent can be more powerful? That all seems to be set aside. There isn’t that argument about it.</strong></p>
+
+<p class="wp-block-paragraph"><strong>And instead — and I know how you’re going to react to this, but it feels true to me — we have a handful of guys who are the embodiments of the biggest companies in the world with the most capital, and it’s like their personal debates on X will decide the fate of humanity. And that seems utterly disconnected from everything to me. That also just feels like a new culture in tech.</strong></p>
+
+<p class="wp-block-paragraph"><strong>I know you know a lot of people who work in tech. Is there a reason they’re not being more vocal that this isn’t how these companies should work? Because at least Google, for a time, was vocal about the things the company could and could not do or should and should not do.</strong></p>
+
+<p class="wp-block-paragraph">Yeah. Well, I mean, I think the companies don’t put up with the kind of robust debate and pushback that was&#8230; It was part of Google’s culture, and we also pushed it beyond that. We literally organized against using AI in military contexts 10 years ago and now-</p>
+
+<p class="wp-block-paragraph"><strong>Yeah. And this was a condition of the acquisition of DeepMind, and they rolled right over it.</strong></p>
+
+<p class="wp-block-paragraph">They rolled. I think we were right. The Maven system was what we protested against because it was Google’s contract with the Pentagon to build machine vision systems for surveillance and targeting for drones for the US military. Palantir got the contract after Google dropped it because thousands of people across Google were like, “This is unsafe. This is yoking the interests of a massive US surveillance company to a very lethal military in ways that are extremely dangerous economically and in terms of the interest convergence there. We know these technologies are not accurate. We know that they will reflect the flaws in the intelligence and the data they’re fed. This is a real problem. And this is a line that Google crossed.” And Google ultimately backed down and dropped the contract. Palantir picked it up.</p>
+
+<p class="wp-block-paragraph">Now, I’m sure many listeners are familiar with the bombing in Iran, the Minab bombing that the US perpetrated, which killed around 70 young girls at a school. The biggest casualty of children perpetrated by the US, considered a war crime, et cetera. You killed a bunch of children. That was a product of the Maven system, and Palantir now has that system.</p>
+
+<p class="wp-block-paragraph">It is doing what it said it would do, but exactly as we predicted a decade ago, it responded to bad data that it was given, which had an outdated map that was pumped into the Maven system. The Maven system sort of, I don’t know, synthesized this data. The map had identified what was a school in 2026 as a military site, not a school. It identified that it was a target and then put together whatever the stages of the kill chain are; that school was bombed, and hundreds of people are heartbroken. That’s the issue there.</p>
+
+<p class="wp-block-paragraph">And I think that, again… I’m going into depth here because of what we were doing then in that culture where they hire smart people. That type of interrogation, that type of criticality is what helps us sort of polish our systems so that they work, so that the technical systems are robust, so that we’re not missing anything because these things are complex and they’re hard to build. That was a very highly technical debate that was very well-informed by the experts.</p>
+
+<p class="wp-block-paragraph">We have now moved away from that in service of sort of hand-waving and vamping, where you have Alex Karp at Palantir going on various platforms and saying America’s strength is that it’s compressing this kill chain. So there’s almost no time between the identification of a target, targeting it, and trying to kill or destroy it. That is what we saw there: that this is sort of bravado and vamping, and a very unserious position in terms of very, very serious technology. And I think what we’re seeing with the backlash is that the public is just sick of it.</p>
+
+<p class="wp-block-paragraph">Last anecdote to end this: I was on Lafayette the other day in New York. This is a tony block of downtown New York City. I’m getting coffee, and there are one hundred people who walk by with a protest. I’m looking over, and I’m like, “What’s going on here?” And it’s an anti-AI protest. I don’t know; one hundred people organizing in New York and going to a protest is not that big a deal. People do stuff all the time. So I’m not like, “Oh, this is a sign of the times.” But what was a sign of the times, what really struck me, was that out of three separate shops on that one little block, people are streaming out to scream, “Fuck AI.”</p>
+
+<p class="wp-block-paragraph">There is this libidinal sense in the air right now that people are just sort of really, really tired of, one, being talked down to and insulted. And two, not having the most basic questions answered. Not feeling like technical leaders are actually taking the gravity of their positions, the gravity of the systems they’re building, and our dependencies on them, seriously.</p>
+
+<p class="wp-block-paragraph"><strong>But let me just make the comparison or connect two dots here. We started</strong> <strong><em>The Verge</em></strong> <strong>15 years ago. This feels like a lifetime ago.</strong></p>
+
+<p class="wp-block-paragraph">Forty thousand years ago.</p>
+
+<p class="wp-block-paragraph"><strong>I was a younger, more optimistic man back then. This is the time of great excitement about startups. Tech is going to save the world. It’s the end of the Obama administration. Working in tech at that time, getting a job at Google in New York City at that time, made you a hero.</strong></p>
+
+<p class="wp-block-paragraph">Yeah, I was there. I was there.</p>
+
+<p class="wp-block-paragraph"><strong>And that created a culture inside of those companies of debate. How will we change the world? It was very millennial optimism. It was a whole thing. Now, working in these companies makes you a villain, but they all have the same internal dissent. They have the same connection to values. What brings that back out? What makes the companies more responsible citizens inside of their own cultures?</strong></p>
+
+<p class="wp-block-paragraph"><strong>Or is it just&#8230; The fact that YouTube is owned by a defense contractor just boggles my mind every day. Once a day I think to myself, YouTube is owned by a defense contractor. Twitch is owned by a defense contractor. This is crazy to me. And it doesn’t seem like the companies experience that same whiplash in what they are or what their values should be in a way that, maybe 10 or 15 years ago, they were actively thinking about or openly thinking about.</strong></p>
+
+<p class="wp-block-paragraph">Yeah. Well, 10 or 15 years ago&#8230; Look, these are publicly traded companies. They’ve got very little room to maneuver. They’ve got to meet or beat market consensus. They have to always report growth, optimistic revenue and returns, and tell a good story.</p>
+
+<p class="wp-block-paragraph">And if the executive team today at Google said, “You know what? Our values matter. We’re going to take a loss on that. We’re not doing military contracts. We’re not going to ship any technology we haven’t rigorously tested, and that’s going to slow our release timelines down by two years, et cetera, et cetera,” the board would remove them in 15 seconds.</p>
+
+<p class="wp-block-paragraph">In some sense, we have entrusted the building of our critical infrastructure to an incentive model that is very perilous here. This is sort of like shareholder-driven quarterly returns. Publicly traded companies should maybe not be the ones who are in charge of this type of serious stewardship. And 15 years ago, the decision between “Do we leave a military contract on the table or do we move forward with it?” was much farther on the horizon because they could still report big quarterly returns. They weren’t choosing between the bottom of the barrel, so to speak.</p>
+
+<p class="wp-block-paragraph">But if the incentive structure is revenue and growth forever, ultimately, you’re going to hit a point where it is revenue and growth and the bad decision, or no revenue, no growth and the good decision. And if you don’t have regulatory safeguards or some sort of normative force to curtail that, which is where democracy comes in, we’re seeing the collateral consequences here, and those companies’ cultures will shift to accommodate revenue and growth forever. They will quiet dissent to accommodate revenue and growth forever because that is their primary objective function, to put it in machine learning terms.</p>
+
+<p class="wp-block-paragraph">Everything else is subtended, and that is a core problem we are facing and why we absolutely do need intervention. And it’s why the next time I see a principles document that’s AI-written coming out of these companies, I may just jump out of the window of <em>The Verge</em> office here in downtown Manhattan. Again, we need to take this very seriously and recognize these incentives might not be the right ones to entrust with something as precious and important as the infrastructure of our lives, economies, and political functions.</p>
+
+<p class="wp-block-paragraph"><strong>Do you think privacy has the cultural and political weight to force some regulatory change here? This is my last question for you. It feels like the one that everyone agrees on.</strong></p>
+
+<p class="wp-block-paragraph">Yes, because privacy is your banking data; it is intelligence information; it is government secrecy and confidentiality; and it is ultimately something that everyone cares about deeply. I know that people can hand-wave it with&nbsp; “I don’t have anything to hide.” That’s simply not true, because I’m going to do the little thing that I do that gets it in the gut.</p>
+
+<p class="wp-block-paragraph">Every single message, including drafts of messages that you erased, is put on a database, and you’re walked into a room. Somebody brings up the database on the screen. You can name-search any email you have ever written. You can sort of summarize that because they’ve hooked up an LLM. Everything for the last 20 years, Nilay, is on that screen.</p>
+
+<p class="wp-block-paragraph">And the person who walked you into that room says, “Now we’re going to send a link to this database to your in-laws, your husband, your church, your job, everyone who works at Vox, your boss.” Name all of them. They’re going to be able to see everything you have ever written, every shit you’ve ever talked about them, every weird side comment to your best friend that you wish you didn’t make, every complaint about your wife, whatever it is.</p>
+
+<p class="wp-block-paragraph">What would you be unwilling to do to prevent that being sent? That is why this data is so sensitive, because very few relationships would survive if that were sent out to everyone. And that’s what those with power over us understand, and that’s why the Stasi was able to operate with such exacting social control. That’s why it’s able to turn a witness. And that’s why you’re able to coerce people if you have intimate information about them that you can weaponize against them, to poison their social life, poison their ability to work, poison their standing in the community.</p>
+
+<p class="wp-block-paragraph">That’s what we’re talking about. Everyone cares about that. We’re not talking about something dry. We’re not talking about ones and zeros on a database — or we are, but that’s a very flat way to actually illuminate how important privacy is, and why, again, it’s a fundamental human right.</p>
+
+<p class="wp-block-paragraph"><strong>Usually I end these conversations by saying, “What’s next for Signal?” But I have to go and throw my phone in the ocean now. So, Meredith, this was great. You should come back soon.</strong></p>
+
+<p class="wp-block-paragraph">Lovely to be here. Always a pleasure. Thanks for the rigor that you’ve been upholding in this kind of washed environment, Nilay.</p>
+
+<p class="wp-block-paragraph"><strong>Thanks, we’re doing our best.</strong></p>
+
+<p class="wp-block-paragraph"><em><sub>Questions or comments? Hit us up at decoder@theverge.com. We really do read every email!</sub></em></p>
+						]]>
+									</content>
+			
+					</entry>
+			<entry>
+			
+			<author>
+				<name>Mia Sato</name>
+			</author>
+			
+			<title type="html"><![CDATA[Who’s responsible for what an AI agent does with your money? No one’s sure]]></title>
+			<link rel="alternate" type="text/html" href="https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law" />
+			<id>https://www.theverge.com/?p=1057810</id>
+			<updated>2026-12-16T17:15:17-05:00</updated>
+			<published>2026-12-17T08:30:00-05:00</published>
+			<category scheme="https://www.theverge.com" term="AI" /><category scheme="https://www.theverge.com" term="Business" /><category scheme="https://www.theverge.com" term="Meta" /><category scheme="https://www.theverge.com" term="Online Shopping" /><category scheme="https://www.theverge.com" term="OpenAI" /><category scheme="https://www.theverge.com" term="Policy" /><category scheme="https://www.theverge.com" term="Report" /><category scheme="https://www.theverge.com" term="Tech" />
+							<summary type="html"><![CDATA[Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives, institutions are adding sections to policies specifically [&#8230;]]]></summary>
+			
+							<content type="html">
+											<![CDATA[
+
+						
+<figure>
+
+<img alt="Robot with shopping cart and background graphic of dollar signs." data-caption="" data-portal-copyright="Image: Cath Virginia / The Verge, Getty Images" data-has-syndication-rights="1" src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS539_AI_AGENTS_SHOPPING_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100" />
+	<figcaption>
+		</figcaption>
+</figure>
+<p class="wp-block-paragraph">Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all <a href="https://techcrunch.com/2026/11/18/more-banks-says-customers-using-ai-agents-are-on-their-own-even-if-they-get-hacked/">warned</a> their customers: If you give an AI agent access to your account, don't come crying to us.</p>
+<p class="wp-block-paragraph">As users begin giving agents access to just about everything in their lives, institutions are adding sections to policies specifically detailing how they will handle actions taken by agents like Meta's Muse or ChatGPT's Dots. PNC Bank, for example, is updating its terms effective December 19th to state that "subject to applicable law, you're responsible for the activity of any agent you authorize, including transactions it initiates  …</p>
+<p><a href="https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law">Read the full story at The Verge.</a></p>
+						]]>
+									</content>
+			
+					</entry>
+			<entry>
+			
+			<author>
+				<name>Stevie Bonifield</name>
+			</author>
+			
+			<title type="html"><![CDATA[You can talk to Muse on Meta’s AI smart glasses now]]></title>
+			<link rel="alternate" type="text/html" href="https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse" />
+			<id>https://www.theverge.com/?p=1057612</id>
+			<updated>2026-12-16T13:00:15-05:00</updated>
+			<published>2026-12-16T13:30:00-05:00</published>
+			<category scheme="https://www.theverge.com" term="AI" /><category scheme="https://www.theverge.com" term="Gadgets" /><category scheme="https://www.theverge.com" term="Meta" /><category scheme="https://www.theverge.com" term="News" /><category scheme="https://www.theverge.com" term="Tech" /><category scheme="https://www.theverge.com" term="Wearable" />
+							<summary type="html"><![CDATA[Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping, asking for [&#8230;]]]></summary>
+			
+							<content type="html">
+											<![CDATA[
+
+						
+<figure>
+
+<img alt="" data-caption="" data-portal-copyright="Photo: Amelia Holowaty Krales / The Verge" data-has-syndication-rights="1" src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0059.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100" />
+	<figcaption>
+		</figcaption>
+</figure>
+<p class="wp-block-paragraph">Meta is starting to roll out Muse on its AI smart glasses in the US <a href="https://www.meta.com/help/ai-glasses/1391796469223757/">as a beta feature</a> that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping, asking for the next step on a travel itinerary you gave Muse, or telling the AI to add an event you spot on a flyer to your calendar. You can continue your conversations and tasks with Muse across different devices, like asking Muse to edit a document from your glasses and checking its changes on your phone.</p>
+<p class="wp-block-paragraph">Meta says the beta is "starting with a focused set of expe …</p>
+<p><a href="https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse">Read the full story at The Verge.</a></p>
+						]]>
+									</content>
+			
+					</entry>
+	</feed>

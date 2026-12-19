@@ -1,0 +1,353 @@
+<?xml version="1.0" encoding="UTF-8"?><feed
+	xmlns="http://www.w3.org/2005/Atom"
+	xmlns:thr="http://purl.org/syndication/thread/1.0"
+	xml:lang="en-US"
+	>
+	<title type="text">The Verge</title>
+	<subtitle type="text">The Verge is about technology and how it makes us feel. Founded in 2011, we offer our audience everything from breaking news to reviews to award-winning features and investigations, on our site, in video, and in podcasts.</subtitle>
+
+	<updated>2026-12-18T23:47:42+00:00</updated>
+
+	<link rel="alternate" type="text/html" href="https://www.theverge.com" />
+	<id>https://www.theverge.com/rss/index.xml</id>
+	<link rel="self" type="application/atom+xml" href="https://www.theverge.com/rss/index.xml" />
+
+	<icon>https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/verge-rss-large_80b47e.png?w=150&amp;h=150&amp;crop=1</icon>
+		<entry>
+			
+			<author>
+				<name>Stevie Bonifield</name>
+			</author>
+			
+			<title type="html"><![CDATA[Linux app support fixes one of the Googlebooks’ biggest problems]]></title>
+			<link rel="alternate" type="text/html" href="https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab" />
+			<id>https://www.theverge.com/?p=1059753</id>
+			<updated>2026-12-18T18:47:42-05:00</updated>
+			<published>2026-12-18T18:47:42-05:00</published>
+			<category scheme="https://www.theverge.com" term="Chrome" /><category scheme="https://www.theverge.com" term="Gadgets" /><category scheme="https://www.theverge.com" term="Google" /><category scheme="https://www.theverge.com" term="Laptops" /><category scheme="https://www.theverge.com" term="Linux" /><category scheme="https://www.theverge.com" term="News" /><category scheme="https://www.theverge.com" term="Tech" />
+							<summary type="html"><![CDATA[Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version of Chrome for Android that they shipped with had support for extensions, but lacked other important desktop features, like the option [&#8230;]]]></summary>
+			
+							<content type="html">
+											<![CDATA[
+
+						
+<figure>
+
+<img alt="" data-caption="" data-portal-copyright="Photo: Dominic Preston / The Verge" data-has-syndication-rights="1" src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/asus-googlebook-android-17.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100" />
+	<figcaption>
+		</figcaption>
+</figure>
+<p class="wp-block-paragraph">Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we <a href="https://www.theverge.com/tech/1008563/googlebook-software-impressions-thoughts-roundtable">tested the first handful of Googlebooks</a> earlier this year, they were limited to mobile browsers. The version of Chrome for Android that they shipped with had support for extensions, but lacked other important desktop features, like the option to have multiple Chrome profiles. With <a href="https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab">yesterday's release of Apps Lab</a>, there's finally a solution to that.</p>
+<p class="wp-block-paragraph">I'm writing this on the Asus Googlebook 14, using the Linux version of Chrome, complete with my personal and work profiles, all my usual extensions, and the desktop-style new tab page and  …</p>
+<p><a href="https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab">Read the full story at The Verge.</a></p>
+						]]>
+									</content>
+			
+					</entry>
+			<entry>
+			
+			<author>
+				<name>Jay Peters</name>
+			</author>
+			
+			<title type="html"><![CDATA[ChatGPT’s Skydive voice control is now on Windows]]></title>
+			<link rel="alternate" type="text/html" href="https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control" />
+			<id>https://www.theverge.com/?p=1059712</id>
+			<updated>2026-12-18T18:04:08-05:00</updated>
+			<published>2026-12-18T18:04:08-05:00</published>
+			<category scheme="https://www.theverge.com" term="AI" /><category scheme="https://www.theverge.com" term="News" /><category scheme="https://www.theverge.com" term="OpenAI" /><category scheme="https://www.theverge.com" term="Tech" />
+							<summary type="html"><![CDATA[OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at [&#8230;]]]></summary>
+			
+							<content type="html">
+											<![CDATA[
+
+						
+<figure>
+
+<img alt="ChatGPT Skydive showing listening icon at top of screen" data-caption="" data-portal-copyright="Photo: Allison Johnson / The Verge" data-has-syndication-rights="1" src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04475_processed.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100" />
+	<figcaption>
+		</figcaption>
+</figure>
+<p class="wp-block-paragraph">OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, <a href="https://x.com/ChatGPT/status/2134029835479499198">OpenAI announced today</a>. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at $100 per month) and Business Premium users, but until January 2nd, subscribers to the ChatGPT Plus ($20 per month) and Business Standard plans can try Skydive for free for one hour per week.</p>
+<p class="wp-block-paragraph">Skydive lets you use your voice to control what you're doing on your computer, and OpenAI has <a href="https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use">touted its speed</a>. …</p>
+<p><a href="https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control">Read the full story at The Verge.</a></p>
+						]]>
+									</content>
+			
+					</entry>
+			<entry>
+			
+			<author>
+				<name>Jay Peters</name>
+			</author>
+			
+			<title type="html"><![CDATA[FTC and DOJ say that reverse acquihires need to go through antitrust review]]></title>
+			<link rel="alternate" type="text/html" href="https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust" />
+			<id>https://www.theverge.com/?p=1059671</id>
+			<updated>2026-12-18T17:37:33-05:00</updated>
+			<published>2026-12-18T17:37:33-05:00</published>
+			<category scheme="https://www.theverge.com" term="AI" /><category scheme="https://www.theverge.com" term="News" /><category scheme="https://www.theverge.com" term="Policy" />
+							<summary type="html"><![CDATA[Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these "reverse acquihires" saying that the deals still need to be reported [&#8230;]]]></summary>
+			
+							<content type="html">
+											<![CDATA[
+
+						
+<figure>
+
+<img alt="Illustration of the FTC seal." data-caption="" data-portal-copyright="Image: Cath Virginia / The Verge" data-has-syndication-rights="1" src="https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS500_FTC_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100" />
+	<figcaption>
+		</figcaption>
+</figure>
+<p class="wp-block-paragraph">Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a <a href="https://www.ftc.gov/system/files/ftc_gov/pdf/joint-ftc-doj-reverse-acquihire-statement.pdf">policy statement</a> about these "reverse acquihires" saying that the deals still need to be reported as required by antitrust law, <a href="https://www.bloomberg.com/news/articles/2026-12-17/-acquihire-deals-must-face-antitrust-scrutiny-us-agencies-say">according to <em>Bloomberg</em></a>, and that failing to do so could result in legal action against them.</p>
+<p class="wp-block-paragraph">That could apply to arrangements like <a href="https://www.theverge.com/2024/3/22/24109260/microsoft-openai-playbook-inflection-ai">Microsoft's 2024 deal for Inflection AI</a> that included bringing on co-founder Mustafa Suleyman, who is now the CEO of Microsoft AI, most of its …</p>
+<p><a href="https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust">Read the full story at The Verge.</a></p>
+						]]>
+									</content>
+			
+					</entry>
+			<entry>
+			
+			<author>
+				<name>Jay Peters</name>
+			</author>
+			
+			<title type="html"><![CDATA[Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday]]></title>
+			<link rel="alternate" type="text/html" href="https://www.theverge.com/games/1059335/vampire-survivors-party-poncle" />
+			<id>https://www.theverge.com/?p=1059335</id>
+			<updated>2026-12-18T15:18:18-05:00</updated>
+			<published>2026-12-18T14:01:12-05:00</published>
+			<category scheme="https://www.theverge.com" term="Entertainment" /><category scheme="https://www.theverge.com" term="Gaming" /><category scheme="https://www.theverge.com" term="News" />
+							<summary type="html"><![CDATA[Vampire Survivors developer Poncle's next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It's out now on Steam, and you can get it for free until December 20th at 11AM ET. After that, it will cost $1.99. Vampire Party seems to be inspired by Nintendo [&#8230;]]]></summary>
+			
+							<content type="html">
+											<![CDATA[
+
+						
+<figure>
+
+<img alt="" data-caption="" data-portal-copyright="" data-has-syndication-rights="1" src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ss_14fa82dfffbc9cbf71fd0b1820c6a6b68bd2c627.1920x1080.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100" />
+	<figcaption>
+		</figcaption>
+</figure>
+<p class="wp-block-paragraph"><em>Vampire Survivors</em> developer Poncle's next title is <em>Vampire Party</em>, a party game with a retro style where you throw rocks at your opponents. It's out now <a href="https://store.steampowered.com/app/5711280/Vampire_Party/">on Steam</a>, and you can get it for free until December 20th at 11AM ET. After that, it will cost $1.99.</p>
+<p class="wp-block-paragraph"><em>Vampire Party</em> seems to be inspired by Nintendo 64 multiplayer classics such as <em>Super Smash Bros.</em> and <em>Mario Party.</em> You pick your character from a <em>Super Smash Bros.</em>-like character selection screen, hop into a match, and throw rocks and missiles or use special weapons against three other players. It's all very silly. You can play solo with CPUs or play with your friends with local or online mul …</p>
+<p><a href="https://www.theverge.com/games/1059335/vampire-survivors-party-poncle">Read the full story at The Verge.</a></p>
+						]]>
+									</content>
+			
+					</entry>
+			<entry>
+			
+			<author>
+				<name>Sheena Vasani</name>
+			</author>
+			
+			<title type="html"><![CDATA[Amazon’s latest streaming sticks are over 50 percent off right now]]></title>
+			<link rel="alternate" type="text/html" href="https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale" />
+			<id>https://www.theverge.com/?p=1058639</id>
+			<updated>2026-12-18T10:42:36-05:00</updated>
+			<published>2026-12-18T10:21:38-05:00</published>
+			<category scheme="https://www.theverge.com" term="Deals" /><category scheme="https://www.theverge.com" term="Gadgets" /><category scheme="https://www.theverge.com" term="Verge Shopping" />
+							<summary type="html"><![CDATA[If your holiday plans include catching up on your favorite shows, you can pick up either of Amazon’s midrange streaming sticks for less than $30. Now through December 18th, Woot is selling the latest Fire TV Stick 4K Plus for $27.99 ($42 off) with promo code JINGLEBELLS, which beats its Black Friday low by $2. [&#8230;]]]></summary>
+			
+							<content type="html">
+											<![CDATA[
+
+						
+<figure>
+
+<img alt="Fire TV Stick 4K Plus" data-caption="Woot says the Fire TV Stick 4K Plus should arrive in time for Christmas. | Image: The Verge" data-portal-copyright="Image: The Verge" data-has-syndication-rights="1" src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/Amazon-Fire-TV-Stick-4K-Plus-Deal-Image.png?quality=90&#038;strip=all&#038;crop=0,0,100,100" />
+	<figcaption>
+	Woot says the Fire TV Stick 4K Plus should arrive in time for Christmas. | Image: The Verge	</figcaption>
+</figure>
+<p class="wp-block-paragraph">If your holiday plans include catching up on your favorite shows, you can pick up either of Amazon’s midrange streaming sticks for less than $30. Now through December 18th, <a href="https://electronics.woot.com/offers/new-amazon-fire-tv-stick-4k-plus-with-ai-powered-fire-tv-search-3">Woot</a> is selling the latest <strong>Fire TV Stick 4K Plus</strong> for $27.99 ($42 off) with promo code <strong>JINGLEBELLS</strong>, which beats its Black Friday low by $2. The same code drops it to $24.49 (about $46 off) for new customers, putting it roughly on par with its replacement, the Fire TV Stick 4K, which is also on sale at <a href="https://www.amazon.com/All-New-Fire-TV-Stick-4K/dp/B0G4XRP464">Amazon</a> for $24.99 ($35 off).</p>
+<div class="product-block"><h3>Amazon Fire TV Stick 4K Plus</h3>
+<figure class="product-image"><img width="300" height="200" src="https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/Amazon-Fire-TV-Stick-4K-Press-Image-2023.jpg?w=300" class="attachment-medium size-medium" alt="" /></figure>
+<h3>Where to Buy:</h3><ul><li><a href="https://electronics.woot.com/offers/new-amazon-fire-tv-stick-4k-plus-with-ai-powered-fire-tv-search-3"> <strike>$69.99</strike> $24.49 at <strong>Woot (with code JINGLEBELLS for new customers)</strong></a></li><li><a href="https://electronics.woot.com/offers/new-amazon-fire-tv-stick-4k-plus-with-ai-powered-fire-tv-search-3"> <strike>$69.99</strike> $27.99 at <strong>Woot (with code JINGLEBELLS for returning customers)</strong></a></li></ul></div>
+<p class="wp-block-paragraph">With so little separating the two in price, your choice largely depends on your priorities, especially since the newer model isn’t an upgrade in every respect. If you care most about picture and sound quality, the Plus supports Dolby Vision for a wider range of colors and better contrast, along with Dolby Atmos for more immersive sound. It also runs on Amazon’s Android-based Fire OS rather than the newer Vega OS, giving you the flexibility to sideload Android TV apps. <a href="https://www.theverge.com/streaming/1002597/amazon-fire-tv-stick-4k-direct-power">Its successor</a> has the edge when it comes to convenience, though, as it can draw power directly from your TV’s USB port instead of requiring a separate power adapter. Its redesigned remote also features a customizable shortcut button, which the discounted older model lacks.</p>
+<div class="product-block"><h3>Amazon Fire TV Stick 4K (2026)</h3>
+<figure class="product-image"><img width="300" height="200" src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/Amazon-Fire-TV-Stick-4K-Press-Image.jpg?w=300" class="attachment-medium size-medium" alt="" /></figure>
+<h3>Where to Buy:</h3><ul><li><a href="https://www.amazon.com/All-New-Fire-TV-Stick-4K/dp/B0G4XRP464"> <strike>$59.99</strike> $24.99 at <strong>Amazon</strong></a></li><li><a href="https://www.bestbuy.com/product/amazon-fire-tv-stick-4k-newest-model-4k-streaming-new-fire-tv-remote-free-live-tv-find-shows-with-alexa--8gb-black/J39TLSP8G7"> <strike>$59.99</strike> $24.99 at <strong>Best Buy</strong></a></li><li><a href="https://www.homedepot.com/p/Amazon-Fire-TV-Stick-4K-Newest-Model-with-Alexa-New-Remote-Live-TV-and-All-Your-Streaming-Apps-in-One-Place-w-Alexa-B0G4XRP464/344789357"> <strike>$59.99</strike> $24.99 at <strong>The Home Depot</strong></a></li></ul></div>
+<p class="wp-block-paragraph">Otherwise, the two streaming sticks share many core features, including access to popular streaming apps like Netflix, Disney Plus, HBO Max, and Prime Video. Both also support Alexa Plus, so you can ask for movie recommendations based on your mood, search for shows by describing specific scenes, and control compatible smart thermostats, lights, and other devices using your voice. They also support the same <a href="https://www.theverge.com/tech/853550/amazon-fire-tv-os-revamp-ces-2026">excellent Fire TV interface</a>, which organizes content into dedicated tabs for movies, TV shows, live TV, sports, and games, while letting you pin up to 20 apps to the homescreen.</p>
+
+
+
+
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity" />
+
+<h2 class="wp-block-heading">Three more <em>Verge</em>-approved deals</h2>
+
+<ul class="wp-block-list">
+<li>The <strong>Ecobee Smart Thermostat Essential</strong> is available from <a href="https://www.amazon.com/dp/B0DT9MC2Z9">Amazon</a>, <a href="https://www.bestbuy.com/product/ecobee-smart-thermostat-essential-wifi-thermostat-energy-star-certified-white/JXC53VGYQ7/sku/6612842">Best Buy</a>, and <a href="https://www.ecobee.com/en-us/smart-thermostats/smart-thermostat-essential/">Ecobee</a> for $119.99 ($20 off), which is one of its better prices to date. The budget-friendly smart thermostat can help lower your energy bills by automatically adjusting the temperature based on your schedule. It also features a color touchscreen, works with Google Assistant and Amazon Alexa, and lets you adjust the temperature remotely and track your energy usage in the Ecobee app.</li>
+
+
+
+<li>The <strong>Twelve South PowerBug</strong> is on sale at <a href="https://www.amazon.com/dp/B0FHYPBYK4">Amazon</a> and <a href="https://www.twelvesouth.com/products/powerbug?variant=46286482047033">Twelve South’s online storefront</a> for $31.99 ($18 off), which is just 50 cents shy of the all-time low we last saw in May. The Qi2 accessory plugs directly into a wall outlet, freeing up counter space while wirelessly supplying compatible phones with up to 15W. It also features a 35W USB-C port to charge a second device and doubles as a magnetic mount, so you can position your iPhone horizontally to display the time, photos, and other widgets via StandBy mode.</li>
+
+
+
+<li><a href="https://electronics.woot.com/offers/new-ozlo-sleepbuds-side-sleeper-noise-masking-earbuds-0">Woot</a> is selling the last-gen <strong>Ozlo Sleepbuds</strong> with a 90-day warranty for $149.99, which is half off their original launch price. The lightweight earbuds helped my colleague Victoria Song sleep better, and she found them comfortable enough to wear all night, even as a side sleeper. Ozlo has since released a second-gen version that promises longer battery life and better noise masking, plus customizable EQ settings and the ability to block digital interruptions while you sleep. Still, the originals do a good job of masking disruptive sounds like snoring while letting you fall asleep listening to your favorite podcast or audiobook. <a href="https://www.theverge.com/2024/10/22/24275875/ozlo-sleepbuds-hands-on-bose-wearables-sleep-tracking">Read our review</a>.</li>
+</ul>
+						]]>
+									</content>
+			
+					</entry>
+			<entry>
+			
+			<author>
+				<name>Andrew Webster</name>
+			</author>
+			
+			<title type="html"><![CDATA[007 First Light is getting a sequel]]></title>
+			<link rel="alternate" type="text/html" href="https://www.theverge.com/entertainment/1059072/007-first-light-sequel" />
+			<id>https://www.theverge.com/?p=1059072</id>
+			<updated>2026-12-18T10:22:32-05:00</updated>
+			<published>2026-12-18T10:18:04-05:00</published>
+			<category scheme="https://www.theverge.com" term="Entertainment" /><category scheme="https://www.theverge.com" term="Gaming" /><category scheme="https://www.theverge.com" term="News" />
+							<summary type="html"><![CDATA[Hitman developer IO Interactive crafted a big hit with its take on James Bond, and now the game is getting a sequel. There aren't many details available yet, but the studio says it's making a follow-up to 007 First Light, and that development is currently underway. While we don't know anything about the story or [&#8230;]]]></summary>
+			
+							<content type="html">
+											<![CDATA[
+
+						
+<figure>
+
+<img alt="A screenshot from 007 First Light." data-caption="" data-portal-copyright="Image: IO Interactive" data-has-syndication-rights="1" src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/06/ss_7683959b09f7863c5eb23bfdbcf039269765b5d6.1920x1080.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100" />
+	<figcaption>
+		</figcaption>
+</figure>
+<p class="wp-block-paragraph"><em>Hitman</em> developer IO Interactive crafted a big hit with its take on James Bond, and now the game is getting a sequel. There aren't many details available yet, but the studio says it's making a follow-up to <em><a href="https://www.theverge.com/entertainment/937984/007-first-light-review-james-bond-ps5-xbox" data-type="link" data-id="https://www.theverge.com/entertainment/937984/007-first-light-review-james-bond-ps5-xbox">007 First Light</a></em>, and that development is currently underway. While we don't know anything about the story or gameplay of the new game, the developer notes that it plans to "expand on everything players loved about Bond's first adventure."</p>
+<p class="wp-block-paragraph">The news comes at what could be a transformative time for the 007 franchise. While <em>First Light</em> rejuvenated the video game aspect of James Bond, a new era of the films is also underway. <em>Dune</em> director Denis …</p>
+<p><a href="https://www.theverge.com/entertainment/1059072/007-first-light-sequel">Read the full story at The Verge.</a></p>
+						]]>
+									</content>
+			
+					</entry>
+			<entry>
+			
+			<author>
+				<name>David Pierce</name>
+			</author>
+			
+			<title type="html"><![CDATA[The Snap Specs are a disaster]]></title>
+			<link rel="alternate" type="text/html" href="https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses" />
+			<id>https://www.theverge.com/?p=1058099</id>
+			<updated>2026-12-18T13:26:10-05:00</updated>
+			<published>2026-12-18T09:39:32-05:00</published>
+			<category scheme="https://www.theverge.com" term="Gadgets" /><category scheme="https://www.theverge.com" term="Reviews" /><category scheme="https://www.theverge.com" term="Tech" /><category scheme="https://www.theverge.com" term="Wearable" />
+							<summary type="html"><![CDATA[In all my time using Snap's new augmented-reality Specs glasses, I thought I saw the future exactly once. I spent days trying to figure out why these glasses exist and why anyone would want to buy them, and got basically nowhere. Then I opened a Lens - Snap's name for apps - for playing darts. [&#8230;]]]></summary>
+			
+							<content type="html">
+											<![CDATA[
+
+						
+<figure>
+
+<img alt="A man, outside, wearing a bulky pair of smart glasses and making a pinching gesture with his upheld right hand. He’s looking slightly upward, and the camera is about chest level pointing slightly upwards at him as well." data-caption="This is what the AR future looks like. People will have questions. | Photo: Jared Soares / The Verge" data-portal-copyright="Photo: Jared Soares / The Verge" data-has-syndication-rights="1" src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268891_Snap_Specs_JSoares_0021.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100" />
+	<figcaption>
+	This is what the AR future looks like. People will have questions. | Photo: Jared Soares / The Verge	</figcaption>
+</figure>
+<p class="has-drop-cap wp-block-paragraph">In all my time using Snap's new augmented-reality <a href="https://specsinc.pxf.io/c/482924/3886144/52432?u=https%3A%2F%2Fwww.specs.com%2Fsmart-glasses%2Fspecs-27">Specs</a> glasses, I thought I saw the future exactly once. I spent days trying to figure out why these glasses exist and why anyone would want to buy them, and got basically nowhere. Then I opened a Lens - Snap's name for apps - for playing darts. A moment later, a glowing virtual dartboard appeared in my view, hovering in the middle of my living room. The Lens prompted me to place the dartboard on a wall. I looked around, still able to see my actual environment through the Specs' AR lenses, found an empty wall, and pinched my thumb and index finger to place the board. It stuck, a digital object …</p>
+<p><a href="https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses">Read the full story at The Verge.</a></p>
+						]]>
+									</content>
+			
+					</entry>
+			<entry>
+			
+			<author>
+				<name>Andrew Webster</name>
+			</author>
+			
+			<title type="html"><![CDATA[The first live-action Zelda movie footage is coming next week]]></title>
+			<link rel="alternate" type="text/html" href="https://www.theverge.com/games/1059045/legend-of-zelda-movie-trailer-date" />
+			<id>https://www.theverge.com/?p=1059045</id>
+			<updated>2026-12-18T09:54:59-05:00</updated>
+			<published>2026-12-18T09:21:39-05:00</published>
+			<category scheme="https://www.theverge.com" term="Entertainment" /><category scheme="https://www.theverge.com" term="Film" /><category scheme="https://www.theverge.com" term="Gaming" /><category scheme="https://www.theverge.com" term="News" /><category scheme="https://www.theverge.com" term="Nintendo" />
+							<summary type="html"><![CDATA[Nintendo has one big reveal in store for 2026. This morning the company announced that it's holding a Nintendo Direct presentation next week, and this one will be focused entirely on the live-action Legend of Zelda movie. The company says that the stream "will feature footage from the film, giving a first look at the [&#8230;]]]></summary>
+			
+							<content type="html">
+											<![CDATA[
+
+						
+<figure>
+
+<img alt="A still image from the live-action Legend of Zelda movie." data-caption="" data-portal-copyright="Image: Nintendo" data-has-syndication-rights="1" src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/G59oahJWkAAai0d.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100" />
+	<figcaption>
+		</figcaption>
+</figure>
+<p class="wp-block-paragraph">Nintendo has one big reveal in store for 2026. This morning <a href="https://x.com/NintendoAmerica/status/2133926366248878094" data-type="link" data-id="https://x.com/NintendoAmerica/status/2133926366248878094">the company announced</a> that it's holding a Nintendo Direct presentation next week, and this one will be focused entirely on the live-action <em>Legend of Zelda movie</em>. The company says that the stream "will feature footage from the film, giving a first look at the world of <em>The Legend of Zelda</em> brought to life in a live-action film." Whether that's in the form of a trailer or a clip from the movie is unclear, but the Direct will air on December 22nd at 9AM ET.</p>
+<p class="wp-block-paragraph">The news comes soon after a big moment for the franchise, with <a href="https://www.theverge.com/games/1025415/the-legend-of-zelda-ocarina-of-time-review-nintendo-switch-2" data-type="link" data-id="https://www.theverge.com/games/1025415/the-legend-of-zelda-ocarina-of-time-review-nintendo-switch-2">Nintendo launching a remake of <em>The Legend of Zelda: Ocarina of Time</em>  …</a></p>
+<p><a href="https://www.theverge.com/games/1059045/legend-of-zelda-movie-trailer-date">Read the full story at The Verge.</a></p>
+						]]>
+									</content>
+			
+					</entry>
+			<entry>
+			
+			<author>
+				<name>Andrew Liszewski</name>
+			</author>
+			
+			<title type="html"><![CDATA[Leaked specs reveal a better processor and battery life for the Google Pixel 11a]]></title>
+			<link rel="alternate" type="text/html" href="https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak" />
+			<id>https://www.theverge.com/?p=1059042</id>
+			<updated>2026-12-18T09:18:28-05:00</updated>
+			<published>2026-12-18T09:18:28-05:00</published>
+			<category scheme="https://www.theverge.com" term="Gadgets" /><category scheme="https://www.theverge.com" term="Google" /><category scheme="https://www.theverge.com" term="Google Pixel" /><category scheme="https://www.theverge.com" term="News" /><category scheme="https://www.theverge.com" term="Phones" /><category scheme="https://www.theverge.com" term="Tech" />
+							<summary type="html"><![CDATA[An Australian electronics retailer appears to have leaked details about Google's next midrange Pixel phone. A Redditor snapped a photo of a display at a JB Hi-Fi store detailing the improvements coming to the Pixel 11A before Google has officially announced it, as spotted by Android Authority. The most notable upgrade is that the 11A [&#8230;]]]></summary>
+			
+							<content type="html">
+											<![CDATA[
+
+						
+<figure>
+
+<img alt="A photo of a display at an Australian retailer detailing specs of the upcoming Google Pixel 11A midrange phone." data-caption="" data-portal-copyright="Image: &lt;a href=&quot;https://www.reddit.com/r/pixel_phones/comments/1ynq8ta/google_has_leaked_the_pixel_11a/&quot;&gt;Reddit&lt;/a&gt;" data-has-syndication-rights="1" src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/pixel11a.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100" />
+	<figcaption>
+		</figcaption>
+</figure>
+<p class="wp-block-paragraph">An Australian electronics retailer appears to have leaked details about Google's next midrange Pixel phone. A <a href="https://www.reddit.com/r/pixel_phones/comments/1ynq8ta/google_has_leaked_the_pixel_11a/" data-type="link" data-id="https://www.reddit.com/r/pixel_phones/comments/1ynq8ta/google_has_leaked_the_pixel_11a/">Redditor snapped a photo</a> of a display at a <a href="https://www.jbhifi.com.au/">JB Hi-Fi store</a> detailing the improvements coming to the Pixel 11A before Google has officially announced it, as <a href="https://www.androidauthority.com/google-pixel-11a-retail-leak-specs-3748143/">spotted by <em>Android Authority</em></a><em>.</em> The most notable upgrade is that the 11A will use the Tensor G6 chipset first introduced with the <a href="https://www.theverge.com/tech/978013/google-pixel-11-series-hands-on-hardware-software">Google Pixel 11 series earlier this year</a>, and will skip the <a href="https://www.theverge.com/tech/763600/google-pixel-9-vs-10-comparison-specs-price-features" data-type="link" data-id="https://www.theverge.com/tech/763600/google-pixel-9-vs-10-comparison-specs-price-features">Tensor G5</a> that debuted over a year ago.</p>
+<p class="wp-block-paragraph">The <a href="https://www.theverge.com/tech/880400/pixel-10a-hands-on-a-little-too-much-like-pixel-9a" data-type="link" data-id="https://www.theverge.com/tech/880400/pixel-10a-hands-on-a-little-too-much-like-pixel-9a">Pixel 10A debuted last February</a> with the same Tensor G4 chipset found in its predecessor and overall the phone didn't feel like much of an upgrade over …</p>
+<p><a href="https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak">Read the full story at The Verge.</a></p>
+						]]>
+									</content>
+			
+					</entry>
+			<entry>
+			
+			<author>
+				<name>Jay Peters</name>
+			</author>
+			
+			<title type="html"><![CDATA[Silksong’s first expansion feels like a grand pirate adventure]]></title>
+			<link rel="alternate" type="text/html" href="https://www.theverge.com/games/1058487/hollow-knight-silksong-sea-of-sorrow-review" />
+			<id>https://www.theverge.com/?p=1058487</id>
+			<updated>2026-12-17T14:30:18-05:00</updated>
+			<published>2026-12-18T09:00:00-05:00</published>
+			<category scheme="https://www.theverge.com" term="Entertainment" /><category scheme="https://www.theverge.com" term="Games Review" /><category scheme="https://www.theverge.com" term="Gaming" />
+							<summary type="html"><![CDATA[Hollow Knight: Silksong was already a vast game before its new, free Sea of Sorrow expansion was released last week. With Silksong, developer Team Cherry constructed an intricately crafted world using color, sound, platforming, and combat. Each area felt distinct from the rest, whether it was a town covered in bells or a gross green [&#8230;]]]></summary>
+			
+							<content type="html">
+											<![CDATA[
+
+						
+<figure>
+
+<img alt="" data-caption="" data-portal-copyright="" data-has-syndication-rights="1" src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_505522.png?quality=90&#038;strip=all&#038;crop=0,0,100,100" />
+	<figcaption>
+		</figcaption>
+</figure>
+<p class="wp-block-paragraph"><em>Hollow Knight: Silksong</em> was already a vast game before its new, free <em>Sea of Sorrow</em> expansion was released last week. With <em>Silksong</em>, developer Team Cherry constructed an intricately crafted world using color, sound, platforming, and combat. Each area felt distinct from the rest, whether it was a town covered in bells or a gross green swamp. Team Cherry had its work cut out for it in adding a new area that stood up to everything in the rest of the game. But <em>Sea of Sorrow</em> adds a new nautical-themed zone and sends Hornet on a thrilling quest filled with mysterious locales to explore and ferocious pirates trying to cut you down.</p>
+<p class="wp-block-paragraph"><em>Sea of Sorrow</em> be …</p>
+<p><a href="https://www.theverge.com/games/1058487/hollow-knight-silksong-sea-of-sorrow-review">Read the full story at The Verge.</a></p>
+						]]>
+									</content>
+			
+					</entry>
+	</feed>

@@ -46,19 +46,24 @@ MyFeed (Xcode project)
 | Global disasters | GDACS | RSS | No |
 | Cyber | BleepingComputer, The Hacker News, CISA KEV | RSS / JSON | No |
 | Cyber | Cybernews (via Google News RSS search, since its own feed blocks bots) | RSS | No |
-| AI | TechCrunch AI, plus others TBD | RSS | No |
+| AI | TechCrunch AI, The Verge AI, MIT Technology Review AI | RSS / Atom | No |
 | Tech products | The Verge, Ars Technica | RSS | No |
 | World | BBC World | RSS | No |
-| World | Reuters (via Google News RSS search, since Reuters has no public RSS) | RSS | No |
+| World | Reuters, AP (via Google News RSS search; neither has a public RSS) | RSS | No |
+| World | NPR | RSS | No |
 | Briefing | Claude API (`claude-haiku-5-5` by default for cost) | HTTPS | User's key |
 
 ## Deduplication approach
 
-1. Canonicalize URLs (strip tracking params, resolve Google News redirects where possible). An identical URL is a duplicate.
-2. Normalize titles (lowercase, strip punctuation and the trailing "– Source" suffix, remove stop words).
-3. Compare titles within a 36-hour window using word-set similarity (Jaccard ≥ ~0.5, tuned with tests).
-4. Group matches into one **story**. Show the headline from the highest-priority source, with "also reported by BBC, Reuters…".
-5. *(Optional, with an API key)* Let Claude merge clusters the heuristic missed, as part of generating the briefing.
+1. Drop exact URL duplicates (tracking params, `www.` and fragments ignored).
+2. Normalize headlines: strip " - Publisher" suffixes, fold case and accents, remove stop words, light stemming, and split "SMA1000" into "sma" + "1000".
+3. Weight each word by how rare it is in the current batch, so names like "SonicWall" or "Mangione" count far more than "breach" or "Trump".
+4. Same story = at least 3 shared words and weighted similarity ≥ 0.30, published within 36 h, from **different** outlets.
+5. Group matches into one **story**. Show the headline from the highest-priority source (Reuters > AP > BBC…), with "+N" for the other outlets.
+6. Rank by coverage × freshness (more outlets = more important; decays over ~6 h). Show the top 15 per section.
+7. *(Stage 5, optional with an API key)* Let Claude catch the near misses the heuristic leaves apart.
+
+Tuning tool: `DEDUPE_DEBUG=1 swift test --filter Debug` prints every merge and near miss.
 
 ## Stages
 
@@ -77,10 +82,11 @@ MyFeed (Xcode project)
 - [x] Handle market-closed and weekend states, loading/error/retry, auto-refresh every 5 min, pull to refresh (iOS), ⌘R (Mac)
 
 ### Stage 2: News + dedupe
-- [ ] RSS/Atom parser (XMLParser, no third-party dependency)
-- [ ] Source registry with categories: Tech & Cyber, AI, World
-- [ ] Dedupe engine with unit tests that use real-world duplicate headlines
-- [ ] News list UI; tap opens the article in the browser
+- [x] RSS/Atom parser (XMLParser, no third-party dependency), tested against 13 real feeds
+- [x] Source registry with categories: Tech & Cyber, AI, World (VentureBeat dropped: rate-limits)
+- [x] Dedupe engine with unit tests that use real-world duplicate headlines (14/14 correct merges, 0 false merges on the 2026-12-18 fixtures)
+- [x] Filter shopping/deal posts and headline-less aggregator items
+- [x] News list UI; tap opens the article in the browser; "Source +N" for merged stories; show more/less
 
 ### Stage 3: Location + alerts + notifications
 - [ ] CoreLocation permission flow, with a manual city/ZIP fallback (geocoding)
@@ -110,6 +116,7 @@ MyFeed (Xcode project)
 - [ ] Location mode (auto / manual)
 - [ ] Alert thresholds (magnitude, radius, weather severity)
 - [ ] Toggle sections and individual sources on and off
+- [ ] Optional sports/entertainment filter for World (AP and BBC Top include sports)
 - [ ] Refresh interval; launch at login (macOS)
 
 ### Stage 8: Polish

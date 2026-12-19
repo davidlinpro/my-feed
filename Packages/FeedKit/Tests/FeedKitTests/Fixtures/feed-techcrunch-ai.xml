@@ -1,0 +1,376 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>AI News &amp; Artificial Intelligence | TechCrunch</title>
+	<atom:link href="https://techcrunch.com/category/artificial-intelligence/feed/" rel="self" type="application/rss+xml" />
+	<link>https://techcrunch.com/category/artificial-intelligence/</link>
+	<description>Startup and Technology News</description>
+	<lastBuildDate>Sat, 19 Dec 2026 05:01:37 +0000</lastBuildDate>
+	<language>en-US</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	<generator>https://wordpress.org/?v=7.1.5</generator>
+
+<image>
+	<url>https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=32</url>
+	<title>AI News &amp; Artificial Intelligence | TechCrunch</title>
+	<link>https://techcrunch.com/category/artificial-intelligence/</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<item>
+		<title>a16z star Martin Casado on why we shouldn&#8217;t fear an AI security apocalypse</title>
+		<link>https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/</link>
+		
+		<dc:creator><![CDATA[Julie Bort]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 23:43:27 +0000</pubDate>
+				<category><![CDATA[AI]]></category>
+		<category><![CDATA[Security]]></category>
+		<category><![CDATA[TC]]></category>
+		<category><![CDATA[Venture]]></category>
+		<category><![CDATA[a16z]]></category>
+		<guid isPermaLink="false">https://techcrunch.com/?p=3201166</guid>
+
+					<description><![CDATA[Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension</title>
+		<link>https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/</link>
+		
+		<dc:creator><![CDATA[Sarah Perez]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 22:19:44 +0000</pubDate>
+				<category><![CDATA[AI]]></category>
+		<category><![CDATA[Electronic Frontier Foundation]]></category>
+		<category><![CDATA[Google]]></category>
+		<guid isPermaLink="false">https://techcrunch.com/?p=3201173</guid>
+
+					<description><![CDATA[The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Anthropic wants to pace AI development. Wall Street is betting on acceleration.</title>
+		<link>https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/</link>
+		
+		<dc:creator><![CDATA[Rebecca Bellan]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 20:48:26 +0000</pubDate>
+				<category><![CDATA[AI]]></category>
+		<category><![CDATA[ai safety]]></category>
+		<category><![CDATA[Anthropic]]></category>
+		<category><![CDATA[dario amodei]]></category>
+		<category><![CDATA[jpmorgan]]></category>
+		<category><![CDATA[wall street]]></category>
+		<category><![CDATA[Wells Fargo]]></category>
+		<guid isPermaLink="false">https://techcrunch.com/?p=3201329</guid>
+
+					<description><![CDATA[Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>OpenAI adds live video chat to ChatGPT</title>
+		<link>https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/</link>
+		
+		<dc:creator><![CDATA[Ivan Mehta]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 16:00:00 +0000</pubDate>
+				<category><![CDATA[AI]]></category>
+		<category><![CDATA[ChatGPT]]></category>
+		<category><![CDATA[gemini]]></category>
+		<category><![CDATA[OpenAI]]></category>
+		<guid isPermaLink="false">https://techcrunch.com/?p=3201021</guid>
+
+					<description><![CDATA[This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Thinking Machines launches its real-time AI model in limited preview</title>
+		<link>https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/</link>
+		
+		<dc:creator><![CDATA[Connie Loizos]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 01:32:25 +0000</pubDate>
+				<category><![CDATA[AI]]></category>
+		<category><![CDATA[Mira Murati]]></category>
+		<category><![CDATA[Thinking Machines Lab]]></category>
+		<guid isPermaLink="false">https://techcrunch.com/?p=3200852</guid>
+
+					<description><![CDATA[After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>India’s deep tech ambitions collide with its VCs’ risk appetite</title>
+		<link>https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/</link>
+		
+		<dc:creator><![CDATA[Jagmeet Singh]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 01:02:00 +0000</pubDate>
+				<category><![CDATA[AI]]></category>
+		<category><![CDATA[Startups]]></category>
+		<category><![CDATA[deep tech]]></category>
+		<guid isPermaLink="false">https://techcrunch.com/?p=3200444</guid>
+
+					<description><![CDATA[Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Grok offered suicide advice to a man who gambled away his savings, lawsuit says</title>
+		<link>https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/</link>
+		
+		<dc:creator><![CDATA[Amanda Silberling]]></dc:creator>
+		<pubDate>Thu, 17 Dec 2026 22:16:36 +0000</pubDate>
+				<category><![CDATA[AI]]></category>
+		<category><![CDATA[Grok]]></category>
+		<guid isPermaLink="false">https://techcrunch.com/?p=3200768</guid>
+
+					<description><![CDATA[The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Mercor acknowledges customers paused projects after security incident</title>
+		<link>https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/</link>
+		
+		<dc:creator><![CDATA[Jagmeet Singh]]></dc:creator>
+		<pubDate>Thu, 17 Dec 2026 20:58:38 +0000</pubDate>
+				<category><![CDATA[Startups]]></category>
+		<category><![CDATA[AI]]></category>
+		<category><![CDATA[Google]]></category>
+		<category><![CDATA[OpenAI]]></category>
+		<category><![CDATA[Anthropic]]></category>
+		<category><![CDATA[Mercor]]></category>
+		<guid isPermaLink="false">https://techcrunch.com/?p=3200773</guid>
+
+					<description><![CDATA[The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Lutnick stands by embattled Nvidia CEO Jensen Huang</title>
+		<link>https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/</link>
+		
+		<dc:creator><![CDATA[Amanda Silberling]]></dc:creator>
+		<pubDate>Thu, 17 Dec 2026 20:52:29 +0000</pubDate>
+				<category><![CDATA[AI]]></category>
+		<category><![CDATA[Government & Policy]]></category>
+		<category><![CDATA[Howard Lutnick]]></category>
+		<category><![CDATA[Jensen Huang]]></category>
+		<category><![CDATA[nvidia]]></category>
+		<guid isPermaLink="false">https://techcrunch.com/?p=3200603</guid>
+
+					<description><![CDATA["You realize how crazy this is," one senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China</title>
+		<link>https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/</link>
+		
+		<dc:creator><![CDATA[Julie Bort]]></dc:creator>
+		<pubDate>Thu, 17 Dec 2026 19:55:41 +0000</pubDate>
+				<category><![CDATA[AI]]></category>
+		<category><![CDATA[Government & Policy]]></category>
+		<category><![CDATA[export]]></category>
+		<category><![CDATA[Howard Lutnick]]></category>
+		<category><![CDATA[nvidia]]></category>
+		<guid isPermaLink="false">https://techcrunch.com/?p=3200578</guid>
+
+					<description><![CDATA[Lutnick wants to require chipmakers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Small pipes could be a big business — if Autofac can automate it</title>
+		<link>https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/</link>
+		
+		<dc:creator><![CDATA[Tim Fernholz]]></dc:creator>
+		<pubDate>Thu, 17 Dec 2026 19:30:32 +0000</pubDate>
+				<category><![CDATA[AI]]></category>
+		<category><![CDATA[Hardware]]></category>
+		<category><![CDATA[Robotics]]></category>
+		<category><![CDATA[Exclusive]]></category>
+		<guid isPermaLink="false">https://techcrunch.com/?p=3199724</guid>
+
+					<description><![CDATA[Venture capital&#8217;s push into industrial hardware tends to take a top-down approach: High-visibility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty-gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries critical [&#8230;]]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Mistral takes aim at China’s open AI dominance with 2 new models</title>
+		<link>https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/</link>
+		
+		<dc:creator><![CDATA[Rebecca Bellan]]></dc:creator>
+		<pubDate>Thu, 17 Dec 2026 18:29:37 +0000</pubDate>
+				<category><![CDATA[AI]]></category>
+		<category><![CDATA[deepseek]]></category>
+		<category><![CDATA[mistral]]></category>
+		<category><![CDATA[open source]]></category>
+		<category><![CDATA[open weight]]></category>
+		<guid isPermaLink="false">https://techcrunch.com/?p=3200622</guid>
+
+					<description><![CDATA[French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Lovable now lets you vibe-code native iOS and Android apps</title>
+		<link>https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/</link>
+		
+		<dc:creator><![CDATA[Sarah Perez]]></dc:creator>
+		<pubDate>Thu, 17 Dec 2026 18:09:35 +0000</pubDate>
+				<category><![CDATA[AI]]></category>
+		<category><![CDATA[Apps]]></category>
+		<category><![CDATA[Lovable]]></category>
+		<guid isPermaLink="false">https://techcrunch.com/?p=3200528</guid>
+
+					<description><![CDATA[The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Meta&#8217;s Muse wants to be the voice of your app</title>
+		<link>https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/</link>
+		
+		<dc:creator><![CDATA[Russell Brandom]]></dc:creator>
+		<pubDate>Thu, 17 Dec 2026 18:00:31 +0000</pubDate>
+				<category><![CDATA[AI]]></category>
+		<category><![CDATA[In Brief]]></category>
+		<category><![CDATA[Meta]]></category>
+		<category><![CDATA[meta superintelligence lab]]></category>
+		<guid isPermaLink="false">https://techcrunch.com/?p=3200570</guid>
+
+					<description><![CDATA[The same model powering Muse's voice interactions is now available to developers.]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Claude will now let you trigger tasks and write emails by voice</title>
+		<link>https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/</link>
+		
+		<dc:creator><![CDATA[Ivan Mehta]]></dc:creator>
+		<pubDate>Thu, 17 Dec 2026 18:00:08 +0000</pubDate>
+				<category><![CDATA[AI]]></category>
+		<category><![CDATA[Apps]]></category>
+		<category><![CDATA[Anthropic]]></category>
+		<category><![CDATA[Claude]]></category>
+		<category><![CDATA[voice AI]]></category>
+		<guid isPermaLink="false">https://techcrunch.com/?p=3200560</guid>
+
+					<description><![CDATA[Claude can also now live translate a conversation with another person.]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Nvidia&#8217;s board told to testify publicly about chip smuggling next year</title>
+		<link>https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/</link>
+		
+		<dc:creator><![CDATA[Tim Fernholz]]></dc:creator>
+		<pubDate>Thu, 17 Dec 2026 17:42:57 +0000</pubDate>
+				<category><![CDATA[AI]]></category>
+		<category><![CDATA[Government & Policy]]></category>
+		<category><![CDATA[Jensen Huang]]></category>
+		<category><![CDATA[nvidia]]></category>
+		<guid isPermaLink="false">https://techcrunch.com/?p=3200536</guid>
+
+					<description><![CDATA[Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China. ]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Pocket says it has sold 600K devices as it preps to launch an agent for work automation</title>
+		<link>https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/</link>
+		
+		<dc:creator><![CDATA[Ivan Mehta]]></dc:creator>
+		<pubDate>Thu, 17 Dec 2026 17:00:00 +0000</pubDate>
+				<category><![CDATA[AI]]></category>
+		<category><![CDATA[Gadgets]]></category>
+		<category><![CDATA[Meeting notetakers]]></category>
+		<category><![CDATA[pocket]]></category>
+		<guid isPermaLink="false">https://techcrunch.com/?p=3200252</guid>
+
+					<description><![CDATA[Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Frontier labs aren&#8217;t opening up AI chatbots for user safety testing</title>
+		<link>https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/</link>
+		
+		<dc:creator><![CDATA[Tim Fernholz]]></dc:creator>
+		<pubDate>Thu, 17 Dec 2026 15:21:16 +0000</pubDate>
+				<category><![CDATA[AI]]></category>
+		<category><![CDATA[AI chatbots]]></category>
+		<guid isPermaLink="false">https://techcrunch.com/?p=3200332</guid>
+
+					<description><![CDATA[AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs. ]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Lutnick testifies on Megaspeed delay as senators ask, &#8216;Who knew what and when?&#8217;</title>
+		<link>https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/</link>
+		
+		<dc:creator><![CDATA[Rebecca Bellan]]></dc:creator>
+		<pubDate>Thu, 17 Dec 2026 14:30:22 +0000</pubDate>
+				<category><![CDATA[AI]]></category>
+		<category><![CDATA[Government & Policy]]></category>
+		<category><![CDATA[AI chips]]></category>
+		<category><![CDATA[China]]></category>
+		<category><![CDATA[Commerce Department]]></category>
+		<category><![CDATA[Howard Lutnick]]></category>
+		<category><![CDATA[nvidia]]></category>
+		<guid isPermaLink="false">https://techcrunch.com/?p=3200349</guid>
+
+					<description><![CDATA[Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>How Higgsfield built a fast-growing business around AI video</title>
+		<link>https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/</link>
+		
+		<dc:creator><![CDATA[Kate Park]]></dc:creator>
+		<pubDate>Thu, 17 Dec 2026 04:53:24 +0000</pubDate>
+				<category><![CDATA[AI]]></category>
+		<category><![CDATA[Startups]]></category>
+		<category><![CDATA[ai video]]></category>
+		<category><![CDATA[Higgsfield AI]]></category>
+		<guid isPermaLink="false">https://techcrunch.com/?p=3199837</guid>
+
+					<description><![CDATA[Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.]]></description>
+		
+		
+		
+			</item>
+	</channel>
+</rss>

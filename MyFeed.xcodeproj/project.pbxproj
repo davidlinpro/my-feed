@@ -9,20 +9,26 @@
 /* Begin PBXBuildFile section */
 		01F733B78C09FA967552F39E /* MarketCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D58124B32DC82E26E0B67DC /* MarketCard.swift */; };
 		3AB2AA5A82AB8875454B235A /* MyFeedApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D685A5F8F567BB5DAE92860B /* MyFeedApp.swift */; };
+		744EB05EC87C0D20A3D57CF5 /* NewsStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 468D46A1AE56F0B2F32A9D74 /* NewsStore.swift */; };
 		7780C15DE6D8BB191FAC761D /* MarketsSection.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8A4AE65B8A3D7FB5CC0F60F /* MarketsSection.swift */; };
 		8106B65EFCF377BD7E2F194C /* MarketStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5D1BB999C523DBC3CE5BF12 /* MarketStore.swift */; };
+		909550B3B7F346F470C697AF /* NewsSection.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15A6E8CBF0C4E19446F84EE1 /* NewsSection.swift */; };
 		A810CD80851439E9B22C8E46 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D792C2E2F45D9C9BC6CA2DD8 /* DashboardView.swift */; };
 		CCBAF00A9078825A8759EBE1 /* FeedKit in Frameworks */ = {isa = PBXBuildFile; productRef = 9B12615F2D120E574180E4B7 /* FeedKit */; };
+		CF1FDDE9A8D23E1A4B43B5DC /* StoryRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF3196B47842A04B014B45EC /* StoryRow.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		15A6E8CBF0C4E19446F84EE1 /* NewsSection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewsSection.swift; sourceTree = "<group>"; };
 		2D58124B32DC82E26E0B67DC /* MarketCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarketCard.swift; sourceTree = "<group>"; };
+		468D46A1AE56F0B2F32A9D74 /* NewsStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewsStore.swift; sourceTree = "<group>"; };
 		A8A4AE65B8A3D7FB5CC0F60F /* MarketsSection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarketsSection.swift; sourceTree = "<group>"; };
 		ABBB772BAC7753C71AC4ABF4 /* MyFeed.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = MyFeed.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		D5D1BB999C523DBC3CE5BF12 /* MarketStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarketStore.swift; sourceTree = "<group>"; };
 		D685A5F8F567BB5DAE92860B /* MyFeedApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyFeedApp.swift; sourceTree = "<group>"; };
 		D792C2E2F45D9C9BC6CA2DD8 /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
 		DD281333D1C0191E6D63B4EC /* FeedKit */ = {isa = PBXFileReference; lastKnownFileType = folder; name = FeedKit; path = Packages/FeedKit; sourceTree = SOURCE_ROOT; };
+		FF3196B47842A04B014B45EC /* StoryRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoryRow.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -37,6 +43,16 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		07DCFEF099183B2074709579 /* News */ = {
+			isa = PBXGroup;
+			children = (
+				15A6E8CBF0C4E19446F84EE1 /* NewsSection.swift */,
+				468D46A1AE56F0B2F32A9D74 /* NewsStore.swift */,
+				FF3196B47842A04B014B45EC /* StoryRow.swift */,
+			);
+			path = News;
+			sourceTree = "<group>";
+		};
 		313A6916B9575FB78E28EC64 /* Products */ = {
 			isa = PBXGroup;
 			children = (
@@ -70,6 +86,7 @@
 				D792C2E2F45D9C9BC6CA2DD8 /* DashboardView.swift */,
 				D685A5F8F567BB5DAE92860B /* MyFeedApp.swift */,
 				6E19CFE667EA6C4721E56C5F /* Markets */,
+				07DCFEF099183B2074709579 /* News */,
 			);
 			path = Shared;
 			sourceTree = "<group>";
@@ -158,6 +175,9 @@
 				8106B65EFCF377BD7E2F194C /* MarketStore.swift in Sources */,
 				7780C15DE6D8BB191FAC761D /* MarketsSection.swift in Sources */,
 				3AB2AA5A82AB8875454B235A /* MyFeedApp.swift in Sources */,
+				909550B3B7F346F470C697AF /* NewsSection.swift in Sources */,
+				744EB05EC87C0D20A3D57CF5 /* NewsStore.swift in Sources */,
+				CF1FDDE9A8D23E1A4B43B5DC /* StoryRow.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
