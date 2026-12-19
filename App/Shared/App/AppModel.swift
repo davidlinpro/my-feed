@@ -17,6 +17,7 @@ final class AppModel {
     let alerts = AlertStore()
     let location = LocationService()
     let briefing = BriefingStore()
+    let settings = SettingsStore()
     let connectivity = ConnectivityMonitor()
     let notifications = NotificationRouter()
 
@@ -35,6 +36,8 @@ final class AppModel {
     @ObservationIgnored private var lastWidgetReload = Date.distantPast
 
     private init() {
+        apply(settings.value)
+        settings.onChange = { [weak self] old, new in self?.settingsChanged(from: old, to: new) }
         restoreSnapshot()
         location.onChange = { [weak self] place in
             guard let self else { return }
@@ -47,9 +50,9 @@ final class AppModel {
         guard !started else { return }
         started = true
         notifications.activate()
-        Task { await markets.refreshPeriodically() }
-        Task { await news.refreshPeriodically() }
-        Task { await alertsLoop() }
+        Task { await repeating(every: { [unowned self] in settings.value.refresh.markets }) { [unowned self] in await markets.refresh() } }
+        Task { await repeating(every: { [unowned self] in settings.value.refresh.news }) { [unowned self] in await news.refresh() } }
+        Task { await repeating(every: { [unowned self] in settings.value.refresh.alerts }) { [unowned self] in await alerts.refresh(place: location.place) } }
         Task { await location.refreshIfAutomatic() }
         Task { await briefingLoop() }
         Task { await snapshotLoop() }
@@ -160,10 +163,31 @@ final class AppModel {
         saveSnapshot()
     }
 
-    private func alertsLoop(every interval: Duration = .seconds(600)) async {
+    /// Runs `work`, then waits `every()` before running it again. The interval is re-read while
+    /// waiting, so changing it in Settings takes effect without a restart.
+    private func repeating(every interval: @escaping @MainActor () -> Duration,
+                           _ work: @escaping @MainActor () async -> Void) async {
         while !Task.isCancelled {
-            await alerts.refresh(place: location.place)
-            try? await Task.sleep(for: interval)
+            await work()
+            let started = ContinuousClock.now
+            while !Task.isCancelled, ContinuousClock.now - started < interval() {
+                try? await Task.sleep(for: .seconds(15))
+            }
         }
+    }
+
+    // MARK: Settings
+
+    private func apply(_ s: FeedSettings) {
+        news.settings = s
+        news.setSources(s.enabledSources())
+        alerts.thresholds = s.thresholds
+    }
+
+    private func settingsChanged(from old: FeedSettings, to new: FeedSettings) {
+        apply(new)
+        if old.disabledSources != new.disabledSources { Task { await news.refresh() } }
+        if old.thresholds != new.thresholds { Task { await alerts.refresh(place: location.place) } }
+        saveSnapshot()
     }
 }

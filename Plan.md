@@ -128,13 +128,15 @@ Tuning tool: `DEDUPE_DEBUG=1 swift test --filter Debug` prints every merge and n
 - [x] Checked: all sizes rendered light/dark; Mac widget on your desktop confirmed good
 
 ### Stage 7: Settings
-- [ ] Location mode (auto / manual)
-- [ ] Alert thresholds (magnitude, radius, weather severity)
-- [ ] Toggle sections and individual sources on and off
-- [ ] Optional sports/entertainment filter for World (AP and BBC Top include sports)
-- [ ] Refresh interval; launch at login (macOS)
-- [ ] "Send test notification" button (notifications are unit-tested but not yet seen end-to-end)
-- [ ] Speed up alerts: GDACS feed is ~850 KB and slow; consider caching or a lighter endpoint
+- [x] Location mode (use my location / a place I choose) and manual city or ZIP
+- [x] Alert thresholds: "near me" radius, list/notify magnitudes nearby and worldwide, weather notification level (with Reset to Defaults)
+- [x] Show/hide each dashboard section; turn individual outlets on and off (disabled feeds aren't fetched)
+- [x] Hide sports & entertainment in World (on by default; BBC `/sport/` links plus conservative keywords); BBC iPlayer ads always dropped
+- [x] Refresh interval (5/15/30/60 min for news; markets ≥ every 5–20 min; alerts never slower than 10 min); launch at login (macOS)
+- [x] "Send test notification" button; verified a real notification appears (iPhone simulator)
+- [x] Alerts speed: GDACS uses ETag/Last-Modified, so unchanged data isn't downloaded or parsed again (first load ~2 s; launch shows saved data instantly anyway)
+- [x] Settings saved as JSON with per-field defaults, so future settings never reset existing ones
+- [ ] Not yet checked by hand: the Mac Settings window (tabs) and launch at login
 
 ### Stage 8: Polish
 - [x] App icon (drawn by `Design/make-icon.swift`: iPhone 1024 full-bleed, Mac sizes 16–1024 on the macOS grid)

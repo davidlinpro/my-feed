@@ -40,8 +40,6 @@ struct MyFeedApp: App {
         Settings {
             SettingsView()
                 .environment(model)
-                .frame(width: 480)
-                .fixedSize(horizontal: false, vertical: true)
         }
         #else
         WindowGroup {

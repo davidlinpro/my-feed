@@ -46,11 +46,4 @@ final class MarketStore {
         lastUpdated = .now
     }
 
-    /// Refreshes now, then every `interval` until the calling task is cancelled.
-    func refreshPeriodically(every interval: Duration = .seconds(300)) async {
-        while !Task.isCancelled {
-            await refresh()
-            try? await Task.sleep(for: interval)
-        }
-    }
 }

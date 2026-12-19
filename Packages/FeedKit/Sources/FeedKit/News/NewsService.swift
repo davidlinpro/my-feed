@@ -80,7 +80,7 @@ public struct NewsService: Sendable {
                         .trimmingCharacters(in: .whitespaces)
                 }
                 // Aggregators sometimes send items with no real headline.
-                guard title.count >= 10, !Promotion.isPromotional(title) else { return nil }
+                guard title.count >= 10, !Promotion.isPromotional(title), !Promotion.isAdLink(link) else { return nil }
                 return Article(title: title, link: link, sourceName: source.name,
                                sourcePriority: source.priority, category: source.category,
                                published: item.published, summary: item.summary)
@@ -94,5 +94,10 @@ enum Promotion {
 
     static func isPromotional(_ title: String) -> Bool {
         title.range(of: pattern, options: .regularExpression) != nil
+    }
+
+    /// Feed items that are really ads for the publisher's own shows (e.g. BBC iPlayer in BBC Top Stories).
+    static func isAdLink(_ link: URL) -> Bool {
+        link.path().hasPrefix("/iplayer/") || link.query()?.contains("at_medium=display_ad") == true
     }
 }

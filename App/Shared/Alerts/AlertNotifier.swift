@@ -41,6 +41,33 @@ final class AlertNotifier {
         saveLedger(ledger)
     }
 
+    /// Posts a sample notification so the user can see what alerts look like.
+    /// Returns a message to show when notifications are turned off.
+    static func sendTest() async -> String? {
+        let center = UNUserNotificationCenter.current()
+        var status = await center.notificationSettings().authorizationStatus
+        if status == .notDetermined {
+            _ = try? await center.requestAuthorization(options: [.alert, .sound, .badge])
+            status = await center.notificationSettings().authorizationStatus
+        }
+        guard status == .authorized || status == .provisional else {
+            return "Notifications are turned off for My Feed. Turn them on in System Settings → Notifications."
+        }
+        let content = UNMutableNotificationContent()
+        content.title = "Test: M4.8 earthquake · 31 mi away"
+        content.body = "This is what an alert near you looks like. No action needed."
+        content.sound = .default
+        content.threadIdentifier = "alerts"
+        let request = UNNotificationRequest(identifier: "test-\(UUID())", content: content,
+                                            trigger: UNTimeIntervalNotificationTrigger(timeInterval: 2, repeats: false))
+        do {
+            try await center.add(request)
+            return nil
+        } catch {
+            return "Couldn't send the test notification: \(error.localizedDescription)"
+        }
+    }
+
     static func title(for alert: HazardAlert) -> String {
         if let miles = alert.distanceMiles {
             return "\(alert.title) · \(Int(miles.rounded())) mi away"

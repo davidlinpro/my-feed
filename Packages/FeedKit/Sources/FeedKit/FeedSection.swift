@@ -1,7 +1,7 @@
 import Foundation
 
 /// The top-level sections of the dashboard, in display order.
-public enum FeedSection: String, CaseIterable, Identifiable, Sendable {
+public enum FeedSection: String, CaseIterable, Identifiable, Sendable, Codable {
     case briefing
     case alerts
     case markets

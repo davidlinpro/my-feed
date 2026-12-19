@@ -142,11 +142,39 @@ public enum NWSAlerts {
 public enum GDACSAlerts {
     public static let url = URL(string: "https://www.gdacs.org/xml/rss.xml")!
 
+    /// The feed is ~850 KB and changes every few minutes at most, so keep the last parsed result
+    /// and ask the server whether it changed (ETag / Last-Modified); a 304 costs almost nothing.
     public static func fetch(session: URLSession = .shared) async throws -> [HazardAlert] {
-        let (data, status) = try await get(url, session: session)
+        let cached = await cache.entry
+        var request = URLRequest(url: url, cachePolicy: .reloadIgnoringLocalCacheData, timeoutInterval: 20)
+        request.setValue(userAgent, forHTTPHeaderField: "User-Agent")
+        if let cached {
+            if let etag = cached.etag { request.setValue(etag, forHTTPHeaderField: "If-None-Match") }
+            if let modified = cached.lastModified { request.setValue(modified, forHTTPHeaderField: "If-Modified-Since") }
+        }
+        let (data, response) = try await session.data(for: request)
+        let http = response as? HTTPURLResponse
+        let status = http?.statusCode ?? 200
+        if status == 304, let cached { return cached.alerts }
         guard (200..<300).contains(status) else { throw FeedError.badResponse(status: status) }
-        return try parse(data)
+        let alerts = try parse(data)
+        await cache.store(.init(etag: http?.value(forHTTPHeaderField: "ETag"),
+                                lastModified: http?.value(forHTTPHeaderField: "Last-Modified"),
+                                alerts: alerts))
+        return alerts
     }
+
+    actor Cache {
+        struct Entry: Sendable {
+            let etag: String?
+            let lastModified: String?
+            let alerts: [HazardAlert]
+        }
+        private(set) var entry: Entry?
+        func store(_ e: Entry) { entry = e }
+    }
+
+    static let cache = Cache()
 
     static func parse(_ data: Data) throws -> [HazardAlert] {
         let delegate = Delegate()

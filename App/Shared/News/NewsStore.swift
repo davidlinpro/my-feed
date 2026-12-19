@@ -6,12 +6,17 @@ import FeedKit
 @MainActor
 @Observable
 final class NewsStore {
-    private(set) var stories: [NewsCategory: [Story]] = [:]
+    /// Everything fetched, before the user's filters.
+    private(set) var allStories: [NewsCategory: [Story]] = [:]
+    /// Display filters (sports/entertainment, disabled outlets).
+    var settings = FeedSettings()
+    /// What the dashboard shows.
+    var stories: [NewsCategory: [Story]] { StoryFilter.apply(allStories, settings: settings) }
     private(set) var failedSources: [NewsSource] = []
     private(set) var isLoading = false
     private(set) var lastUpdated: Date?
 
-    private let service: NewsService
+    private var service: NewsService
 
     init(service: NewsService = NewsService()) {
         self.service = service
@@ -23,8 +28,8 @@ final class NewsStore {
 
     /// Shows saved data from the last run until the first refresh finishes.
     func restore(stories: [NewsCategory: [Story]], updated: Date?) {
-        guard self.stories.isEmpty else { return }
-        self.stories = stories
+        guard allStories.isEmpty else { return }
+        allStories = stories
         lastUpdated = updated
     }
 
@@ -37,15 +42,13 @@ final class NewsStore {
         let total = result.stories.values.reduce(0) { $0 + $1.count }
         // If everything failed (e.g. offline), keep showing the previous stories.
         if total == 0, hasLoaded, !result.failedSources.isEmpty { return }
-        stories = result.stories
+        allStories = result.stories
         failedSources = result.failedSources
         lastUpdated = .now
     }
 
-    func refreshPeriodically(every interval: Duration = .seconds(900)) async {
-        while !Task.isCancelled {
-            await refresh()
-            try? await Task.sleep(for: interval)
-        }
+    /// Fetch only these feeds from now on (takes effect on the next refresh).
+    func setSources(_ sources: [NewsSource]) {
+        service = NewsService(sources: sources)
     }
 }

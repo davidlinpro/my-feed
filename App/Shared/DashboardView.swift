@@ -13,7 +13,9 @@ struct DashboardView: View {
 
     /// The AI Briefing appears only when the user has added a Claude API key.
     private var sections: [FeedSection] {
-        FeedSection.allCases.filter { $0 != .briefing || model.briefing.hasKey }
+        FeedSection.allCases.filter {
+            !model.settings.value.hiddenSections.contains($0) && ($0 != .briefing || model.briefing.hasKey)
+        }
     }
 
     var body: some View {
