@@ -116,7 +116,9 @@ Tuning tool: `DEDUPE_DEBUG=1 swift test --filter Debug` prints every merge and n
 
 ### Stage 6: Widgets
 - [ ] Save the latest snapshot to disk and show it instantly at launch (alerts currently take ~8 s)
-- [ ] App Group + signing with your Team ID
+- [x] Signing with Team ID 6D4Z65GR98 (stops macOS re-asking for location/Keychain after every rebuild)
+- [ ] Register this Mac in the developer account (Xcode → Signing & Capabilities → Register Device), needed for a provisioning profile
+- [ ] App Group + modern data-protection Keychain (needs the profile above)
 - [ ] Small: markets. Medium: markets + top alert. Large: + top headlines
 - [ ] iOS Lock Screen widget (e.g. S&P % change or an alert badge)
 - [ ] Widgets read the App Group cache; timeline reloads after app refresh

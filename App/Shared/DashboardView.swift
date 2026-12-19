@@ -48,6 +48,9 @@ struct DashboardView: View {
         #endif
         #if os(macOS)
         .safeAreaInset(edge: .top, spacing: 0) { MacToolbar() }
+        // Solid background: the menu bar panel is translucent by default, which makes text hard to read.
+        .scrollContentBackground(.hidden)
+        .background(Color(nsColor: .windowBackgroundColor))
         #endif
     }
 
@@ -118,7 +121,7 @@ private struct MacToolbar: View {
         .buttonStyle(.borderless)
         .padding(.horizontal, 14)
         .padding(.vertical, 10)
-        .background(.bar)
+        .background(Color(nsColor: .windowBackgroundColor))
         .overlay(alignment: .bottom) { Divider() }
     }
 }

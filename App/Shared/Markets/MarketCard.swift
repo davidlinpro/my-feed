@@ -37,7 +37,7 @@ struct MarketCard: View {
                 .frame(height: 32)
         }
         .padding(10)
-        .background(.quaternary.opacity(0.5), in: .rect(cornerRadius: 10))
+        .background(.quaternary, in: .rect(cornerRadius: 10))
         .accessibilityElement(children: .combine)
     }
 

@@ -49,7 +49,7 @@ targets:
         INFOPLIST_KEY_NSLocationWhenInUseUsageDescription: My Feed uses your location to show earthquakes, severe weather and disasters near you.
         INFOPLIST_KEY_NSLocationUsageDescription: My Feed uses your location to show earthquakes, severe weather and disasters near you.
         CODE_SIGN_STYLE: Automatic
-        CODE_SIGN_IDENTITY: "-"
+        DEVELOPMENT_TEAM: 6D4Z65GR98
         ENABLE_PREVIEWS: YES
 schemes:
   MyFeed:

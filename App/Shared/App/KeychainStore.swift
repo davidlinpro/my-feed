@@ -30,7 +30,10 @@ enum KeychainStore {
             query[kSecMatchLimit as String] = kSecMatchLimitOne
             var item: CFTypeRef?
             let status = SecItemCopyMatching(query as CFDictionary, &item)
-            if status == errSecSuccess, let data = item as? Data { return String(data: data, encoding: .utf8) }
+            if status == errSecSuccess, let data = item as? Data, let value = String(data: data, encoding: .utf8) {
+                if !modern { migrateToModern(value, account: account) }
+                return value
+            }
         }
         return nil
     }
@@ -57,6 +60,17 @@ enum KeychainStore {
         throw Failure.status(lastStatus)
     }
 
+    /// A value saved by an unsigned development build sits in the classic keychain. Once the app is
+    /// signed with a team, move it to the modern keychain so macOS stops asking for access.
+    private static func migrateToModern(_ value: String, account: String) {
+        var query = baseQuery(account, modern: true)
+        query[kSecValueData as String] = Data(value.utf8)
+        query[kSecAttrAccessible as String] = kSecAttrAccessibleAfterFirstUnlock
+        guard SecItemAdd(query as CFDictionary, nil) == errSecSuccess else { return }
+        SecItemDelete(baseQuery(account, modern: false) as CFDictionary)
+        log.info("Moved \(account, privacy: .public) to the modern keychain")
+    }
+
     /// Modern keychain first; on macOS also the classic login keychain as a fallback.
     private static var variants: [Bool] {
         #if os(macOS)
@@ -80,6 +94,7 @@ enum KeychainStore {
     /// Logs the result and stores it under the `KeychainSelfTestResult` default, for scripts to read.
     private static func report(_ result: String) {
         log.notice("SELFTEST \(result, privacy: .public)")
+        print("SELFTEST \(result)"); fflush(stdout)
         UserDefaults.standard.set("\(Date.now.formatted(.iso8601)) \(result)", forKey: "KeychainSelfTestResult")
     }
 
