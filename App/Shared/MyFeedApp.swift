@@ -65,6 +65,9 @@ struct MyFeedApp: App {
 #if os(macOS)
 final class AppDelegate: NSObject, NSApplicationDelegate {
     func applicationDidFinishLaunching(_ notification: Notification) {
+        #if DEBUG
+        KeychainStore.runSelfTestIfRequested()
+        #endif
         MainActor.assumeIsolated { AppModel.shared.start() }
     }
 }

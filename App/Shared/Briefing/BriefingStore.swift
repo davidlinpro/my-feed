@@ -32,16 +32,27 @@ final class BriefingStore {
 
     // MARK: Settings
 
-    func setAPIKey(_ key: String?) {
+    /// Saves (or with nil, removes) the API key. Returns an error message if the Keychain refused it.
+    @discardableResult
+    func setAPIKey(_ key: String?) -> String? {
         let trimmed = key?.trimmingCharacters(in: .whitespacesAndNewlines)
-        KeychainStore.set(trimmed?.isEmpty == false ? trimmed : nil, for: Self.keyAccount)
+        do {
+            try KeychainStore.set(trimmed?.isEmpty == false ? trimmed : nil, for: Self.keyAccount)
+        } catch {
+            hasKey = KeychainStore.string(for: Self.keyAccount) != nil
+            return error.localizedDescription
+        }
         hasKey = KeychainStore.string(for: Self.keyAccount) != nil
+        if trimmed?.isEmpty == false, !hasKey {
+            return "The key was saved but couldn't be read back from the Keychain."
+        }
         blockedUntilSettingsChange = false
         errorMessage = nil
         if !hasKey {
             briefing = nil
             defaults.removeObject(forKey: Self.briefingKey)
         }
+        return nil
     }
 
     func setModel(_ newModel: BriefingModel) {

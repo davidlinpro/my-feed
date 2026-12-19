@@ -5,6 +5,7 @@ import FeedKit
 struct SettingsView: View {
     @Environment(AppModel.self) private var model
     @State private var keyDraft = ""
+    @State private var keyError: String?
 
     private var briefing: BriefingStore { model.briefing }
 
@@ -29,6 +30,11 @@ struct SettingsView: View {
                         .onSubmit(saveKey)
                     Button("Save Key", action: saveKey)
                         .disabled(keyDraft.trimmingCharacters(in: .whitespaces).isEmpty)
+                    if let keyError {
+                        Label(keyError, systemImage: "exclamationmark.triangle.fill")
+                            .font(.caption)
+                            .foregroundStyle(.orange)
+                    }
                     Link("Get an API key from the Claude Console",
                          destination: URL(string: "https://platform.claude.com/settings/keys")!)
                 }
@@ -54,7 +60,9 @@ struct SettingsView: View {
     }
 
     private func saveKey() {
-        briefing.setAPIKey(keyDraft)
+        // Keep what the user typed if saving failed, and say why.
+        keyError = briefing.setAPIKey(keyDraft)
+        guard keyError == nil else { return }
         keyDraft = ""
         Task { await model.regenerateBriefing(onlyIfMissing: true) }
     }
