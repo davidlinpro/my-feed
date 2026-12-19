@@ -16,7 +16,7 @@ This file is the working roadmap. Check items off as they land.
 | Backend | None. The app fetches public feeds directly |
 | Location | CoreLocation ("When In Use"), with a manual city/ZIP fallback if the user declines |
 | Notifications | Local notifications. Defaults: M4.5+ within ~300 mi, M6.5+ anywhere, NWS Severe/Extreme warnings |
-| AI briefing | Claude API using the user's own key, stored in the Keychain. No key means no briefing section |
+| AI briefing | Claude API using the user's own key, stored in the Keychain. No key means no briefing section. Default model Claude Opus 5.5 (user can pick Sonnet 5.5 or Haiku 5.5) |
 | Deduplication | Required. The same event from several outlets shows once |
 | Min OS | macOS 15 / iOS 18 |
 
@@ -51,7 +51,7 @@ MyFeed (Xcode project)
 | World | BBC World | RSS | No |
 | World | Reuters, AP (via Google News RSS search; neither has a public RSS) | RSS | No |
 | World | NPR | RSS | No |
-| Briefing | Claude API (`claude-haiku-5-5` by default for cost) | HTTPS | User's key |
+| Briefing | Claude Messages API, `claude-opus-5-5` by default; structured JSON output, effort `medium`, server-side refusal fallback | HTTPS | User's key |
 
 ## Deduplication approach
 
@@ -106,10 +106,13 @@ Tuning tool: `DEDUPE_DEBUG=1 swift test --filter Debug` prints every merge and n
 - [ ] Mac panel and window not yet visually checked (needs Screen Recording permission for Claude, or your eyes)
 
 ### Stage 5: AI briefing
-- [ ] Settings field for the Claude API key, stored in the Keychain
-- [ ] Prompt that turns the deduped stories + market moves + alerts into a briefing of five bullets or fewer
-- [ ] Cache the briefing (regenerate at most every ~2 h or on manual refresh) to keep costs low
-- [ ] Hide the section entirely when there is no key
+- [x] Settings field for the Claude API key, stored in the Keychain (iOS: gear → sheet; Mac: ••• → Settings…, ⌘,)
+- [x] Model picker: Opus 5.5 (default), Sonnet 5.5, Haiku 5.5
+- [x] Prompt that turns the deduped stories + market moves + alerts into a headline + 3–6 bullets (JSON schema output)
+- [x] Cache the briefing (regenerate at most every ~2 h, only when the news digest changed, or on Regenerate); persisted across launches; stops retrying after a bad key / no credits until settings change
+- [x] Hide the section entirely when there is no key
+- [x] Verified end to end with a fake key (API returns 401 → "key was rejected" message)
+- [ ] First real briefing with your key (request body verified by unit tests only)
 
 ### Stage 6: Widgets
 - [ ] Save the latest snapshot to disk and show it instantly at launch (alerts currently take ~8 s)
@@ -137,7 +140,7 @@ Tuning tool: `DEDUPE_DEBUG=1 swift test --filter Debug` prints every merge and n
 - [ ] Apple Developer Program membership ($99/yr)
 - [ ] Replace or license any data source whose terms don't allow commercial or app redistribution (see Risks)
 - [ ] Privacy manifest (`PrivacyInfo.xcprivacy`), App Privacy labels, location usage strings
-- [ ] Privacy policy page (GitHub Pages is fine)
+- [ ] Privacy policy page (GitHub Pages is fine); must mention that headlines, market moves, alerts and city name go to Anthropic when a key is set
 - [ ] TestFlight beta → screenshots → submission
 
 ## Risks / open questions

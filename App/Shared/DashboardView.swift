@@ -9,9 +9,12 @@ extension EnvironmentValues {
 /// The main dashboard.
 struct DashboardView: View {
     @Environment(AppModel.self) private var model
+    @State private var showSettings = false
 
-    /// The AI Briefing section stays hidden until Stage 5 adds it.
-    private var sections: [FeedSection] { FeedSection.allCases.filter { $0 != .briefing } }
+    /// The AI Briefing appears only when the user has added a Claude API key.
+    private var sections: [FeedSection] {
+        FeedSection.allCases.filter { $0 != .briefing || model.briefing.hasKey }
+    }
 
     var body: some View {
         List {
@@ -27,6 +30,22 @@ struct DashboardView: View {
             }
         }
         .refreshable { await model.refreshAll() }
+        #if os(iOS)
+        .toolbar {
+            ToolbarItem(placement: .topBarTrailing) {
+                Button { showSettings = true } label: { Image(systemName: "gearshape") }
+                    .accessibilityLabel("Settings")
+            }
+        }
+        .sheet(isPresented: $showSettings) {
+            NavigationStack {
+                SettingsView()
+                    .toolbar {
+                        ToolbarItem(placement: .confirmationAction) { Button("Done") { showSettings = false } }
+                    }
+            }
+        }
+        #endif
         #if os(macOS)
         .safeAreaInset(edge: .top, spacing: 0) { MacToolbar() }
         #endif
@@ -46,7 +65,7 @@ struct DashboardView: View {
         case .world:
             NewsSection(store: model.news, category: .world)
         case .briefing:
-            EmptyView()
+            BriefingSection()
         }
     }
 }
@@ -57,6 +76,7 @@ private struct MacToolbar: View {
     @Environment(AppModel.self) private var model
     @Environment(\.dashboardInWindow) private var inWindow
     @Environment(\.openWindow) private var openWindow
+    @Environment(\.openSettings) private var openSettings
 
     var body: some View {
         HStack(alignment: .center, spacing: 10) {
@@ -81,6 +101,12 @@ private struct MacToolbar: View {
             }
 
             Menu {
+                Button("Settings…") {
+                    openSettings()
+                    NSApp.activate()
+                }
+                .keyboardShortcut(",")
+                Divider()
                 Button("Quit My Feed") { NSApplication.shared.terminate(nil) }
                     .keyboardShortcut("q")
             } label: {

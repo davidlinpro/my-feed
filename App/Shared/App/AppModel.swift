@@ -13,6 +13,7 @@ final class AppModel {
     let news = NewsStore()
     let alerts = AlertStore()
     let location = LocationService()
+    let briefing = BriefingStore()
     let connectivity = ConnectivityMonitor()
     let notifications = NotificationRouter()
 
@@ -42,6 +43,33 @@ final class AppModel {
         Task { await news.refreshPeriodically() }
         Task { await alertsLoop() }
         Task { await location.refreshIfAutomatic() }
+        Task { await briefingLoop() }
+    }
+
+    /// The briefing's inputs, from what the other stores already fetched.
+    var briefingInput: BriefingInput {
+        let alertsCurrent = alerts.resultPlace == location.place
+        return BriefingInput(date: .now, placeName: location.place?.name, quotes: markets.quotes,
+                             nearbyAlerts: alertsCurrent ? alerts.nearby : [],
+                             globalAlerts: alerts.global, stories: news.stories)
+    }
+
+    /// Regenerate on request (ignores the 2-hour limit), or only when there's none yet.
+    func regenerateBriefing(onlyIfMissing: Bool = false) async {
+        if onlyIfMissing, briefing.briefing != nil { return }
+        await briefing.generate(briefingInput)
+    }
+
+    /// Checks every 10 minutes whether the briefing needs rewriting. Waits for the first data first.
+    private func briefingLoop() async {
+        while !Task.isCancelled {
+            if news.hasLoaded, markets.lastUpdated != nil, alerts.lastUpdated != nil {
+                await briefing.refreshIfNeeded(briefingInput)
+                try? await Task.sleep(for: .seconds(600))
+            } else {
+                try? await Task.sleep(for: .seconds(5))
+            }
+        }
     }
 
     func refreshAll() async {
@@ -49,6 +77,7 @@ final class AppModel {
         async let n: Void = news.refresh()
         async let a: Void = alerts.refresh(place: location.place)
         _ = await (m, n, a)
+        await briefing.refreshIfNeeded(briefingInput)
     }
 
     /// Used by iOS background refresh: alerts matter most when the app isn't open.

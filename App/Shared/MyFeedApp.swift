@@ -35,6 +35,13 @@ struct MyFeedApp: App {
         }
         .defaultLaunchBehavior(Self.openWindowAtLaunch ? .presented : .suppressed)
         .windowResizability(.contentMinSize)
+
+        Settings {
+            SettingsView()
+                .environment(model)
+                .frame(width: 480)
+                .fixedSize(horizontal: false, vertical: true)
+        }
         #else
         WindowGroup {
             NavigationStack {
