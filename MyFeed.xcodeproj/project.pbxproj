@@ -10,6 +10,7 @@
 		01F733B78C09FA967552F39E /* MarketCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D58124B32DC82E26E0B67DC /* MarketCard.swift */; };
 		07DE52B8292061004957C2EB /* AlertsSection.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7AF64EB5D94AC373D34D9C67 /* AlertsSection.swift */; };
 		29FC6D31DB35C028AE09F1F0 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 8B66D78D1B6B23B897912B47 /* Assets.xcassets */; };
+		2F303191B76C76E8C0E94BFF /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 555B7B9D0C5D3D8CE9FC7A79 /* Assets.xcassets */; };
 		3181037FF53FE6D94A87F1D3 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05F64EC77077DEF426355503 /* SettingsView.swift */; };
 		3AB2AA5A82AB8875454B235A /* MyFeedApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D685A5F8F567BB5DAE92860B /* MyFeedApp.swift */; };
 		406336B4B1164C520C392576 /* AlertStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C3B61841995C21EB7209391 /* AlertStore.swift */; };
@@ -71,6 +72,7 @@
 		34DFCF2CE98519E6D3D5AF84 /* BriefingSection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BriefingSection.swift; sourceTree = "<group>"; };
 		468D46A1AE56F0B2F32A9D74 /* NewsStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewsStore.swift; sourceTree = "<group>"; };
 		498EA800E761B72845CFE144 /* AlertNotifier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlertNotifier.swift; sourceTree = "<group>"; };
+		555B7B9D0C5D3D8CE9FC7A79 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		79CF7DDDBA1D3F6AB6F73268 /* NotificationRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationRouter.swift; sourceTree = "<group>"; };
 		7AF64EB5D94AC373D34D9C67 /* AlertsSection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlertsSection.swift; sourceTree = "<group>"; };
 		8B2532F29A4F4B9DB0F50DA7 /* SettingsStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsStore.swift; sourceTree = "<group>"; };
@@ -150,6 +152,7 @@
 		682DB1E62AFF564659060565 /* Widgets */ = {
 			isa = PBXGroup;
 			children = (
+				555B7B9D0C5D3D8CE9FC7A79 /* Assets.xcassets */,
 				B5D0FB6E08993673DA140B1C /* MyFeedWidgets.swift */,
 				24428DE466140613EC165197 /* WidgetViews.swift */,
 			);
@@ -269,6 +272,7 @@
 			buildConfigurationList = 153564624ADD5F16AA05B7E5 /* Build configuration list for PBXNativeTarget "MyFeedWidgets" */;
 			buildPhases = (
 				3C5F01A190FD4681201A7F37 /* Sources */,
+				D4DA17290EB68B54BED069F9 /* Resources */,
 				B6D92170EC9A9AD25B096FD2 /* Frameworks */,
 			);
 			buildRules = (
@@ -331,6 +335,14 @@
 			buildActionMask = 2147483647;
 			files = (
 				29FC6D31DB35C028AE09F1F0 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D4DA17290EB68B54BED069F9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2F303191B76C76E8C0E94BFF /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -461,6 +473,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				"CODE_SIGN_ENTITLEMENTS[sdk=macosx*]" = "App/MyFeed-macOS.entitlements";
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CODE_SIGN_STYLE = Automatic;
@@ -497,6 +510,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				"CODE_SIGN_ENTITLEMENTS[sdk=macosx*]" = "App/MyFeed-macOS.entitlements";
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CODE_SIGN_STYLE = Automatic;
@@ -594,6 +608,7 @@
 		9DE029456D54060CF57D4ACE /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_ENTITLEMENTS = "Widgets/MyFeedWidgets-macOS.entitlements";
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
@@ -611,6 +626,7 @@
 		C86F3839A539A00FB94BC5C4 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_ENTITLEMENTS = "Widgets/MyFeedWidgets-macOS.entitlements";
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;

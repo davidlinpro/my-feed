@@ -21,7 +21,7 @@ public struct YahooMarketProvider: MarketProvider {
             URLQueryItem(name: "interval", value: "5m"),
         ]
         var request = URLRequest(url: components.url!)
-        request.setValue("MyFeed/0.1", forHTTPHeaderField: "User-Agent")
+        request.setValue(FeedHTTP.userAgent, forHTTPHeaderField: "User-Agent")
         request.timeoutInterval = 15
 
         let (data, response) = try await session.data(for: request)

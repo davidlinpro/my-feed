@@ -140,10 +140,12 @@ Tuning tool: `DEDUPE_DEBUG=1 swift test --filter Debug` prints every merge and n
 
 ### Stage 8: Polish
 - [x] App icon (drawn by `Design/make-icon.swift`: iPhone 1024 full-bleed, Mac sizes 16–1024 on the macOS grid)
-- [ ] Accent color
-- [ ] Dark mode, Dynamic Type, VoiceOver labels
-- [ ] Offline: show the last cached snapshot
-- [ ] Performance: parallel fetches, timeouts, polite User-Agent
+- [x] Accent color (icon blue; a lighter blue in dark mode for contrast), app and widget
+- [x] Dark mode checked (iPhone simulator); no hard-coded colors
+- [x] Dynamic Type: markets switch to one column and headlines/alert details wrap at very large sizes
+- [x] VoiceOver: market cards, headlines and alerts read as one sentence each (with alert severity, which is otherwise shown only by color); section titles are headings; icon buttons have names
+- [x] Offline: launch shows the last saved snapshot; the header says "Offline · showing 8:40 AM update"
+- [x] Performance: all sources fetch in parallel with 15–20 s timeouts; one polite User-Agent with a project link
 
 ### Stage 9: App Store release
 - [ ] Apple Developer Program membership ($99/yr)

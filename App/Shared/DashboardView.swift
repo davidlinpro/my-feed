@@ -28,6 +28,7 @@ struct DashboardView: View {
                     content(for: section)
                 } header: {
                     Label(section.title, systemImage: section.symbol)
+                        .accessibilityAddTraits(.isHeader)
                 }
             }
         }
@@ -35,8 +36,9 @@ struct DashboardView: View {
         #if os(iOS)
         .toolbar {
             ToolbarItem(placement: .topBarTrailing) {
-                Button { showSettings = true } label: { Image(systemName: "gearshape") }
-                    .accessibilityLabel("Settings")
+                Button { showSettings = true } label: {
+                    Label("Settings", systemImage: "gearshape").labelStyle(.iconOnly)
+                }
             }
         }
         .sheet(isPresented: $showSettings) {
@@ -89,7 +91,7 @@ private struct MacToolbar: View {
             Button {
                 Task { await model.refreshAll() }
             } label: {
-                Image(systemName: "arrow.clockwise")
+                Label("Refresh", systemImage: "arrow.clockwise").labelStyle(.iconOnly)
             }
             .keyboardShortcut("r")
             .disabled(model.isRefreshing)
@@ -100,7 +102,7 @@ private struct MacToolbar: View {
                     openWindow(id: MyFeedApp.windowID)
                     NSApp.activate()
                 } label: {
-                    Image(systemName: "macwindow")
+                    Label("Open in a Window", systemImage: "macwindow").labelStyle(.iconOnly)
                 }
                 .help("Open in a window")
             }
@@ -115,7 +117,7 @@ private struct MacToolbar: View {
                 Button("Quit My Feed") { NSApplication.shared.terminate(nil) }
                     .keyboardShortcut("q")
             } label: {
-                Image(systemName: "ellipsis.circle")
+                Label("More", systemImage: "ellipsis.circle").labelStyle(.iconOnly)
             }
             .menuIndicator(.hidden)
             .fixedSize()

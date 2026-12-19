@@ -1,10 +1,8 @@
 import Foundation
 
-private let userAgent = "MyFeed/0.1 (github.com/davidlinpro/my-feed)"
-
 private func get(_ url: URL, session: URLSession, accept: String? = nil) async throws -> (Data, Int) {
     var request = URLRequest(url: url)
-    request.setValue(userAgent, forHTTPHeaderField: "User-Agent")
+    request.setValue(FeedHTTP.userAgent, forHTTPHeaderField: "User-Agent")
     if let accept { request.setValue(accept, forHTTPHeaderField: "Accept") }
     request.timeoutInterval = 15
     let (data, response) = try await session.data(for: request)
@@ -147,7 +145,7 @@ public enum GDACSAlerts {
     public static func fetch(session: URLSession = .shared) async throws -> [HazardAlert] {
         let cached = await cache.entry
         var request = URLRequest(url: url, cachePolicy: .reloadIgnoringLocalCacheData, timeoutInterval: 20)
-        request.setValue(userAgent, forHTTPHeaderField: "User-Agent")
+        request.setValue(FeedHTTP.userAgent, forHTTPHeaderField: "User-Agent")
         if let cached {
             if let etag = cached.etag { request.setValue(etag, forHTTPHeaderField: "If-None-Match") }
             if let modified = cached.lastModified { request.setValue(modified, forHTTPHeaderField: "If-Modified-Since") }

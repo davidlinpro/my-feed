@@ -66,6 +66,7 @@ struct AlertsSection: View {
         HStack(spacing: 6) {
             Image(systemName: location.mode == .automatic ? "location.fill" : "mappin.and.ellipse")
                 .foregroundStyle(.tint)
+                .accessibilityHidden(true)
             switch (location.place, location.status) {
             case (_, .locating):
                 Text("Finding your location…").foregroundStyle(.secondary)
@@ -121,6 +122,8 @@ struct AlertsSection: View {
 /// One hazard: icon colored by severity, title, place, distance and time.
 struct AlertRow: View {
     let alert: HazardAlert
+    @Environment(\.dynamicTypeSize) private var typeSize
+    @ScaledMetric(relativeTo: .body) private var iconWidth = 22.0
 
     private var color: Color {
         switch alert.severity {
@@ -131,12 +134,49 @@ struct AlertRow: View {
         }
     }
 
+    /// Severity is shown only by color on screen, so VoiceOver says it out loud.
+    private var spokenTitle: String {
+        let level = switch alert.severity {
+        case .extreme: "Extreme"
+        case .severe: "Severe"
+        case .moderate: "Moderate"
+        case .minor: "Minor"
+        }
+        return "\(level): \(alert.title)"
+    }
+
+    private var spokenDetail: String {
+        var parts: [String] = []
+        if !alert.detail.isEmpty { parts.append(alert.detail) }
+        if let miles = alert.distanceMiles { parts.append("\(Int(miles.rounded()).formatted()) miles away") }
+        parts.append(alert.time.formatted(.relative(presentation: .named)))
+        if let expires = alert.expires {
+            parts.append("until \(expires.formatted(date: .abbreviated, time: .shortened))")
+        }
+        parts.append("from \(alert.source)")
+        return parts.joined(separator: ", ")
+    }
+
+    /// "62 mi away · 6 hr. ago · USGS" as one Text, so large sizes wrap like a sentence.
+    private var metaLine: Text {
+        var line = Text("")
+        if let miles = alert.distanceMiles {
+            line = Text("\(Int(miles.rounded()).formatted()) mi away · ")
+        }
+        line = line + Text(alert.time, format: .relative(presentation: .named, unitsStyle: .abbreviated))
+        if let expires = alert.expires {
+            line = line + Text(" · until \(expires.formatted(date: .abbreviated, time: .shortened))")
+        }
+        return line + Text(" · \(alert.source)")
+    }
+
     var body: some View {
         let row = HStack(alignment: .top, spacing: 10) {
             Image(systemName: alert.kind.symbol)
                 .font(.body.weight(.semibold))
                 .foregroundStyle(color)
-                .frame(width: 22)
+                .frame(width: iconWidth)
+                .accessibilityHidden(true)
             VStack(alignment: .leading, spacing: 2) {
                 Text(alert.title)
                     .font(.subheadline.weight(.medium))
@@ -147,29 +187,25 @@ struct AlertRow: View {
                         .foregroundStyle(.secondary)
                         .lineLimit(2)
                 }
-                HStack(spacing: 4) {
-                    if let miles = alert.distanceMiles {
-                        Text("\(Int(miles.rounded()).formatted()) mi away")
-                        Text("·")
-                    }
-                    Text(alert.time, format: .relative(presentation: .named, unitsStyle: .abbreviated))
-                    if let expires = alert.expires {
-                        Text("· until \(expires.formatted(date: .abbreviated, time: .shortened))")
-                    }
-                    Text("· \(alert.source)")
-                }
+                metaLine
                 .font(.caption2)
                 .foregroundStyle(.secondary)
-                .lineLimit(1)
+                .lineLimit(typeSize.isAccessibilitySize ? 3 : 1)
             }
         }
         .padding(.vertical, 2)
         .contentShape(.rect)
 
         if let url = alert.url {
-            Link(destination: url) { row }.buttonStyle(.plain)
+            Link(destination: url) { row }
+                .buttonStyle(.plain)
+                .accessibilityLabel(spokenTitle)
+                .accessibilityValue(spokenDetail)
         } else {
             row
+                .accessibilityElement(children: .ignore)
+                .accessibilityLabel(spokenTitle)
+                .accessibilityValue(spokenDetail)
         }
     }
 }

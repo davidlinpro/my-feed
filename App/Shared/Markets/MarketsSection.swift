@@ -4,8 +4,12 @@ import FeedKit
 /// The Markets grid, including loading, error and partial-failure states.
 struct MarketsSection: View {
     let store: MarketStore
+    @Environment(\.dynamicTypeSize) private var typeSize
 
-    private let columns = [GridItem(.flexible(), spacing: 8), GridItem(.flexible(), spacing: 8)]
+    /// Two cards per row, or one when the user picks a very large text size.
+    private var columns: [GridItem] {
+        Array(repeating: GridItem(.flexible(), spacing: 8), count: typeSize.isAccessibilitySize ? 1 : 2)
+    }
 
     var body: some View {
         if store.quotes.isEmpty {

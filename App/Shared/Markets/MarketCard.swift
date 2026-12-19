@@ -16,7 +16,6 @@ struct MarketCard: View {
                 Spacer()
                 if quote.state == .open {
                     Circle().fill(.green).frame(width: 6, height: 6)
-                        .accessibilityLabel("Market open")
                 } else {
                     Text("Closed")
                         .font(.caption2)
@@ -38,7 +37,19 @@ struct MarketCard: View {
         }
         .padding(10)
         .background(.quaternary, in: .rect(cornerRadius: 10))
-        .accessibilityElement(children: .combine)
+        .accessibilityElement(children: .ignore)
+        .accessibilityLabel(quote.instrument.name)
+        .accessibilityValue(spokenValue)
+    }
+
+    /// "6,123.45, up 0.52 percent, 31.20 points. Market closed."
+    private var spokenValue: String {
+        let direction = quote.isUp ? "up" : "down"
+        let pct = abs(quote.changePercent).formatted(.number.precision(.fractionLength(2)))
+        let change = Swift.abs(quote.change).formatted(.number.precision(.fractionLength(2)))
+        let unit = quote.instrument.isIndex ? "points" : quote.currency
+        let state = quote.state == .open ? "Market open" : "Market closed"
+        return "\(formattedPrice), \(direction) \(pct) percent, \(change) \(unit). \(state)."
     }
 
     private var formattedPrice: String {

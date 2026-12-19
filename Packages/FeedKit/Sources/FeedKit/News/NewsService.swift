@@ -58,7 +58,7 @@ public struct NewsService: Sendable {
 
     private func fetch(_ source: NewsSource) async throws -> [Article] {
         var request = URLRequest(url: source.url)
-        request.setValue("MyFeed/0.1", forHTTPHeaderField: "User-Agent")
+        request.setValue(FeedHTTP.userAgent, forHTTPHeaderField: "User-Agent")
         request.timeoutInterval = 15
         let (data, response) = try await session.data(for: request)
         if let http = response as? HTTPURLResponse, !(200..<300).contains(http.statusCode) {
