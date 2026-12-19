@@ -27,7 +27,7 @@ targets:
       - path: App
         excludes:
           - Info.plist
-          - MyFeed-macOS.entitlements
+          - "*.entitlements"
     info:
       path: App/Info.plist
       properties:
@@ -63,6 +63,8 @@ targets:
         INFOPLIST_KEY_NSLocationWhenInUseUsageDescription: My Feed uses your location to show earthquakes, severe weather and disasters near you.
         INFOPLIST_KEY_NSLocationUsageDescription: My Feed uses your location to show earthquakes, severe weather and disasters near you.
         CODE_SIGN_STYLE: Automatic
+        # The App Group is Mac-only (it feeds the widget); the iPhone build gets an empty file.
+        CODE_SIGN_ENTITLEMENTS: App/MyFeed-iOS.entitlements
         "CODE_SIGN_ENTITLEMENTS[sdk=macosx*]": App/MyFeed-macOS.entitlements
         DEVELOPMENT_TEAM: 6D4Z65GR98
         ENABLE_PREVIEWS: YES
