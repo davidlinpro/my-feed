@@ -106,10 +106,11 @@ In `Design/AppStore/`, one folder per App Store Connect slot:
 | iphone-6.3in/ | 1206×2622 | iPhone with Dynamic Island (medium display), **required** |
 | iphone-6.9in/ | 1320×2868 | iPhone with Dynamic Island (large display), optional |
 | ipad-13in/ | 2064×2752 | iPad 13" display, required because the app runs on iPad |
+| mac-2880x1800/ | 2880×1800 | macOS App → 1.0 screenshots (made from the window captures in mac/) |
 
 Each iPhone folder holds the same three screens: dashboard, news, settings. Drop each folder only into its own slot; a different size is refused as "File dimensions are invalid".
 
-The Mac needs its own screenshots: 2880×1800, 2560×1600, 1440×900 or 1280×800. Open the dashboard window (••• menu → Open in a Window), then press ⌘⇧4, then Space, and click the window. Resize the result to one of those sizes if needed.
+Mac screenshots must be 16:10: 2880×1800, 2560×1600, 1440×900 or 1280×800. Window captures go in `mac/`; to make upload-ready copies, center each one on a 2880×1800 background (as in `mac-2880x1800/`) rather than stretching it.
 
 ## Release steps (yours, in order)
 
