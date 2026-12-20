@@ -99,14 +99,15 @@ The app uses only standard HTTPS. `ITSAppUsesNonExemptEncryption = NO` is alread
 
 ## Screenshots
 
-In `Design/AppStore/`:
+In `Design/AppStore/`, one folder per App Store Connect slot:
 
-| File | Size | Slot |
+| Folder | Size | Slot in App Store Connect |
 |---|---|---|
-| iphone-1-dashboard.png | 1320×2868 | iPhone 6.9" |
-| iphone-2-news.png | 1320×2868 | iPhone 6.9" |
-| iphone-3-settings.png | 1320×2868 | iPhone 6.9" |
-| ipad-1-dashboard.png | 2064×2752 | iPad 13" |
+| iphone-6.3in/ | 1206×2622 | iPhone with Dynamic Island (medium display), **required** |
+| iphone-6.9in/ | 1320×2868 | iPhone with Dynamic Island (large display), optional |
+| ipad-13in/ | 2064×2752 | iPad 13" display, required because the app runs on iPad |
+
+Each iPhone folder holds the same three screens: dashboard, news, settings. Drop each folder only into its own slot; a different size is refused as "File dimensions are invalid".
 
 The Mac needs its own screenshots: 2880×1800, 2560×1600, 1440×900 or 1280×800. Open the dashboard window (••• menu → Open in a Window), then press ⌘⇧4, then Space, and click the window. Resize the result to one of those sizes if needed.
 
