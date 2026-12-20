@@ -72,7 +72,7 @@ Tuning tool: `DEDUPE_DEBUG=1 swift test --filter Debug` prints every merge and n
 - [x] README.md and Plan.md
 - [x] `.gitignore` for Xcode/Swift
 - [x] Xcode multiplatform project generated from `project.yml` (XcodeGen), one target for macOS + iOS, bundle ID `com.davidlinpro.MyFeed`
-- [ ] App Group: moved to Stage 6 (needs your Apple Developer Team ID)
+- [x] App Group: done in Stage 6 (team-prefixed, Mac only)
 - [x] `FeedKit` local package with a test target (Swift Testing)
 - [x] First build runs on Mac (menu bar) and the iOS Simulator
 
@@ -104,7 +104,7 @@ Tuning tool: `DEDUPE_DEBUG=1 swift test --filter Debug` prints every merge and n
 - [x] Loading, offline (NWPathMonitor banner) and error states; last-updated timestamp
 - [x] Section order: Alerts → Markets → Tech & Cyber → AI → World (Briefing hidden until Stage 5)
 - [x] Notifications show while the app is open; tapping one opens the USGS/NWS/GDACS page
-- [ ] Mac panel and window not yet visually checked (needs Screen Recording permission for Claude, or your eyes)
+- [x] Mac panel and window checked by you in daily use
 
 ### Stage 5: AI briefing
 - [x] Settings field for the Claude API key, stored in the Keychain (iOS: gear → sheet; Mac: ••• → Settings…, ⌘,)
@@ -113,7 +113,7 @@ Tuning tool: `DEDUPE_DEBUG=1 swift test --filter Debug` prints every merge and n
 - [x] Cache the briefing (regenerate at most every ~2 h, only when the news digest changed, or on Regenerate); persisted across launches; stops retrying after a bad key / no credits until settings change
 - [x] Hide the section entirely when there is no key
 - [x] Verified end to end with a fake key (API returns 401 → "key was rejected" message)
-- [ ] First real briefing with your key (request body verified by unit tests only)
+- [x] First real briefing with your key
 
 ### Stage 6: Widgets
 - [x] Save the latest snapshot to disk (`FeedSnapshot`, App Group `snapshot.json`) and show it instantly at launch
@@ -136,7 +136,7 @@ Tuning tool: `DEDUPE_DEBUG=1 swift test --filter Debug` prints every merge and n
 - [x] "Send test notification" button; verified a real notification appears (iPhone simulator)
 - [x] Alerts speed: GDACS uses ETag/Last-Modified, so unchanged data isn't downloaded or parsed again (first load ~2 s; launch shows saved data instantly anyway)
 - [x] Settings saved as JSON with per-field defaults, so future settings never reset existing ones
-- [ ] Not yet checked by hand: the Mac Settings window (tabs) and launch at login
+- [x] Mac Settings window (tabs) and launch at login checked by you
 
 ### Stage 8: Polish
 - [x] App icon (drawn by `Design/make-icon.swift`: iPhone 1024 full-bleed, Mac sizes 16–1024 on the macOS grid)
@@ -157,9 +157,10 @@ Decisions (Dec 19, 2026): free app; keep Yahoo for markets and accept the risk; 
 - [x] Version 1.0 (build 1), export-compliance key, market "may be delayed, not financial advice" note
 - [x] Listing text, review notes, privacy label and age rating answers: `Release/AppStore.md`
 - [x] Screenshots: iPhone 6.9" ×3 and iPad 13" ×1 in `Design/AppStore/`
-- [ ] Turn on GitHub Pages (`main` → `/docs`) — you
-- [ ] Mac screenshots — you (steps in `Release/AppStore.md`)
-- [ ] Create the App Store Connect record, archive and upload, TestFlight, submit — you (steps in `Release/AppStore.md`)
+- [x] GitHub Pages on (`main` → `/docs`); privacy and support pages live
+- [x] Mac screenshots (2880×1800, in `Design/AppStore/mac-2880x1800/`)
+- [x] App Store Connect record "My Top Feed", builds uploaded, TestFlight, submitted for iOS and macOS (December 19, 2026)
+- [ ] Apple approval and release
 
 ## Risks / open questions
 

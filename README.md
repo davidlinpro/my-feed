@@ -39,7 +39,7 @@ Run the logic tests with `swift test` inside `Packages/FeedKit`.
 
 ## Status
 
-Version 1.0 is ready for App Store submission. See [Release/AppStore.md](Release/AppStore.md) for the listing and release steps, and [Plan.md](Plan.md) for the roadmap.
+Version 1.0 (build 2) was submitted to the App Store for iPhone, iPad and Mac on December 19, 2026, and is waiting for Apple review. See [Release/AppStore.md](Release/AppStore.md) for the listing and release steps, and [Plan.md](Plan.md) for the roadmap.
 
 Debug builds (run from Xcode) also read Reuters, AP and Cybernews through Google News. Release builds for the App Store use only outlets with their own public feeds.
 
