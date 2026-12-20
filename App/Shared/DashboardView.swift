@@ -114,7 +114,7 @@ private struct MacToolbar: View {
                 }
                 .keyboardShortcut(",")
                 Divider()
-                Button("Quit My Feed") { NSApplication.shared.terminate(nil) }
+                Button("Quit My Top Feed") { NSApplication.shared.terminate(nil) }
                     .keyboardShortcut("q")
             } label: {
                 Label("More", systemImage: "ellipsis.circle").labelStyle(.iconOnly)

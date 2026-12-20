@@ -51,7 +51,7 @@ final class AlertNotifier {
             status = await center.notificationSettings().authorizationStatus
         }
         guard status == .authorized || status == .provisional else {
-            return "Notifications are turned off for My Feed. Turn them on in System Settings → Notifications."
+            return "Notifications are turned off for My Top Feed. Turn them on in System Settings → Notifications."
         }
         let content = UNMutableNotificationContent()
         content.title = "Test: M4.8 earthquake · 31 mi away"

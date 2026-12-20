@@ -1,4 +1,4 @@
-// Draws the My Feed app icon. Run: swift Design/make-icon.swift <output-dir>
+// Draws the My Top Feed app icon. Run: swift Design/make-icon.swift <output-dir>
 // Produces icon-ios-1024.png (full-bleed, opaque) and icon-mac-1024.png (rounded shape with margin + shadow).
 import AppKit
 

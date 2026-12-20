@@ -1,10 +1,10 @@
 ---
-title: My Feed
+title: My Top Feed
 ---
 
-# My Feed
+# My Top Feed
 
-My Feed is a daily dashboard for Mac and iPhone. It shows:
+My Top Feed is a daily dashboard for Mac and iPhone. It shows:
 
 - Earthquakes, severe weather and disasters near you, plus major ones worldwide.
 - The S&P 500, Nasdaq, gold and silver.

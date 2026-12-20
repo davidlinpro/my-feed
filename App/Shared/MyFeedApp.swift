@@ -17,7 +17,7 @@ struct MyFeedApp: App {
 
     var body: some Scene {
         #if os(macOS)
-        // On the Mac, My Feed lives in the menu bar (no Dock icon; see LSUIElement).
+        // On the Mac, My Top Feed lives in the menu bar (no Dock icon; see LSUIElement).
         MenuBarExtra {
             DashboardView()
                 .environment(model)
@@ -28,7 +28,7 @@ struct MyFeedApp: App {
         .menuBarExtraStyle(.window)
 
         // A resizable window with the same dashboard, for reading at length.
-        Window("My Feed", id: Self.windowID) {
+        Window("My Top Feed", id: Self.windowID) {
             DashboardView()
                 .environment(model)
                 .environment(\.dashboardInWindow, true)
@@ -45,7 +45,7 @@ struct MyFeedApp: App {
         WindowGroup {
             NavigationStack {
                 DashboardView()
-                    .navigationTitle("My Feed")
+                    .navigationTitle("My Top Feed")
             }
             .environment(model)
             .task { model.start() }

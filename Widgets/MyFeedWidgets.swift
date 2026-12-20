@@ -20,7 +20,7 @@ struct OverviewWidget: Widget {
             FamilyReader(entry: entry)
                 .containerBackground(.background, for: .widget)
         }
-        .configurationDisplayName("My Feed")
+        .configurationDisplayName("My Top Feed")
         .description("Markets, alerts near you and the top headlines.")
         .supportedFamilies(Self.families)
     }

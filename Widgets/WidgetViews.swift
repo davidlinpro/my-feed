@@ -2,7 +2,7 @@ import SwiftUI
 import WidgetKit
 import FeedKit
 
-/// Draws the My Feed desktop widget (macOS) for any size.
+/// Draws the My Top Feed desktop widget (macOS) for any size.
 struct FeedWidgetView: View {
     let snapshot: FeedSnapshot?
     let family: WidgetFamily
@@ -32,7 +32,7 @@ struct FeedWidgetView: View {
     private var emptyState: some View {
         VStack(spacing: 6) {
             Image(systemName: "newspaper").font(.title2)
-            Text("Open My Feed to load today's news").font(.caption).multilineTextAlignment(.center)
+            Text("Open My Top Feed to load today's news").font(.caption).multilineTextAlignment(.center)
         }
         .foregroundStyle(.secondary)
     }
@@ -123,7 +123,7 @@ private struct Header: View {
         HStack(spacing: 4) {
             Image(systemName: s.hasSeriousNearby ? "exclamationmark.triangle.fill" : "newspaper")
                 .foregroundStyle(s.hasSeriousNearby ? .red : .accentColor)
-            Text("My Feed").font(.caption.weight(.bold))
+            Text("My Top Feed").font(.caption.weight(.bold))
             Spacer()
             if showTime, let updated = s.updated {
                 Text(updated, style: .time).font(.caption2).foregroundStyle(.secondary)

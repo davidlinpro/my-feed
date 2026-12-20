@@ -1,16 +1,16 @@
 ---
-title: My Feed privacy policy
+title: My Top Feed privacy policy
 ---
 
 # Privacy policy
 
 *Effective December 19, 2026*
 
-My Feed is built so that the developer receives none of your data. There are no accounts, ads, analytics or tracking. Everything the app knows about you stays on your device, apart from the requests described below.
+My Top Feed is built so that the developer receives none of your data. There are no accounts, ads, analytics or tracking. Everything the app knows about you stays on your device, apart from the requests described below.
 
 ## Location
 
-If you allow it, My Feed uses your location on your device to find earthquakes, severe weather and disasters near you. You can enter a city or ZIP code instead.
+If you allow it, My Top Feed uses your location on your device to find earthquakes, severe weather and disasters near you. You can enter a city or ZIP code instead.
 
 - **Weather alerts (US only):** your position, rounded to about 1 km, is sent to the US National Weather Service (api.weather.gov) to look up active alerts.
 - **Place names:** your position or the city you type is sent to Apple's geocoding service to turn it into a place name.
@@ -19,11 +19,11 @@ Earthquake and disaster lists are downloaded in full and filtered on your device
 
 ## News, markets and alerts
 
-The app downloads public feeds directly from the news outlets, Yahoo Finance (market prices), the US Geological Survey and GDACS (alerts). Like any web request, these services see your device's IP address. My Feed sends them no personal information.
+The app downloads public feeds directly from the news outlets, Yahoo Finance (market prices), the US Geological Survey and GDACS (alerts). Like any web request, these services see your device's IP address. My Top Feed sends them no personal information.
 
 ## AI briefing (optional)
 
-The AI briefing appears only if you add your own Claude API key. When it does, My Feed sends the following to Anthropic using your key:
+The AI briefing appears only if you add your own Claude API key. When it does, My Top Feed sends the following to Anthropic using your key:
 
 - today's headlines, market moves and alerts
 - the name of your city
@@ -40,7 +40,7 @@ Your settings, location choice and the latest feed data are saved on your device
 
 ## Children
 
-My Feed is not directed at children under 13 and collects no information from anyone.
+My Top Feed is not directed at children under 13 and collects no information from anyone.
 
 ## Changes
 

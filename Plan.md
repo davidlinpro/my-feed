@@ -1,4 +1,4 @@
-# My Feed: Project Plan
+# My Top Feed: Project Plan
 
 This file is the working roadmap. Check items off as they land.
 
@@ -99,7 +99,7 @@ Tuning tool: `DEDUPE_DEBUG=1 swift test --filter Debug` prints every merge and n
 - [x] Alerts UI section (nearby first, then global)
 
 ### Stage 4: Main app UI
-- [x] macOS: `MenuBarExtra` panel with toolbar (date, status, refresh ⌘R, open in window, quit) + resizable "My Feed" window
+- [x] macOS: `MenuBarExtra` panel with toolbar (date, status, refresh ⌘R, open in window, quit) + resizable "My Top Feed" window
 - [x] iOS: scrolling dashboard with date/status header and pull to refresh; checked in light and dark mode
 - [x] Loading, offline (NWPathMonitor banner) and error states; last-updated timestamp
 - [x] Section order: Alerts → Markets → Tech & Cyber → AI → World (Briefing hidden until Stage 5)

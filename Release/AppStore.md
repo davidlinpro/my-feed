@@ -1,12 +1,12 @@
 # App Store submission kit
 
-Everything to paste into App Store Connect for **My Feed 1.0**. One app record covers both iPhone/iPad and Mac (universal purchase).
+Everything to paste into App Store Connect for **My Top Feed 1.0**. One app record covers both iPhone/iPad and Mac (universal purchase).
 
 ## App information
 
 | Field | Value |
 |---|---|
-| Name (30 max) | My Feed (if taken: "My Feed: Daily Briefing") |
+| Name (30 max) | My Top Feed (registered in App Store Connect) |
 | Subtitle (30 max) | News, markets & alerts daily |
 | Bundle ID | com.davidlinpro.MyFeed |
 | SKU | myfeed-1 |
@@ -23,7 +23,7 @@ Your morning in one glance: nearby earthquakes and severe weather, the S&P 500, 
 
 ## Description
 
-My Feed puts the news that matters each morning on one screen, on your iPhone, iPad and Mac.
+My Top Feed puts the news that matters each morning on one screen, on your iPhone, iPad and Mac.
 
 ALERTS NEAR YOU
 • Earthquakes, severe weather warnings and disasters near you, plus major events worldwide
@@ -69,7 +69,7 @@ First release.
 >
 > Location is optional: if declined, the user can type a city or ZIP code in Settings → Location. Weather alerts come from the US National Weather Service, so they appear only for US locations.
 >
-> On the Mac, My Feed is a menu bar app (no Dock icon). Click its icon in the menu bar to open the dashboard.
+> On the Mac, My Top Feed is a menu bar app (no Dock icon). Click its icon in the menu bar to open the dashboard.
 
 **Contact:** your name, phone and email (entered in App Store Connect, not stored here).
 
@@ -115,7 +115,7 @@ The Mac needs its own screenshots: 2880×1800, 2560×1600, 1440×900 or 1280×80
 1. **Turn on the privacy page.** On GitHub, go to the repo's Settings → Pages. Set Source: Deploy from a branch, Branch: `main`, folder `/docs`, and Save. Check that https://davidlinpro.github.io/my-feed/privacy.html loads (a minute or two).
 2. **Create the app record.** In App Store Connect, go to Apps → + → New App:
    - Platforms: iOS and macOS
-   - Name: My Feed
+   - Name: My Top Feed
    - Bundle ID: com.davidlinpro.MyFeed
    - SKU: myfeed-1
 3. **Upload the iPhone/iPad build.** In Xcode, set the scheme destination to "Any iOS Device", then choose Product → Archive. In the Organizer, click Distribute App → App Store Connect → Upload.

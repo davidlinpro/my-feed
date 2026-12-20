@@ -95,7 +95,7 @@ private struct LaunchAtLoginToggle: View {
     @State private var error: String?
 
     var body: some View {
-        Toggle("Open My Feed when you log in", isOn: Binding(get: { enabled }, set: set))
+        Toggle("Open My Top Feed when you log in", isOn: Binding(get: { enabled }, set: set))
         if let error {
             Text(error).font(.caption).foregroundStyle(.orange)
         }
@@ -110,7 +110,7 @@ private struct LaunchAtLoginToggle: View {
         }
         enabled = SMAppService.mainApp.status == .enabled
         if SMAppService.mainApp.status == .requiresApproval {
-            error = "Allow My Feed in System Settings → General → Login Items."
+            error = "Allow My Top Feed in System Settings → General → Login Items."
         }
     }
 }
@@ -308,8 +308,8 @@ private struct BriefingSettings: View {
             Text("AI Briefing")
         } footer: {
             Text("""
-            Without a key, My Feed shows no AI briefing. Your key is stored only in this device's Keychain. \
-            To write the briefing, My Feed sends today's headlines, market moves, alerts and your city name \
+            Without a key, My Top Feed shows no AI briefing. Your key is stored only in this device's Keychain. \
+            To write the briefing, My Top Feed sends today's headlines, market moves, alerts and your city name \
             to Anthropic; usage is billed to your Anthropic account. The briefing is rewritten at most every \
             2 hours, and only when the news has changed.
             """)

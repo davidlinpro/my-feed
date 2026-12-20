@@ -1,6 +1,6 @@
-# My Feed
+# My Top Feed
 
-**What's going on, at a glance.** My Feed is a native macOS and iOS app that shows the day's most important news in one place: markets, disasters near you, cyber and tech news, AI developments, and world events.
+**What's going on, at a glance.** My Top Feed is a native macOS and iOS app that shows the day's most important news in one place: markets, disasters near you, cyber and tech news, AI developments, and world events.
 
 ## Features
 
